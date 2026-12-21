@@ -206,17 +206,32 @@ function renderWeeklyWinrate(member) {
   );
 }
 
+function formatElo(elo, exact) {
+  if (typeof elo !== "number" || !Number.isFinite(elo)) return "";
+  return `${exact ? "" : "~"}${fmtNumber(elo)} Elo`;
+}
+
 function buildRankedSubLines(member) {
-  const delta = member.rankedDailyDelta;
+  const elo = member.rankedSeasonElo;
+  const eloDelta = member.rankedDailyEloDelta;
+  const tierDelta = member.rankedDailyDelta;
   const rBattles = Number(member.rankedDailyBattles) || 0;
   const rWins = Number(member.rankedDailyWins) || 0;
   const rLosses = Math.max(0, rBattles - rWins);
+  const exact = Boolean(member.rankedEloExact);
   const subLines = [];
-  if (typeof delta === "number" && delta !== 0) {
-    const cls = delta > 0 ? "tier-delta-pos" : "tier-delta-neg";
-    const word = delta > 0 ? "↑ +" : "↓ ";
+
+  if (typeof elo === "number") {
+    subLines.push(formatElo(elo, exact));
+  }
+  if (typeof eloDelta === "number" && eloDelta !== 0) {
+    const cls = eloDelta > 0 ? "tier-delta-pos" : "tier-delta-neg";
+    subLines.push(`<span class="${cls}">${fmtSigned(eloDelta)} Elo за день</span>`);
+  } else if (typeof tierDelta === "number" && tierDelta !== 0) {
+    const cls = tierDelta > 0 ? "tier-delta-pos" : "tier-delta-neg";
+    const word = tierDelta > 0 ? "↑ +" : "↓ ";
     subLines.push(
-      `<span class="${cls}">${word}${delta} ${pluralRanks(delta)} за день</span>`
+      `<span class="${cls}">${word}${tierDelta} ${pluralRanks(tierDelta)} за день</span>`
     );
   }
   if (rBattles > 0) {
@@ -231,10 +246,6 @@ function renderSeasonRanked(member) {
     return `<span class="zero">—</span>`;
   }
   const subLines = buildRankedSubLines(member);
-  const seasonElo = member.rankedSeasonElo;
-  if (typeof seasonElo === "number" && subLines.length === 0) {
-    subLines.push(`~${fmtNumber(seasonElo)} Elo`);
-  }
   return `
     <div class="rank-cell">
       <div class="rank-text">
@@ -269,11 +280,12 @@ function renderPeakRanked(member) {
     return `<span class="zero">—</span>`;
   }
   const elo = member.rankedPeakElo;
+  const exact = Boolean(member.rankedEloExact);
   return `
     <div class="rank-cell">
       <div class="rank-text">
         <span class="rank-name">${formatRankedTier(peak)}</span>
-        ${typeof elo === "number" ? `<span class="sub-val">~${fmtNumber(elo)} Elo</span>` : ""}
+        ${typeof elo === "number" ? `<span class="sub-val">${formatElo(elo, exact)}</span>` : ""}
       </div>
       ${renderRankIcon(peak)}
     </div>
@@ -377,11 +389,15 @@ function getFilteredSortedMembers() {
         return wr === null ? -1 : wr;
       }
       if (key === "rankedSeasonTier") {
+        const e = m.rankedSeasonElo;
+        if (typeof e === "number") return e;
         const t = m.rankedSeasonTier ?? m.rankedTier;
-        return typeof t === "number" ? t : -1;
+        return typeof t === "number" ? t * 100 : -1;
       }
       if (key === "rankedPeakTier") {
-        return typeof m.rankedPeakTier === "number" ? m.rankedPeakTier : -1;
+        const e = m.rankedPeakElo;
+        if (typeof e === "number") return e;
+        return typeof m.rankedPeakTier === "number" ? m.rankedPeakTier * 100 : -1;
       }
       return Number(m[key]) || 0;
     };
@@ -495,13 +511,6 @@ function renderMembersCards(members) {
 
       const seasonTier = m.rankedSeasonTier ?? m.rankedTier;
       const seasonLines = typeof seasonTier === "number" ? buildRankedSubLines(m) : [];
-      if (
-        typeof seasonTier === "number" &&
-        typeof m.rankedSeasonElo === "number" &&
-        seasonLines.length === 0
-      ) {
-        seasonLines.push(`~${fmtNumber(m.rankedSeasonElo)} Elo`);
-      }
       const peakTier = m.rankedPeakTier;
 
       return `
@@ -571,7 +580,7 @@ function renderMembersCards(members) {
               <div class="card-rank-info">
                 <span class="card-stat-label">Рекорд ранга</span>
                 <span class="rank-name">${typeof peakTier === "number" ? formatRankedTier(peakTier) : "—"}</span>
-                ${typeof m.rankedPeakElo === "number" ? `<span class="card-stat-sub">~${fmtNumber(m.rankedPeakElo)} Elo</span>` : ""}
+                ${typeof m.rankedPeakElo === "number" ? `<span class="card-stat-sub">${formatElo(m.rankedPeakElo, Boolean(m.rankedEloExact))}</span>` : ""}
               </div>
               ${typeof peakTier === "number" ? renderRankIcon(peakTier) : ""}
             </div>
@@ -789,12 +798,16 @@ function getExportRows() {
       allTimeLosses,
       allTimeWinrate: allTimeWr === null ? "—" : `${allTimeWr}%`,
       rankedSeason: typeof seasonTier === "number" ? formatRankedTier(seasonTier) : "—",
+      rankedSeasonElo: typeof m.rankedSeasonElo === "number" ? m.rankedSeasonElo : "—",
+      rankedEloDelta:
+        typeof m.rankedDailyEloDelta === "number" ? m.rankedDailyEloDelta : 0,
       rankedDelta:
         typeof delta === "number" && delta !== 0
           ? `${delta > 0 ? "+" : ""}${delta} ${pluralRanks(delta)}`
           : "0",
       rankedRecord: rBattles > 0 ? `${rWins} поб. / ${rLosses} пор.` : "—",
       rankedPeak: typeof m.rankedPeakTier === "number" ? formatRankedTier(m.rankedPeakTier) : "—",
+      rankedPeakElo: typeof m.rankedPeakElo === "number" ? m.rankedPeakElo : "—",
       weeklyBattles,
     };
   });
@@ -819,9 +832,12 @@ const EXPORT_COLUMNS = [
   ["allTimeLosses", "Поражения (всё время)"],
   ["allTimeWinrate", "Винрейт (всё время)"],
   ["rankedSeason", "Ранг (сезон)"],
+  ["rankedSeasonElo", "Elo (сезон)"],
+  ["rankedEloDelta", "Elo за день"],
   ["rankedDelta", "Смена ранга / д."],
   ["rankedRecord", "Ранговые бои / д."],
   ["rankedPeak", "Рекорд ранга"],
+  ["rankedPeakElo", "Рекорд Elo"],
   ["weeklyBattles", "Бои / нед."],
 ];
 

@@ -31,6 +31,7 @@ jobs:
           TIMEZONE: ${{ vars.TIMEZONE || 'Europe/Moscow' }}
           API_BASE_URL: ${{ vars.API_BASE_URL || 'https://bsproxy.royaleapi.dev/v1' }}
           FETCH_BATTLELOGS: ${{ vars.FETCH_BATTLELOGS || 'true' }}
+          FETCH_BSINFO: ${{ vars.FETCH_BSINFO || 'true' }}
         run: python scripts/update.py
 
       - name: Commit and push updated data

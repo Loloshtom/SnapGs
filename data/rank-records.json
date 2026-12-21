@@ -1,32 +1,182 @@
 {
-  "#9U9V92R2J": { "tier": 18, "elo": 7900, "currentTier": 18, "currentElo": 7900 },
-  "#2YYRJQJ90": { "tier": 13, "elo": 4700, "currentTier": 13, "currentElo": 4500 },
-  "#8C29RJLYV": { "tier": 14, "elo": 5100, "currentTier": 14, "currentElo": 5100 },
-  "#LVGVLR2RQ": { "tier": 14, "elo": 5100, "currentTier": 14, "currentElo": 5100 },
-  "#8PQCVJPJR": { "tier": 14, "elo": 5200, "currentTier": 13, "currentElo": 4900 },
-  "#GYJGJQGL0": { "tier": 17, "elo": 6800, "currentTier": 17, "currentElo": 6800 },
-  "#8QUPULJYR": { "tier": 14, "elo": 5000, "currentTier": 14, "currentElo": 5000 },
-  "#9PJPQLJUL": { "tier": 13, "elo": 4900, "currentTier": 11, "currentElo": 3900 },
-  "#20QLVQRYG": { "tier": 16, "elo": 6000, "currentTier": 16, "currentElo": 6000 },
-  "#9928RV9Q9": { "tier": 17, "elo": 7400, "currentTier": 17, "currentElo": 7300 },
-  "#20PLPQUJL2": { "tier": 14, "elo": 5200, "currentTier": 14, "currentElo": 5100 },
-  "#8U2QLPYJJ": { "tier": 15, "elo": 5700, "currentTier": 15, "currentElo": 5600 },
-  "#QP9CV8PQR": { "tier": 14, "elo": 5200, "currentTier": 13, "currentElo": 4500 },
-  "#22LCLRJJCL": { "tier": 15, "elo": 5700, "currentTier": 14, "currentElo": 5400 },
-  "#UPV0Y2L9": { "tier": 14, "elo": 5100, "currentTier": 14, "currentElo": 5000 },
-  "#20UCRC09QU": { "tier": 15, "elo": 5800, "currentTier": 14, "currentElo": 5400 },
-  "#V0VPYG8U": { "tier": 8, "elo": 2000, "currentTier": 8, "currentElo": 2000 },
-  "#LYYQPJCLQ": { "tier": 15, "elo": 5500, "currentTier": 15, "currentElo": 5500 },
-  "#Y2V9QVQR9": { "tier": 17, "elo": 6800, "currentTier": 17, "currentElo": 6800 },
-  "#2V88VP08GY": { "tier": 16, "elo": 6300, "currentTier": 16, "currentElo": 6000 },
-  "#Q09GYLGJP": { "tier": 13, "elo": 4500, "currentTier": 13, "currentElo": 4500 },
-  "#820QRJUYLV": { "tier": 16, "elo": 6200, "currentTier": 16, "currentElo": 6000 },
-  "#98GY2QUG0": { "tier": 16, "elo": 6100, "currentTier": 16, "currentElo": 6000 },
-  "#800RPGC9CG": { "tier": 10, "elo": 3100, "currentTier": 10, "currentElo": 3100 },
-  "#80J9RJVPQG": { "tier": 14, "elo": 5100, "currentTier": 13, "currentElo": 4700 },
-  "#2UYY2JU8CG": { "tier": 15, "elo": 5700, "currentTier": 15, "currentElo": 5700 },
-  "#80JL2JU98R": { "tier": 10, "elo": 3100, "currentTier": 10, "currentElo": 3100 },
-  "#80CPVPQR0Y": { "tier": 10, "elo": 3100, "currentTier": 10, "currentElo": 3100 },
-  "#LPQLP2YYP": { "tier": 16, "elo": 6000, "currentTier": 16, "currentElo": 6000 },
-  "#RV8QLVG0U": { "tier": 13, "elo": 4800, "currentTier": 13, "currentElo": 4800 }
+  "#9U9V92R2J": {
+    "tier": 20,
+    "elo": 9918,
+    "currentTier": 18,
+    "currentElo": 7966
+  },
+  "#2YYRJQJ90": {
+    "tier": 17,
+    "elo": 7158,
+    "currentTier": 13,
+    "currentElo": 4500
+  },
+  "#8C29RJLYV": {
+    "tier": 19,
+    "elo": 8266,
+    "currentTier": 14,
+    "currentElo": 5055
+  },
+  "#LVGVLR2RQ": {
+    "tier": 16,
+    "elo": 6223,
+    "currentTier": 14,
+    "currentElo": 5116
+  },
+  "#8PQCVJPJR": {
+    "tier": 17,
+    "elo": 6878,
+    "currentTier": 13,
+    "currentElo": 4865
+  },
+  "#GYJGJQGL0": {
+    "tier": 19,
+    "elo": 8670,
+    "currentTier": 17,
+    "currentElo": 6750
+  },
+  "#8QUPULJYR": {
+    "tier": 16,
+    "elo": 6103,
+    "currentTier": 14,
+    "currentElo": 5000
+  },
+  "#9PJPQLJUL": {
+    "tier": 14,
+    "elo": 6997,
+    "currentTier": 11,
+    "currentElo": 3863
+  },
+  "#20QLVQRYG": {
+    "tier": 16,
+    "elo": 6066,
+    "currentTier": 16,
+    "currentElo": 6000
+  },
+  "#9928RV9Q9": {
+    "tier": 19,
+    "elo": 8253,
+    "currentTier": 17,
+    "currentElo": 7306
+  },
+  "#20PLPQUJL2": {
+    "tier": 16,
+    "elo": 6162,
+    "currentTier": 14,
+    "currentElo": 5119
+  },
+  "#8U2QLPYJJ": {
+    "tier": 18,
+    "elo": 7569,
+    "currentTier": 15,
+    "currentElo": 5646
+  },
+  "#QP9CV8PQR": {
+    "tier": 16,
+    "elo": 6252,
+    "currentTier": 13,
+    "currentElo": 4508
+  },
+  "#22LCLRJJCL": {
+    "tier": 15,
+    "elo": 5992,
+    "currentTier": 14,
+    "currentElo": 5356
+  },
+  "#UPV0Y2L9": {
+    "tier": 16,
+    "elo": 6976,
+    "currentTier": 14,
+    "currentElo": 5000
+  },
+  "#20UCRC09QU": {
+    "tier": 17,
+    "elo": 8119,
+    "currentTier": 14,
+    "currentElo": 5429
+  },
+  "#V0VPYG8U": {
+    "tier": 11,
+    "elo": 3991,
+    "currentTier": 8,
+    "currentElo": 2050
+  },
+  "#LYYQPJCLQ": {
+    "tier": 17,
+    "elo": 6903,
+    "currentTier": 15,
+    "currentElo": 5521
+  },
+  "#Y2V9QVQR9": {
+    "tier": 19,
+    "elo": 8252,
+    "currentTier": 17,
+    "currentElo": 6750
+  },
+  "#2V88VP08GY": {
+    "tier": 16,
+    "elo": 6338,
+    "currentTier": 16,
+    "currentElo": 6000
+  },
+  "#Q09GYLGJP": {
+    "tier": 19,
+    "elo": 8304,
+    "currentTier": 13,
+    "currentElo": 4500
+  },
+  "#820QRJUYLV": {
+    "tier": 16,
+    "elo": 6211,
+    "currentTier": 16,
+    "currentElo": 6000
+  },
+  "#98GY2QUG0": {
+    "tier": 19,
+    "elo": 8576,
+    "currentTier": 16,
+    "currentElo": 6030
+  },
+  "#800RPGC9CG": {
+    "tier": 13,
+    "elo": 4546,
+    "currentTier": 10,
+    "currentElo": 3056
+  },
+  "#80J9RJVPQG": {
+    "tier": 16,
+    "elo": 6001,
+    "currentTier": 13,
+    "currentElo": 4692
+  },
+  "#2UYY2JU8CG": {
+    "tier": 16,
+    "elo": 6709,
+    "currentTier": 15,
+    "currentElo": 5724
+  },
+  "#80JL2JU98R": {
+    "tier": 10,
+    "elo": 3062,
+    "currentTier": 10,
+    "currentElo": 3062
+  },
+  "#80CPVPQR0Y": {
+    "tier": 10,
+    "elo": 3080,
+    "currentTier": 10,
+    "currentElo": 3080
+  },
+  "#LPQLP2YYP": {
+    "tier": 16,
+    "elo": 6012,
+    "currentTier": 16,
+    "currentElo": 6012
+  },
+  "#RV8QLVG0U": {
+    "tier": 16,
+    "elo": 6719,
+    "currentTier": 13,
+    "currentElo": 4790
+  }
 }

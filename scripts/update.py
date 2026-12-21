@@ -30,6 +30,7 @@ RANK_RECORDS_PATH = ROOT_DIR / "data" / "rank-records.json"
 PUBLIC_DATA_PATH = ROOT_DIR / "data.json"
 
 DEFAULT_API_BASE = "https://bsproxy.royaleapi.dev/v1"
+DEFAULT_BSINFO_API_BASE = "https://api.bsinfox.com"
 DEFAULT_TIMEZONE = "Europe/Moscow"
 LOCKED_CLUB_TAG = "#RUGLU82Q"
 ROLE_ORDER = {
@@ -40,7 +41,7 @@ ROLE_ORDER = {
 }
 RANKED_TYPES = {"soloranked", "teamranked"}
 MAX_RANKED_TIER = 22
-RANKED_SCHEMA_VERSION = 2
+RANKED_SCHEMA_VERSION = 3
 
 
 def load_timezone(tz_name: str):
@@ -75,15 +76,16 @@ def env_bool(name: str, default: bool = True) -> bool:
 
 def fetch_json(
     url: str,
-    token: str,
+    token: str | None = None,
     timeout: int = 20,
     retries: int = 2,
 ) -> dict[str, Any]:
     headers = {
-        "Authorization": f"Bearer {token}",
         "Accept": "application/json",
-        "User-Agent": "BrawlClubTracker/1.0 (+https://github.com)",
+        "User-Agent": "SnapGsClubTracker/1.0 (+https://github.com/Loloshtom/SnapGs)",
     }
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
     last_error: Exception | None = None
 
     for attempt in range(retries + 1):
@@ -111,7 +113,33 @@ def fetch_json(
     raise RuntimeError(f"Request failed for {url}: {last_error}")
 
 
-def load_rank_records() -> dict[str, dict[str, int | None]]:
+def fetch_bsinfo_ranked(bsinfo_base: str, player_tag: str) -> dict[str, int | None] | None:
+    """Fetch exact current/season/all-time Ranked tier & Elo from BSInfo public API."""
+    clean = normalize_tag(player_tag).lstrip("#")
+    url = f"{bsinfo_base}/player/{urllib.parse.quote(clean, safe='')}"
+    payload = fetch_json(url, token=None, timeout=15, retries=1)
+    data = payload.get("data") if isinstance(payload, dict) else None
+    ranked = data.get("ranked") if isinstance(data, dict) else None
+    if not isinstance(ranked, dict):
+        return None
+
+    def clean_tier(val: Any) -> int | None:
+        return val if isinstance(val, int) and 1 <= val <= MAX_RANKED_TIER else None
+
+    def clean_elo(val: Any) -> int | None:
+        return val if isinstance(val, int) and val >= 0 else None
+
+    return {
+        "currentTier": clean_tier(ranked.get("currentRank")),
+        "currentElo": clean_elo(ranked.get("currentElo")),
+        "seasonHighestTier": clean_tier(ranked.get("seasonHighestRank")),
+        "seasonHighestElo": clean_elo(ranked.get("seasonHighestElo")),
+        "highestTier": clean_tier(ranked.get("highestRank")),
+        "highestElo": clean_elo(ranked.get("highestElo")),
+    }
+
+
+def load_rank_records() -> dict[str, dict[str, Any]]:
     """Load optional seeded Ranked records from data/rank-records.json.
 
     Supports either:
@@ -362,8 +390,10 @@ def fetch_club_and_members(
 def update_tracker() -> None:
     token = (os.getenv("BRAWL_STARS_TOKEN") or "").strip()
     api_base = (os.getenv("API_BASE_URL") or DEFAULT_API_BASE).strip().rstrip("/")
+    bsinfo_base = (os.getenv("BSINFO_API_BASE") or DEFAULT_BSINFO_API_BASE).strip().rstrip("/")
     tz_name = (os.getenv("TIMEZONE") or DEFAULT_TIMEZONE).strip()
     fetch_battlelogs = env_bool("FETCH_BATTLELOGS", True)
+    fetch_bsinfo = env_bool("FETCH_BSINFO", True)
 
     if not token:
         raise SystemExit("Error: BRAWL_STARS_TOKEN environment variable is required.")
@@ -437,7 +467,11 @@ def update_tracker() -> None:
             ranked_tier: int | None = None
             ranked_day_start_tier: int | None = None
             ranked_season_tier: int | None = None
+            ranked_season_elo: int | None = None
+            ranked_day_start_elo: int | None = None
             ranked_peak_tier: int | None = None
+            ranked_peak_elo: int | None = None
+            ranked_elo_exact = False
             ranked_daily_battles = 0
             ranked_daily_wins = 0
             ranked_season_battles = 0
@@ -462,12 +496,24 @@ def update_tracker() -> None:
             ranked_season_tier = (
                 None if (season_rolled_over or reset_ranked_cache) else prev.get("rankedSeasonTier")
             )
+            ranked_season_elo = (
+                None if (season_rolled_over or reset_ranked_cache) else prev.get("rankedSeasonElo")
+            )
             ranked_day_start_tier = (
                 None
                 if reset_ranked_cache
                 else (ranked_tier if day_rolled_over else prev.get("rankedDayStartTier"))
             )
+            ranked_day_start_elo = (
+                None
+                if reset_ranked_cache
+                else (ranked_season_elo if day_rolled_over else prev.get("rankedDayStartElo"))
+            )
             ranked_peak_tier = None if reset_ranked_cache else prev.get("rankedPeakTier")
+            ranked_peak_elo = None if reset_ranked_cache else prev.get("rankedPeakElo")
+            ranked_elo_exact = (
+                False if reset_ranked_cache else bool(prev.get("rankedEloExact", False))
+            )
             ranked_daily_battles = (
                 0 if (day_rolled_over or reset_ranked_cache) else int(prev.get("rankedDailyBattles", 0))
             )
@@ -536,19 +582,51 @@ def update_tracker() -> None:
                 print(f"[warn] Battlelog fetch failed for {name} ({tag}): {exc}", file=sys.stderr)
             time.sleep(0.08)
 
-        ranked_peak_elo: int | None = None
-        ranked_season_elo: int | None = None
+        bsinfo_data: dict[str, int | None] | None = None
+        if fetch_bsinfo:
+            try:
+                bsinfo_data = fetch_bsinfo_ranked(bsinfo_base, tag)
+            except Exception as exc:
+                print(f"[warn] BSInfo fetch failed for {name} ({tag}): {exc}", file=sys.stderr)
+            time.sleep(0.22)
+
+        if bsinfo_data:
+            cur_t = bsinfo_data.get("currentTier")
+            cur_e = bsinfo_data.get("currentElo")
+            high_t = bsinfo_data.get("highestTier")
+            high_e = bsinfo_data.get("highestElo")
+
+            if isinstance(cur_t, int):
+                ranked_tier = cur_t
+                ranked_season_tier = cur_t
+                if ranked_day_start_tier is None:
+                    ranked_day_start_tier = cur_t
+            if isinstance(cur_e, int):
+                ranked_season_elo = cur_e
+                ranked_elo_exact = True
+                if ranked_day_start_elo is None:
+                    ranked_day_start_elo = cur_e
+            if isinstance(high_t, int):
+                if ranked_peak_tier is None or high_t > ranked_peak_tier:
+                    ranked_peak_tier = high_t
+            if isinstance(high_e, int):
+                if ranked_peak_elo is None or high_e > ranked_peak_elo:
+                    ranked_peak_elo = high_e
+                ranked_elo_exact = True
+
+        # Fallback seed file (only fills missing values or raises peaks)
         seed = seeded_records.get(tag)
-        if seed:
+        if seed and not bsinfo_data:
             seed_tier = seed.get("tier")
             if isinstance(seed_tier, int) and (
                 ranked_peak_tier is None or seed_tier > ranked_peak_tier
             ):
                 ranked_peak_tier = seed_tier
             seed_elo = seed.get("elo")
-            if isinstance(seed_elo, int):
+            if isinstance(seed_elo, int) and (
+                ranked_peak_elo is None or seed_elo > ranked_peak_elo
+            ):
                 ranked_peak_elo = seed_elo
-            # Fill current season rank/elo only when live battlelog hasn't observed a match yet
             seed_cur_tier = seed.get("currentTier")
             if ranked_season_tier is None and isinstance(seed_cur_tier, int):
                 ranked_season_tier = seed_cur_tier
@@ -557,8 +635,14 @@ def update_tracker() -> None:
             if ranked_day_start_tier is None and isinstance(seed_cur_tier, int):
                 ranked_day_start_tier = seed_cur_tier
             seed_cur_elo = seed.get("currentElo")
-            if isinstance(seed_cur_elo, int) and ranked_season_tier == seed_cur_tier:
+            if (
+                ranked_season_elo is None
+                and isinstance(seed_cur_elo, int)
+                and ranked_season_tier == seed_cur_tier
+            ):
                 ranked_season_elo = seed_cur_elo
+                if ranked_day_start_elo is None:
+                    ranked_day_start_elo = seed_cur_elo
 
         daily_gain = trophies - daily_start
         weekly_gain = trophies - weekly_start
@@ -577,6 +661,11 @@ def update_tracker() -> None:
             if isinstance(ranked_tier, int) and isinstance(ranked_day_start_tier, int)
             else None
         )
+        ranked_daily_elo_delta = (
+            ranked_season_elo - ranked_day_start_elo
+            if isinstance(ranked_season_elo, int) and isinstance(ranked_day_start_elo, int)
+            else None
+        )
 
         next_members_state[tag] = {
             "name": name,
@@ -593,7 +682,11 @@ def update_tracker() -> None:
             "rankedTier": ranked_tier,
             "rankedDayStartTier": ranked_day_start_tier,
             "rankedSeasonTier": ranked_season_tier,
+            "rankedSeasonElo": ranked_season_elo,
+            "rankedDayStartElo": ranked_day_start_elo,
             "rankedPeakTier": ranked_peak_tier,
+            "rankedPeakElo": ranked_peak_elo,
+            "rankedEloExact": ranked_elo_exact,
             "rankedDailyBattles": ranked_daily_battles,
             "rankedDailyWins": ranked_daily_wins,
             "rankedSeasonBattles": ranked_season_battles,
@@ -632,7 +725,9 @@ def update_tracker() -> None:
                 "rankedSeasonElo": ranked_season_elo,
                 "rankedPeakTier": ranked_peak_tier,
                 "rankedPeakElo": ranked_peak_elo,
+                "rankedEloExact": ranked_elo_exact,
                 "rankedDailyDelta": ranked_daily_delta,
+                "rankedDailyEloDelta": ranked_daily_elo_delta,
                 "rankedDailyBattles": ranked_daily_battles,
                 "rankedDailyWins": ranked_daily_wins,
                 "rankedSeasonBattles": ranked_season_battles,
