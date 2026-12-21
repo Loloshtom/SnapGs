@@ -1,0 +1,28 @@
+{
+  "isDemo": false,
+  "updatedAt": null,
+  "timezone": "Europe/Moscow",
+  "dayKey": "",
+  "weekKey": "",
+  "seasonKey": "",
+  "battlelogsEnabled": true,
+  "club": {
+    "tag": "#RUGLU82Q",
+    "name": "Клуб #RUGLU82Q",
+    "description": "",
+    "type": "open",
+    "badgeId": 8000000,
+    "requiredTrophies": 0,
+    "trophies": 0,
+    "memberCount": 0
+  },
+  "summary": {
+    "totalTrophies": 0,
+    "totalDailyGain": 0,
+    "totalWeeklyGain": 0,
+    "totalAllTimeGain": 0,
+    "totalWeeklyBattles": 0,
+    "activeToday": 0
+  },
+  "members": []
+}

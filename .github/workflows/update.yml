@@ -1,0 +1,46 @@
+name: Update Brawl Stars Club Data
+
+on:
+  schedule:
+    # Runs every 30 minutes (UTC). GitHub may delay cron jobs slightly under load.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brawl-club-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update club statistics
+        env:
+          BRAWL_STARS_TOKEN: ${{ secrets.BRAWL_STARS_TOKEN }}
+          TIMEZONE: ${{ vars.TIMEZONE || 'Europe/Moscow' }}
+          API_BASE_URL: ${{ vars.API_BASE_URL || 'https://bsproxy.royaleapi.dev/v1' }}
+          FETCH_BATTLELOGS: ${{ vars.FETCH_BATTLELOGS || 'true' }}
+        run: python scripts/update.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json data/state.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update club stats [skip ci]"
+          git push
