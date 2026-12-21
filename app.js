@@ -231,6 +231,10 @@ function renderSeasonRanked(member) {
     return `<span class="zero">—</span>`;
   }
   const subLines = buildRankedSubLines(member);
+  const seasonElo = member.rankedSeasonElo;
+  if (typeof seasonElo === "number" && subLines.length === 0) {
+    subLines.push(`~${fmtNumber(seasonElo)} Elo`);
+  }
   return `
     <div class="rank-cell">
       <div class="rank-text">
@@ -244,12 +248,12 @@ function renderSeasonRanked(member) {
 
 function brawlifyClubUrl(tag) {
   const clean = String(tag || "").replace(/^#/, "").toUpperCase();
-  return clean ? `https://brawlify.com/stats/club/${encodeURIComponent(clean)}` : "";
+  return clean ? `https://brawlify.com/club/${encodeURIComponent(clean)}/members` : "";
 }
 
 function brawlifyProfileUrl(tag) {
   const clean = String(tag || "").replace(/^#/, "").toUpperCase();
-  return clean ? `https://brawlify.com/stats/profile/${encodeURIComponent(clean)}` : "";
+  return clean ? `https://brawlify.com/player/${encodeURIComponent(clean)}` : "";
 }
 
 function renderPlayerNameLink(member) {
@@ -269,7 +273,7 @@ function renderPeakRanked(member) {
     <div class="rank-cell">
       <div class="rank-text">
         <span class="rank-name">${formatRankedTier(peak)}</span>
-        ${typeof elo === "number" ? `<span class="sub-val">${fmtNumber(elo)} Elo</span>` : ""}
+        ${typeof elo === "number" ? `<span class="sub-val">~${fmtNumber(elo)} Elo</span>` : ""}
       </div>
       ${renderRankIcon(peak)}
     </div>
@@ -491,6 +495,13 @@ function renderMembersCards(members) {
 
       const seasonTier = m.rankedSeasonTier ?? m.rankedTier;
       const seasonLines = typeof seasonTier === "number" ? buildRankedSubLines(m) : [];
+      if (
+        typeof seasonTier === "number" &&
+        typeof m.rankedSeasonElo === "number" &&
+        seasonLines.length === 0
+      ) {
+        seasonLines.push(`~${fmtNumber(m.rankedSeasonElo)} Elo`);
+      }
       const peakTier = m.rankedPeakTier;
 
       return `
@@ -560,7 +571,7 @@ function renderMembersCards(members) {
               <div class="card-rank-info">
                 <span class="card-stat-label">Рекорд ранга</span>
                 <span class="rank-name">${typeof peakTier === "number" ? formatRankedTier(peakTier) : "—"}</span>
-                ${typeof m.rankedPeakElo === "number" ? `<span class="card-stat-sub">${fmtNumber(m.rankedPeakElo)} Elo</span>` : ""}
+                ${typeof m.rankedPeakElo === "number" ? `<span class="card-stat-sub">~${fmtNumber(m.rankedPeakElo)} Elo</span>` : ""}
               </div>
               ${typeof peakTier === "number" ? renderRankIcon(peakTier) : ""}
             </div>

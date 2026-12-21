@@ -112,12 +112,12 @@ def fetch_json(
 
 
 def load_rank_records() -> dict[str, dict[str, int | None]]:
-    """Load optional seeded all-time Ranked records from data/rank-records.json.
+    """Load optional seeded Ranked records from data/rank-records.json.
 
     Supports either:
       { "#TAG": 20 }
     or:
-      { "#TAG": { "tier": 20, "elo": 10320 } }
+      { "#TAG": { "tier": 20, "elo": 10320, "currentTier": 18, "currentElo": 7900 } }
     """
     if not RANK_RECORDS_PATH.exists():
         return {}
@@ -130,6 +130,12 @@ def load_rank_records() -> dict[str, dict[str, int | None]]:
     if not isinstance(raw, dict):
         return {}
 
+    def clean_tier(val: Any) -> int | None:
+        return val if isinstance(val, int) and 1 <= val <= MAX_RANKED_TIER else None
+
+    def clean_elo(val: Any) -> int | None:
+        return val if isinstance(val, int) and val >= 0 else None
+
     parsed: dict[str, dict[str, int | None]] = {}
     for k, v in raw.items():
         if not isinstance(k, str):
@@ -137,17 +143,22 @@ def load_rank_records() -> dict[str, dict[str, int | None]]:
         tag = normalize_tag(k)
         tier: int | None = None
         elo: int | None = None
-        if isinstance(v, int) and 1 <= v <= MAX_RANKED_TIER:
-            tier = v
+        current_tier: int | None = None
+        current_elo: int | None = None
+        if isinstance(v, int):
+            tier = clean_tier(v)
         elif isinstance(v, dict):
-            raw_tier = v.get("tier")
-            raw_elo = v.get("elo")
-            if isinstance(raw_tier, int) and 1 <= raw_tier <= MAX_RANKED_TIER:
-                tier = raw_tier
-            if isinstance(raw_elo, int) and raw_elo >= 0:
-                elo = raw_elo
-        if tier is not None or elo is not None:
-            parsed[tag] = {"tier": tier, "elo": elo}
+            tier = clean_tier(v.get("tier"))
+            elo = clean_elo(v.get("elo"))
+            current_tier = clean_tier(v.get("currentTier"))
+            current_elo = clean_elo(v.get("currentElo"))
+        if any(x is not None for x in (tier, elo, current_tier, current_elo)):
+            parsed[tag] = {
+                "tier": tier,
+                "elo": elo,
+                "currentTier": current_tier,
+                "currentElo": current_elo,
+            }
     return parsed
 
 
@@ -526,6 +537,7 @@ def update_tracker() -> None:
             time.sleep(0.08)
 
         ranked_peak_elo: int | None = None
+        ranked_season_elo: int | None = None
         seed = seeded_records.get(tag)
         if seed:
             seed_tier = seed.get("tier")
@@ -536,6 +548,17 @@ def update_tracker() -> None:
             seed_elo = seed.get("elo")
             if isinstance(seed_elo, int):
                 ranked_peak_elo = seed_elo
+            # Fill current season rank/elo only when live battlelog hasn't observed a match yet
+            seed_cur_tier = seed.get("currentTier")
+            if ranked_season_tier is None and isinstance(seed_cur_tier, int):
+                ranked_season_tier = seed_cur_tier
+            if ranked_tier is None and isinstance(seed_cur_tier, int):
+                ranked_tier = seed_cur_tier
+            if ranked_day_start_tier is None and isinstance(seed_cur_tier, int):
+                ranked_day_start_tier = seed_cur_tier
+            seed_cur_elo = seed.get("currentElo")
+            if isinstance(seed_cur_elo, int) and ranked_season_tier == seed_cur_tier:
+                ranked_season_elo = seed_cur_elo
 
         daily_gain = trophies - daily_start
         weekly_gain = trophies - weekly_start
@@ -606,6 +629,7 @@ def update_tracker() -> None:
                 "weeklyWinrate": weekly_winrate,
                 "rankedTier": ranked_tier,
                 "rankedSeasonTier": ranked_season_tier,
+                "rankedSeasonElo": ranked_season_elo,
                 "rankedPeakTier": ranked_peak_tier,
                 "rankedPeakElo": ranked_peak_elo,
                 "rankedDailyDelta": ranked_daily_delta,

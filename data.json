@@ -57,7 +57,9 @@
       "rankedSeasonBattles": 2,
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 2,
-      "rankedAllTimeWins": 2
+      "rankedAllTimeWins": 2,
+      "rankedSeasonElo": 7900,
+      "rankedPeakElo": 7900
     },
     {
       "tag": "#2YYRJQJ90",
@@ -91,7 +93,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 4500,
+      "rankedPeakElo": 4700
     },
     {
       "tag": "#8C29RJLYV",
@@ -116,16 +120,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 14,
+      "rankedSeasonTier": 14,
+      "rankedPeakTier": 14,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5100,
+      "rankedPeakElo": 5100
     },
     {
       "tag": "#LVGVLR2RQ",
@@ -159,7 +165,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5100,
+      "rankedPeakElo": 5100
     },
     {
       "tag": "#8PQCVJPJR",
@@ -184,16 +192,18 @@
       "weeklyBattles": 1,
       "weeklyWins": 1,
       "weeklyWinrate": 100,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 13,
+      "rankedSeasonTier": 13,
+      "rankedPeakTier": 14,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 4900,
+      "rankedPeakElo": 5200
     },
     {
       "tag": "#GYJGJQGL0",
@@ -218,16 +228,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 17,
+      "rankedSeasonTier": 17,
+      "rankedPeakTier": 17,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 6800,
+      "rankedPeakElo": 6800
     },
     {
       "tag": "#8QUPULJYR",
@@ -252,16 +264,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 14,
+      "rankedSeasonTier": 14,
+      "rankedPeakTier": 14,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5000,
+      "rankedPeakElo": 5000
     },
     {
       "tag": "#9PJPQLJUL",
@@ -286,16 +300,18 @@
       "weeklyBattles": 3,
       "weeklyWins": 1,
       "weeklyWinrate": 33,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 11,
+      "rankedSeasonTier": 11,
+      "rankedPeakTier": 13,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 3900,
+      "rankedPeakElo": 4900
     },
     {
       "tag": "#20QLVQRYG",
@@ -329,7 +345,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 6000,
+      "rankedPeakElo": 6000
     },
     {
       "tag": "#9928RV9Q9",
@@ -354,16 +372,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 17,
+      "rankedSeasonTier": 17,
+      "rankedPeakTier": 17,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 7300,
+      "rankedPeakElo": 7400
     },
     {
       "tag": "#20PLPQUJL2",
@@ -397,7 +417,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5100,
+      "rankedPeakElo": 5200
     },
     {
       "tag": "#8U2QLPYJJ",
@@ -431,7 +453,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5600,
+      "rankedPeakElo": 5700
     },
     {
       "tag": "#QP9CV8PQR",
@@ -456,16 +480,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 13,
+      "rankedSeasonTier": 13,
+      "rankedPeakTier": 14,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 4500,
+      "rankedPeakElo": 5200
     },
     {
       "tag": "#22LCLRJJCL",
@@ -499,7 +525,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5400,
+      "rankedPeakElo": 5700
     },
     {
       "tag": "#UPV0Y2L9",
@@ -524,16 +552,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 14,
+      "rankedSeasonTier": 14,
+      "rankedPeakTier": 14,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5000,
+      "rankedPeakElo": 5100
     },
     {
       "tag": "#20UCRC09QU",
@@ -558,16 +588,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 14,
+      "rankedSeasonTier": 14,
+      "rankedPeakTier": 15,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5400,
+      "rankedPeakElo": 5800
     },
     {
       "tag": "#V0VPYG8U",
@@ -594,14 +626,15 @@
       "weeklyWinrate": null,
       "rankedTier": 7,
       "rankedSeasonTier": 7,
-      "rankedPeakTier": 7,
+      "rankedPeakTier": 8,
       "rankedDailyDelta": 0,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedPeakElo": 2000
     },
     {
       "tag": "#LYYQPJCLQ",
@@ -626,16 +659,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 15,
+      "rankedSeasonTier": 15,
+      "rankedPeakTier": 15,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5500,
+      "rankedPeakElo": 5500
     },
     {
       "tag": "#Y2V9QVQR9",
@@ -660,16 +695,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 17,
+      "rankedSeasonTier": 17,
+      "rankedPeakTier": 17,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 6800,
+      "rankedPeakElo": 6800
     },
     {
       "tag": "#2V88VP08GY",
@@ -694,16 +731,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 16,
+      "rankedSeasonTier": 16,
+      "rankedPeakTier": 16,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 6000,
+      "rankedPeakElo": 6300
     },
     {
       "tag": "#Q09GYLGJP",
@@ -728,16 +767,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 13,
+      "rankedSeasonTier": 13,
+      "rankedPeakTier": 13,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 4500,
+      "rankedPeakElo": 4500
     },
     {
       "tag": "#820QRJUYLV",
@@ -771,7 +812,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 6000,
+      "rankedPeakElo": 6200
     },
     {
       "tag": "#98GY2QUG0",
@@ -805,7 +848,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 6000,
+      "rankedPeakElo": 6100
     },
     {
       "tag": "#800RPGC9CG",
@@ -839,7 +884,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 3100,
+      "rankedPeakElo": 3100
     },
     {
       "tag": "#80J9RJVPQG",
@@ -873,7 +920,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 4700,
+      "rankedPeakElo": 5100
     },
     {
       "tag": "#2UYY2JU8CG",
@@ -907,7 +956,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 5700,
+      "rankedPeakElo": 5700
     },
     {
       "tag": "#80JL2JU98R",
@@ -932,16 +983,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 10,
+      "rankedSeasonTier": 10,
+      "rankedPeakTier": 10,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 3100,
+      "rankedPeakElo": 3100
     },
     {
       "tag": "#80CPVPQR0Y",
@@ -966,16 +1019,18 @@
       "weeklyBattles": 0,
       "weeklyWins": 0,
       "weeklyWinrate": null,
-      "rankedTier": null,
-      "rankedSeasonTier": null,
-      "rankedPeakTier": null,
+      "rankedTier": 10,
+      "rankedSeasonTier": 10,
+      "rankedPeakTier": 10,
       "rankedDailyDelta": null,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 3100,
+      "rankedPeakElo": 3100
     },
     {
       "tag": "#LPQLP2YYP",
@@ -1002,14 +1057,15 @@
       "weeklyWinrate": null,
       "rankedTier": 15,
       "rankedSeasonTier": 15,
-      "rankedPeakTier": 15,
+      "rankedPeakTier": 16,
       "rankedDailyDelta": 0,
       "rankedDailyBattles": 0,
       "rankedDailyWins": 0,
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedPeakElo": 6000
     },
     {
       "tag": "#RV8QLVG0U",
@@ -1043,7 +1099,9 @@
       "rankedSeasonBattles": 0,
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0
+      "rankedAllTimeWins": 0,
+      "rankedSeasonElo": 4800,
+      "rankedPeakElo": 4800
     }
   ]
 }
