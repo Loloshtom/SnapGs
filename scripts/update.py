@@ -37,8 +37,9 @@ ROLE_ORDER = {
     "senior": 2,
     "member": 3,
 }
-RANKED_TYPES = {"soloranked", "teamranked", "ranked"}
+RANKED_TYPES = {"soloranked", "teamranked"}
 MAX_RANKED_TIER = 22
+RANKED_SCHEMA_VERSION = 2
 
 
 def load_timezone(tz_name: str):
@@ -143,9 +144,18 @@ def get_season_key(dt: datetime) -> str:
 
 
 def is_ranked_entry(entry: dict[str, Any]) -> bool:
+    """Return True only for genuine Ranked Mode matches (Power League).
+
+    IMPORTANT: In Supercell's official Brawl Stars API, `battle.type == "ranked"`
+    denotes normal TROPHY LADDER matches — NOT competitive Ranked Mode!
+    Competitive Ranked Mode matches use `soloRanked` or `teamRanked` and never
+    include `trophyChange`.
+    """
     battle = entry.get("battle") or {}
+    if battle.get("trophyChange") is not None:
+        return False
     btype = str(battle.get("type") or "").lower()
-    return btype in RANKED_TYPES or "ranked" in btype
+    return btype in RANKED_TYPES
 
 
 def extract_player_ranked_tier(entry: dict[str, Any], player_tag: str) -> int | None:
@@ -186,9 +196,9 @@ def analyze_battlelog(
 ) -> dict[str, Any]:
     """Process battlelog items strictly newer than last_battle_time.
 
-    Also inspects the full list (chronologically newest first) to detect the
-    latest observed Ranked tier so newly initialized players get their current
-    tier immediately without double-counting historical matches.
+    Also inspects the full list to detect the latest observed Ranked tier so
+    newly initialized players get their current tier immediately without
+    double-counting historical matches.
     """
     new_battles = 0
     new_wins = 0
@@ -198,9 +208,14 @@ def analyze_battlelog(
     latest_ranked_tier: int | None = None
     latest_ranked_time = ""
     peak_ranked_tier: int | None = None
+    battle_types_seen: dict[str, int] = {}
+    ranked_tiers_seen: list[int] = []
 
-    # Sort oldest -> newest only for reliable peak tracking; pick newest tier explicitly
     for entry in items:
+        battle = entry.get("battle") or {}
+        btype = str(battle.get("type") or "unknown")
+        battle_types_seen[btype] = battle_types_seen.get(btype, 0) + 1
+
         battle_time = str(entry.get("battleTime") or "")
         if not battle_time:
             continue
@@ -209,6 +224,7 @@ def analyze_battlelog(
 
         tier = extract_player_ranked_tier(entry, player_tag)
         if tier is not None:
+            ranked_tiers_seen.append(tier)
             if battle_time > latest_ranked_time:
                 latest_ranked_time = battle_time
                 latest_ranked_tier = tier
@@ -233,6 +249,8 @@ def analyze_battlelog(
         "newest_time": newest_time,
         "latest_ranked_tier": latest_ranked_tier,
         "peak_ranked_tier": peak_ranked_tier,
+        "battle_types_seen": battle_types_seen,
+        "ranked_tiers_seen": ranked_tiers_seen,
     }
 
 
@@ -319,6 +337,7 @@ def update_tracker() -> None:
     day_rolled_over = prev_day != day_key
     week_rolled_over = prev_week != week_key
     season_rolled_over = prev_season != season_key
+    reset_ranked_cache = int(state.get("rankedSchemaVersion") or 1) < RANKED_SCHEMA_VERSION
 
     if day_rolled_over:
         print(f"[info] Day rollover detected: {prev_day} -> {day_key}")
@@ -326,6 +345,8 @@ def update_tracker() -> None:
         print(f"[info] Week rollover detected: {prev_week} -> {week_key}")
     if season_rolled_over:
         print(f"[info] Season rollover detected: {prev_season} -> {season_key}")
+    if reset_ranked_cache:
+        print(f"[info] Ranked schema upgraded to v{RANKED_SCHEMA_VERSION}: rebuilding ranked tiers cleanly.")
 
     current_tags = {normalize_tag(m["tag"]) for m in raw_members if "tag" in m}
     removed_tags = sorted(set(prev_members.keys()) - current_tags)
@@ -384,16 +405,38 @@ def update_tracker() -> None:
             all_time_wins = int(prev.get("allTimeWins", prev.get("weeklyWins", 0)))
             daily_battles = 0 if day_rolled_over else int(prev.get("dailyBattles", 0))
             daily_wins = 0 if day_rolled_over else int(prev.get("dailyWins", 0))
-            ranked_tier = prev.get("rankedTier")
-            ranked_season_tier = None if season_rolled_over else prev.get("rankedSeasonTier")
-            ranked_day_start_tier = ranked_tier if day_rolled_over else prev.get("rankedDayStartTier")
-            ranked_peak_tier = prev.get("rankedPeakTier")
-            ranked_daily_battles = 0 if day_rolled_over else int(prev.get("rankedDailyBattles", 0))
-            ranked_daily_wins = 0 if day_rolled_over else int(prev.get("rankedDailyWins", 0))
-            ranked_season_battles = 0 if season_rolled_over else int(prev.get("rankedSeasonBattles", 0))
-            ranked_season_wins = 0 if season_rolled_over else int(prev.get("rankedSeasonWins", 0))
-            ranked_all_time_battles = int(prev.get("rankedAllTimeBattles", 0))
-            ranked_all_time_wins = int(prev.get("rankedAllTimeWins", 0))
+            ranked_tier = None if reset_ranked_cache else prev.get("rankedTier")
+            ranked_season_tier = (
+                None if (season_rolled_over or reset_ranked_cache) else prev.get("rankedSeasonTier")
+            )
+            ranked_day_start_tier = (
+                None
+                if reset_ranked_cache
+                else (ranked_tier if day_rolled_over else prev.get("rankedDayStartTier"))
+            )
+            ranked_peak_tier = None if reset_ranked_cache else prev.get("rankedPeakTier")
+            ranked_daily_battles = (
+                0 if (day_rolled_over or reset_ranked_cache) else int(prev.get("rankedDailyBattles", 0))
+            )
+            ranked_daily_wins = (
+                0 if (day_rolled_over or reset_ranked_cache) else int(prev.get("rankedDailyWins", 0))
+            )
+            ranked_season_battles = (
+                0
+                if (season_rolled_over or reset_ranked_cache)
+                else int(prev.get("rankedSeasonBattles", 0))
+            )
+            ranked_season_wins = (
+                0
+                if (season_rolled_over or reset_ranked_cache)
+                else int(prev.get("rankedSeasonWins", 0))
+            )
+            ranked_all_time_battles = (
+                0 if reset_ranked_cache else int(prev.get("rankedAllTimeBattles", 0))
+            )
+            ranked_all_time_wins = (
+                0 if reset_ranked_cache else int(prev.get("rankedAllTimeWins", 0))
+            )
             last_battle_time = str(prev.get("lastBattleTime") or "")
 
         if fetch_battlelogs:
@@ -432,6 +475,10 @@ def update_tracker() -> None:
                         peak_seen = res["peak_ranked_tier"]
                         if ranked_peak_tier is None or peak_seen > ranked_peak_tier:
                             ranked_peak_tier = peak_seen
+                    print(
+                        f"[ranked] {name} ({tag}): types={res['battle_types_seen']} "
+                        f"tiers={res['ranked_tiers_seen'][:8]}"
+                    )
             except Exception as exc:
                 print(f"[warn] Battlelog fetch failed for {name} ({tag}): {exc}", file=sys.stderr)
             time.sleep(0.08)
@@ -533,6 +580,7 @@ def update_tracker() -> None:
         "dayKey": day_key,
         "weekKey": week_key,
         "seasonKey": season_key,
+        "rankedSchemaVersion": RANKED_SCHEMA_VERSION,
         "updatedAt": now_iso,
         "members": next_members_state,
     }
