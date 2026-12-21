@@ -242,14 +242,35 @@ function renderSeasonRanked(member) {
   `;
 }
 
+function brawlifyClubUrl(tag) {
+  const clean = String(tag || "").replace(/^#/, "").toUpperCase();
+  return clean ? `https://brawlify.com/stats/club/${encodeURIComponent(clean)}` : "";
+}
+
+function brawlifyProfileUrl(tag) {
+  const clean = String(tag || "").replace(/^#/, "").toUpperCase();
+  return clean ? `https://brawlify.com/stats/profile/${encodeURIComponent(clean)}` : "";
+}
+
+function renderPlayerNameLink(member) {
+  const name = escapeHtml(member.name);
+  const url = brawlifyProfileUrl(member.tag);
+  if (!url) return `<div class="player-name">${name}</div>`;
+  return `<a class="player-name player-link" href="${url}" target="_blank" rel="noopener noreferrer" title="Открыть профиль на Brawlify">${name}</a>`;
+}
+
 function renderPeakRanked(member) {
   const peak = member.rankedPeakTier;
   if (typeof peak !== "number") {
     return `<span class="zero">—</span>`;
   }
+  const elo = member.rankedPeakElo;
   return `
     <div class="rank-cell">
-      <span class="rank-name">${formatRankedTier(peak)}</span>
+      <div class="rank-text">
+        <span class="rank-name">${formatRankedTier(peak)}</span>
+        ${typeof elo === "number" ? `<span class="sub-val">${fmtNumber(elo)} Elo</span>` : ""}
+      </div>
       ${renderRankIcon(peak)}
     </div>
   `;
@@ -287,6 +308,9 @@ function renderHeaderAndSummary(data) {
   document.title = `${club.name || "Клуб"} — Трекер`;
   document.getElementById("clubName").textContent = club.name || "Клуб Brawl Stars";
   document.getElementById("clubTag").textContent = club.tag || "#—";
+  const brawlifyBtn = document.getElementById("clubBrawlifyLink");
+  const clubUrl = brawlifyClubUrl(club.tag);
+  if (brawlifyBtn && clubUrl) brawlifyBtn.href = clubUrl;
   document.getElementById("clubDescription").textContent = club.description || "";
   document.getElementById("updatedAtText").textContent = formatUpdatedAt(data.updatedAt);
 
@@ -403,7 +427,7 @@ function renderMembersTable(members) {
             <div class="player">
               ${renderAvatar(m)}
               <div style="min-width:0">
-                <div class="player-name">${escapeHtml(m.name)}</div>
+                ${renderPlayerNameLink(m)}
                 <div class="player-tag">${escapeHtml(m.tag)}</div>
               </div>
             </div>
@@ -477,7 +501,7 @@ function renderMembersCards(members) {
               ${renderAvatar(m)}
               <div style="min-width:0">
                 <div class="card-name-row">
-                  <span class="player-name">${escapeHtml(m.name)}</span>
+                  ${renderPlayerNameLink(m)}
                 </div>
                 <div class="player-tag">${escapeHtml(m.tag)} · <span class="${roleClass}">${roleLabel}</span></div>
               </div>
@@ -536,6 +560,7 @@ function renderMembersCards(members) {
               <div class="card-rank-info">
                 <span class="card-stat-label">Рекорд ранга</span>
                 <span class="rank-name">${typeof peakTier === "number" ? formatRankedTier(peakTier) : "—"}</span>
+                ${typeof m.rankedPeakElo === "number" ? `<span class="card-stat-sub">${fmtNumber(m.rankedPeakElo)} Elo</span>` : ""}
               </div>
               ${typeof peakTier === "number" ? renderRankIcon(peakTier) : ""}
             </div>

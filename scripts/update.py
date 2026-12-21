@@ -26,6 +26,7 @@ except ImportError:  # pragma: no cover
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 STATE_PATH = ROOT_DIR / "data" / "state.json"
+RANK_RECORDS_PATH = ROOT_DIR / "data" / "rank-records.json"
 PUBLIC_DATA_PATH = ROOT_DIR / "data.json"
 
 DEFAULT_API_BASE = "https://bsproxy.royaleapi.dev/v1"
@@ -108,6 +109,46 @@ def fetch_json(
             raise RuntimeError(f"Request failed for {url}: {exc}") from exc
 
     raise RuntimeError(f"Request failed for {url}: {last_error}")
+
+
+def load_rank_records() -> dict[str, dict[str, int | None]]:
+    """Load optional seeded all-time Ranked records from data/rank-records.json.
+
+    Supports either:
+      { "#TAG": 20 }
+    or:
+      { "#TAG": { "tier": 20, "elo": 10320 } }
+    """
+    if not RANK_RECORDS_PATH.exists():
+        return {}
+    try:
+        raw = json.loads(RANK_RECORDS_PATH.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"[warn] Could not read {RANK_RECORDS_PATH}: {exc}", file=sys.stderr)
+        return {}
+
+    if not isinstance(raw, dict):
+        return {}
+
+    parsed: dict[str, dict[str, int | None]] = {}
+    for k, v in raw.items():
+        if not isinstance(k, str):
+            continue
+        tag = normalize_tag(k)
+        tier: int | None = None
+        elo: int | None = None
+        if isinstance(v, int) and 1 <= v <= MAX_RANKED_TIER:
+            tier = v
+        elif isinstance(v, dict):
+            raw_tier = v.get("tier")
+            raw_elo = v.get("elo")
+            if isinstance(raw_tier, int) and 1 <= raw_tier <= MAX_RANKED_TIER:
+                tier = raw_tier
+            if isinstance(raw_elo, int) and raw_elo >= 0:
+                elo = raw_elo
+        if tier is not None or elo is not None:
+            parsed[tag] = {"tier": tier, "elo": elo}
+    return parsed
 
 
 def load_state() -> dict[str, Any]:
@@ -328,6 +369,7 @@ def update_tracker() -> None:
     club_data, raw_members = fetch_club_and_members(api_base, club_tag, token)
 
     state = load_state()
+    seeded_records = load_rank_records()
     same_club = state.get("clubTag") == club_tag
     prev_day = state.get("dayKey") if same_club else day_key
     prev_week = state.get("weekKey") if same_club else week_key
@@ -483,6 +525,18 @@ def update_tracker() -> None:
                 print(f"[warn] Battlelog fetch failed for {name} ({tag}): {exc}", file=sys.stderr)
             time.sleep(0.08)
 
+        ranked_peak_elo: int | None = None
+        seed = seeded_records.get(tag)
+        if seed:
+            seed_tier = seed.get("tier")
+            if isinstance(seed_tier, int) and (
+                ranked_peak_tier is None or seed_tier > ranked_peak_tier
+            ):
+                ranked_peak_tier = seed_tier
+            seed_elo = seed.get("elo")
+            if isinstance(seed_elo, int):
+                ranked_peak_elo = seed_elo
+
         daily_gain = trophies - daily_start
         weekly_gain = trophies - weekly_start
         all_time_gain = trophies - initial_trophies
@@ -553,6 +607,7 @@ def update_tracker() -> None:
                 "rankedTier": ranked_tier,
                 "rankedSeasonTier": ranked_season_tier,
                 "rankedPeakTier": ranked_peak_tier,
+                "rankedPeakElo": ranked_peak_elo,
                 "rankedDailyDelta": ranked_daily_delta,
                 "rankedDailyBattles": ranked_daily_battles,
                 "rankedDailyWins": ranked_daily_wins,
