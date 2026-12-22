@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-22T22:31:07+03:00",
+  "updatedAt": "2026-12-22T22:45:56+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -41,12 +41,12 @@
       "initialTrophies": 92906,
       "dailyStartTrophies": 92906,
       "weeklyStartTrophies": 92906,
-      "dailyBattles": 15,
-      "dailyWins": 7,
-      "weeklyBattles": 15,
-      "weeklyWins": 7,
-      "allTimeBattles": 15,
-      "allTimeWins": 7,
+      "dailyBattles": 16,
+      "dailyWins": 8,
+      "weeklyBattles": 16,
+      "weeklyWins": 8,
+      "allTimeBattles": 16,
+      "allTimeWins": 8,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -61,7 +61,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 12,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261222T145540.000Z"
+      "lastBattleTime": "20261222T194358.000Z"
     },
     "#LVGVLR2RQ": {
       "name": "mab1X🥷🏼🚯",
@@ -181,12 +181,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 81880,
       "weeklyStartTrophies": 81880,
-      "dailyBattles": 49,
-      "dailyWins": 25,
-      "weeklyBattles": 49,
-      "weeklyWins": 25,
-      "allTimeBattles": 49,
-      "allTimeWins": 25,
+      "dailyBattles": 54,
+      "dailyWins": 27,
+      "weeklyBattles": 54,
+      "weeklyWins": 27,
+      "allTimeBattles": 54,
+      "allTimeWins": 27,
       "rankedTier": 11,
       "rankedDayStartTier": 11,
       "rankedSeasonTier": 11,
@@ -201,7 +201,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261222T193010.000Z"
+      "lastBattleTime": "20261222T194411.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -377,12 +377,12 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 67910,
       "weeklyStartTrophies": 67910,
-      "dailyBattles": 25,
-      "dailyWins": 12,
-      "weeklyBattles": 25,
-      "weeklyWins": 12,
-      "allTimeBattles": 25,
-      "allTimeWins": 12,
+      "dailyBattles": 27,
+      "dailyWins": 13,
+      "weeklyBattles": 27,
+      "weeklyWins": 13,
+      "allTimeBattles": 27,
+      "allTimeWins": 13,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -397,7 +397,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 12,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261222T192810.000Z"
+      "lastBattleTime": "20261222T193602.000Z"
     },
     "#GJP8G28R9": {
       "name": "FATE|Dare",
