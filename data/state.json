@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-22T10:45:52+03:00",
+  "updatedAt": "2026-12-22T11:01:25+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -181,11 +181,11 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 81880,
       "weeklyStartTrophies": 81880,
-      "dailyBattles": 3,
+      "dailyBattles": 4,
       "dailyWins": 1,
-      "weeklyBattles": 3,
+      "weeklyBattles": 4,
       "weeklyWins": 1,
-      "allTimeBattles": 3,
+      "allTimeBattles": 4,
       "allTimeWins": 1,
       "rankedTier": 11,
       "rankedDayStartTier": 11,
@@ -201,7 +201,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261221T213209.000Z"
+      "lastBattleTime": "20261222T075855.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
