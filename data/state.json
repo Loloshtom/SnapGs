@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-22T12:45:51+03:00",
+  "updatedAt": "2026-12-22T12:47:52+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -209,11 +209,11 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 81861,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 11,
+      "dailyBattles": 12,
       "dailyWins": 7,
-      "weeklyBattles": 11,
+      "weeklyBattles": 12,
       "weeklyWins": 7,
-      "allTimeBattles": 11,
+      "allTimeBattles": 12,
       "allTimeWins": 7,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -229,7 +229,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261222T084345.000Z"
+      "lastBattleTime": "20261222T094633.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -573,11 +573,11 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 24559,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 44,
+      "dailyBattles": 45,
       "dailyWins": 29,
-      "weeklyBattles": 44,
+      "weeklyBattles": 45,
       "weeklyWins": 29,
-      "allTimeBattles": 44,
+      "allTimeBattles": 45,
       "allTimeWins": 29,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -593,7 +593,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261222T094404.000Z"
+      "lastBattleTime": "20261222T094802.000Z"
     },
     "#98GY2QUG0": {
       "name": "lordishka💝🐾",
@@ -713,12 +713,12 @@
       "initialTrophies": 10336,
       "dailyStartTrophies": 10336,
       "weeklyStartTrophies": 10336,
-      "dailyBattles": 2,
-      "dailyWins": 1,
-      "weeklyBattles": 2,
-      "weeklyWins": 1,
-      "allTimeBattles": 2,
-      "allTimeWins": 1,
+      "dailyBattles": 3,
+      "dailyWins": 2,
+      "weeklyBattles": 3,
+      "weeklyWins": 2,
+      "allTimeBattles": 3,
+      "allTimeWins": 2,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -733,7 +733,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261222T094621.000Z"
+      "lastBattleTime": "20261222T094815.000Z"
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
