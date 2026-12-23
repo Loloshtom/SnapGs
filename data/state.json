@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T01:01:41+03:00",
+  "updatedAt": "2026-12-24T01:15:54+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -349,12 +349,12 @@
       "initialTrophies": 66091,
       "dailyStartTrophies": 68919,
       "weeklyStartTrophies": 66091,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 340,
-      "weeklyWins": 248,
-      "allTimeBattles": 340,
-      "allTimeWins": 248,
+      "dailyBattles": 2,
+      "dailyWins": 1,
+      "weeklyBattles": 342,
+      "weeklyWins": 249,
+      "allTimeBattles": 342,
+      "allTimeWins": 249,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -369,7 +369,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T194603.000Z"
+      "lastBattleTime": "20261223T220645.000Z"
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
@@ -797,12 +797,12 @@
       "initialTrophies": 6660,
       "dailyStartTrophies": 6692,
       "weeklyStartTrophies": 6660,
-      "dailyBattles": 8,
-      "dailyWins": 6,
-      "weeklyBattles": 19,
-      "weeklyWins": 15,
-      "allTimeBattles": 19,
-      "allTimeWins": 15,
+      "dailyBattles": 10,
+      "dailyWins": 8,
+      "weeklyBattles": 21,
+      "weeklyWins": 17,
+      "allTimeBattles": 21,
+      "allTimeWins": 17,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -817,7 +817,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T220119.000Z"
+      "lastBattleTime": "20261223T220553.000Z"
     },
     "#RV8QLVG0U": {
       "name": "Tpycики ДжyДжy",
