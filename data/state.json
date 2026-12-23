@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-23T10:01:29+03:00",
+  "updatedAt": "2026-12-23T10:15:52+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -265,12 +265,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74244,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 11,
-      "dailyWins": 8,
-      "weeklyBattles": 31,
-      "weeklyWins": 20,
-      "allTimeBattles": 31,
-      "allTimeWins": 20,
+      "dailyBattles": 14,
+      "dailyWins": 9,
+      "weeklyBattles": 34,
+      "weeklyWins": 21,
+      "allTimeBattles": 34,
+      "allTimeWins": 21,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -285,7 +285,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261223T064025.000Z"
+      "lastBattleTime": "20261223T071512.000Z"
     },
     "#8U2QLPYJJ": {
       "name": "illuzorヤ",
@@ -349,12 +349,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 68610,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 43,
-      "dailyWins": 20,
-      "weeklyBattles": 93,
-      "weeklyWins": 47,
-      "allTimeBattles": 93,
-      "allTimeWins": 47,
+      "dailyBattles": 45,
+      "dailyWins": 21,
+      "weeklyBattles": 95,
+      "weeklyWins": 48,
+      "allTimeBattles": 95,
+      "allTimeWins": 48,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -369,7 +369,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261223T070043.000Z"
+      "lastBattleTime": "20261223T070625.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -405,12 +405,12 @@
       "initialTrophies": 66091,
       "dailyStartTrophies": 66246,
       "weeklyStartTrophies": 66091,
-      "dailyBattles": 36,
-      "dailyWins": 23,
-      "weeklyBattles": 92,
-      "weeklyWins": 53,
-      "allTimeBattles": 92,
-      "allTimeWins": 53,
+      "dailyBattles": 42,
+      "dailyWins": 26,
+      "weeklyBattles": 98,
+      "weeklyWins": 56,
+      "allTimeBattles": 98,
+      "allTimeWins": 56,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T070128.000Z"
+      "lastBattleTime": "20261223T071411.000Z"
     },
     "#20UCRC09QU": {
       "name": "@ky0so!¡ma.",
@@ -601,11 +601,11 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 25128,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 13,
+      "dailyBattles": 14,
       "dailyWins": 8,
-      "weeklyBattles": 117,
+      "weeklyBattles": 118,
       "weeklyWins": 72,
-      "allTimeBattles": 117,
+      "allTimeBattles": 118,
       "allTimeWins": 72,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -621,7 +621,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T065845.000Z"
+      "lastBattleTime": "20261223T070250.000Z"
     },
     "#98GY2QUG0": {
       "name": "lordishka💝🐾",
@@ -825,12 +825,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3252,
       "weeklyStartTrophies": 3252,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 14,
-      "weeklyWins": 9,
-      "allTimeBattles": 14,
-      "allTimeWins": 9,
+      "dailyBattles": 2,
+      "dailyWins": 2,
+      "weeklyBattles": 16,
+      "weeklyWins": 11,
+      "allTimeBattles": 16,
+      "allTimeWins": 11,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -845,7 +845,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261222T132542.000Z"
+      "lastBattleTime": "20261223T070919.000Z"
     }
   }
 }
