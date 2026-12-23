@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T02:31:20+03:00",
+  "updatedAt": "2026-12-24T02:45:49+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -13,12 +13,12 @@
       "initialTrophies": 128663,
       "dailyStartTrophies": 128686,
       "weeklyStartTrophies": 128663,
-      "dailyBattles": 7,
-      "dailyWins": 3,
-      "weeklyBattles": 58,
-      "weeklyWins": 42,
-      "allTimeBattles": 58,
-      "allTimeWins": 42,
+      "dailyBattles": 10,
+      "dailyWins": 5,
+      "weeklyBattles": 61,
+      "weeklyWins": 44,
+      "allTimeBattles": 61,
+      "allTimeWins": 44,
       "rankedTier": 19,
       "rankedDayStartTier": 19,
       "rankedSeasonTier": 19,
@@ -33,7 +33,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 22,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261223T232246.000Z"
+      "lastBattleTime": "20261223T234431.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
