@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-23T23:31:23+03:00",
+  "updatedAt": "2026-12-23T23:45:50+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -13,12 +13,12 @@
       "initialTrophies": 128663,
       "dailyStartTrophies": 128663,
       "weeklyStartTrophies": 128663,
-      "dailyBattles": 16,
-      "dailyWins": 9,
-      "weeklyBattles": 46,
-      "weeklyWins": 35,
-      "allTimeBattles": 46,
-      "allTimeWins": 35,
+      "dailyBattles": 21,
+      "dailyWins": 13,
+      "weeklyBattles": 51,
+      "weeklyWins": 39,
+      "allTimeBattles": 51,
+      "allTimeWins": 39,
       "rankedTier": 19,
       "rankedDayStartTier": 19,
       "rankedSeasonTier": 19,
@@ -33,7 +33,7 @@
       "rankedSeasonWins": 14,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 14,
-      "lastBattleTime": "20261223T203046.000Z"
+      "lastBattleTime": "20261223T204043.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -433,12 +433,12 @@
       "initialTrophies": 56120,
       "dailyStartTrophies": 56277,
       "weeklyStartTrophies": 56120,
-      "dailyBattles": 22,
-      "dailyWins": 16,
-      "weeklyBattles": 85,
-      "weeklyWins": 57,
-      "allTimeBattles": 85,
-      "allTimeWins": 57,
+      "dailyBattles": 27,
+      "dailyWins": 20,
+      "weeklyBattles": 90,
+      "weeklyWins": 61,
+      "allTimeBattles": 90,
+      "allTimeWins": 61,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -453,7 +453,7 @@
       "rankedSeasonWins": 15,
       "rankedAllTimeBattles": 30,
       "rankedAllTimeWins": 15,
-      "lastBattleTime": "20261223T203046.000Z"
+      "lastBattleTime": "20261223T204043.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -512,7 +512,7 @@
       "lastBattleTime": "20261223T130924.000Z"
     },
     "#Y2V9QVQR9": {
-      "name": "༄mí caríssima🍒",
+      "name": "Aeri Uchinaga",
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 36537,
       "dailyStartTrophies": 36537,
