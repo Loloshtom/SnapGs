@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-23T10:15:52+03:00",
+  "updatedAt": "2026-12-23T10:31:34+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -265,12 +265,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74244,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 14,
-      "dailyWins": 9,
-      "weeklyBattles": 34,
-      "weeklyWins": 21,
-      "allTimeBattles": 34,
-      "allTimeWins": 21,
+      "dailyBattles": 16,
+      "dailyWins": 10,
+      "weeklyBattles": 36,
+      "weeklyWins": 22,
+      "allTimeBattles": 36,
+      "allTimeWins": 22,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -285,7 +285,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261223T071512.000Z"
+      "lastBattleTime": "20261223T072202.000Z"
     },
     "#8U2QLPYJJ": {
       "name": "illuzorヤ",
@@ -405,12 +405,12 @@
       "initialTrophies": 66091,
       "dailyStartTrophies": 66246,
       "weeklyStartTrophies": 66091,
-      "dailyBattles": 42,
-      "dailyWins": 26,
-      "weeklyBattles": 98,
-      "weeklyWins": 56,
-      "allTimeBattles": 98,
-      "allTimeWins": 56,
+      "dailyBattles": 45,
+      "dailyWins": 28,
+      "weeklyBattles": 101,
+      "weeklyWins": 58,
+      "allTimeBattles": 101,
+      "allTimeWins": 58,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T071411.000Z"
+      "lastBattleTime": "20261223T073104.000Z"
     },
     "#20UCRC09QU": {
       "name": "@ky0so!¡ma.",
@@ -825,11 +825,11 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3252,
       "weeklyStartTrophies": 3252,
-      "dailyBattles": 2,
+      "dailyBattles": 4,
       "dailyWins": 2,
-      "weeklyBattles": 16,
+      "weeklyBattles": 18,
       "weeklyWins": 11,
-      "allTimeBattles": 16,
+      "allTimeBattles": 18,
       "allTimeWins": 11,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -839,13 +839,13 @@
       "rankedPeakTier": 16,
       "rankedPeakElo": 6719,
       "rankedEloExact": true,
-      "rankedDailyBattles": 0,
+      "rankedDailyBattles": 1,
       "rankedDailyWins": 0,
-      "rankedSeasonBattles": 10,
+      "rankedSeasonBattles": 11,
       "rankedSeasonWins": 6,
-      "rankedAllTimeBattles": 10,
+      "rankedAllTimeBattles": 11,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261223T070919.000Z"
+      "lastBattleTime": "20261223T073124.000Z"
     }
   }
 }
