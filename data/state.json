@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-23T13:31:14+03:00",
+  "updatedAt": "2026-12-23T13:45:54+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -209,12 +209,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 82010,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 19,
-      "dailyWins": 12,
-      "weeklyBattles": 73,
-      "weeklyWins": 39,
-      "allTimeBattles": 73,
-      "allTimeWins": 39,
+      "dailyBattles": 20,
+      "dailyWins": 13,
+      "weeklyBattles": 74,
+      "weeklyWins": 40,
+      "allTimeBattles": 74,
+      "allTimeWins": 40,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -229,7 +229,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T090522.000Z"
+      "lastBattleTime": "20261223T103650.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -349,12 +349,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 68610,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 78,
-      "dailyWins": 35,
-      "weeklyBattles": 128,
-      "weeklyWins": 62,
-      "allTimeBattles": 128,
-      "allTimeWins": 62,
+      "dailyBattles": 80,
+      "dailyWins": 36,
+      "weeklyBattles": 130,
+      "weeklyWins": 63,
+      "allTimeBattles": 130,
+      "allTimeWins": 63,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -369,7 +369,7 @@
       "rankedSeasonWins": 21,
       "rankedAllTimeBattles": 44,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20261223T092647.000Z"
+      "lastBattleTime": "20261223T103653.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -405,12 +405,12 @@
       "initialTrophies": 66091,
       "dailyStartTrophies": 66246,
       "weeklyStartTrophies": 66091,
-      "dailyBattles": 86,
-      "dailyWins": 60,
-      "weeklyBattles": 142,
-      "weeklyWins": 90,
-      "allTimeBattles": 142,
-      "allTimeWins": 90,
+      "dailyBattles": 95,
+      "dailyWins": 67,
+      "weeklyBattles": 151,
+      "weeklyWins": 97,
+      "allTimeBattles": 151,
+      "allTimeWins": 97,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261223T103129.000Z"
+      "lastBattleTime": "20261223T104504.000Z"
     },
     "#20UCRC09QU": {
       "name": "@ky0so!¡ma.",
