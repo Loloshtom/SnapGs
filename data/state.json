@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T18:50:49+03:00",
+  "updatedAt": "2026-12-24T18:55:40+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -15,12 +15,12 @@
       "initialTrophies": 128663,
       "dailyStartTrophies": 128686,
       "weeklyStartTrophies": 128663,
-      "dailyBattles": 70,
-      "dailyWins": 47,
-      "weeklyBattles": 121,
-      "weeklyWins": 86,
-      "allTimeBattles": 121,
-      "allTimeWins": 86,
+      "dailyBattles": 71,
+      "dailyWins": 48,
+      "weeklyBattles": 122,
+      "weeklyWins": 87,
+      "allTimeBattles": 122,
+      "allTimeWins": 87,
       "rankedTier": 19,
       "rankedDayStartTier": 19,
       "rankedSeasonTier": 19,
@@ -35,7 +35,7 @@
       "rankedSeasonWins": 36,
       "rankedAllTimeBattles": 56,
       "rankedAllTimeWins": 36,
-      "lastBattleTime": "20261224T130918.000Z"
+      "lastBattleTime": "20261224T155229.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -392,12 +392,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 68637,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 97,
-      "dailyWins": 53,
-      "weeklyBattles": 263,
-      "weeklyWins": 125,
-      "allTimeBattles": 263,
-      "allTimeWins": 125,
+      "dailyBattles": 100,
+      "dailyWins": 55,
+      "weeklyBattles": 266,
+      "weeklyWins": 127,
+      "allTimeBattles": 266,
+      "allTimeWins": 127,
       "rankedTier": 14,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 14,
@@ -412,7 +412,7 @@
       "rankedSeasonWins": 54,
       "rankedAllTimeBattles": 111,
       "rankedAllTimeWins": 54,
-      "lastBattleTime": "20261224T155029.000Z"
+      "lastBattleTime": "20261224T155550.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -450,12 +450,12 @@
       "initialTrophies": 56120,
       "dailyStartTrophies": 56406,
       "weeklyStartTrophies": 56120,
-      "dailyBattles": 8,
-      "dailyWins": 4,
-      "weeklyBattles": 98,
-      "weeklyWins": 65,
-      "allTimeBattles": 98,
-      "allTimeWins": 65,
+      "dailyBattles": 9,
+      "dailyWins": 5,
+      "weeklyBattles": 99,
+      "weeklyWins": 66,
+      "allTimeBattles": 99,
+      "allTimeWins": 66,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -470,7 +470,7 @@
       "rankedSeasonWins": 15,
       "rankedAllTimeBattles": 30,
       "rankedAllTimeWins": 15,
-      "lastBattleTime": "20261224T154417.000Z"
+      "lastBattleTime": "20261224T155229.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
