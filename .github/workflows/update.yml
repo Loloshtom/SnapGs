@@ -44,4 +44,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update club stats [skip ci]"
+          git pull --rebase origin main
           git push
