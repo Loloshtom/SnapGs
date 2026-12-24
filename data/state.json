@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T19:15:54+03:00",
+  "updatedAt": "2026-12-24T19:20:51+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -15,11 +15,11 @@
       "initialTrophies": 128663,
       "dailyStartTrophies": 128686,
       "weeklyStartTrophies": 128663,
-      "dailyBattles": 76,
+      "dailyBattles": 77,
       "dailyWins": 50,
-      "weeklyBattles": 127,
+      "weeklyBattles": 128,
       "weeklyWins": 89,
-      "allTimeBattles": 127,
+      "allTimeBattles": 128,
       "allTimeWins": 89,
       "rankedTier": 19,
       "rankedDayStartTier": 19,
@@ -35,11 +35,11 @@
       "rankedSeasonWins": 36,
       "rankedAllTimeBattles": 56,
       "rankedAllTimeWins": 36,
-      "lastBattleTime": "20261224T161528.000Z"
+      "lastBattleTime": "20261224T161949.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
-      "trophies": 93071,
+      "trophies": 93081,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 92906,
       "dailyStartTrophies": 93071,
@@ -300,7 +300,7 @@
     },
     "#GJP8G28R9": {
       "name": "FATE|Dare",
-      "trophies": 69929,
+      "trophies": 69992,
       "joinedAt": "2026-12-22T15:45:54+03:00",
       "initialTrophies": 66091,
       "dailyStartTrophies": 68919,
@@ -387,7 +387,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 68687,
+      "trophies": 68784,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 68637,
@@ -445,16 +445,16 @@
     },
     "#20UCRC09QU": {
       "name": "@ky0so!¡ma.",
-      "trophies": 56445,
+      "trophies": 56463,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 56120,
       "dailyStartTrophies": 56406,
       "weeklyStartTrophies": 56120,
-      "dailyBattles": 14,
+      "dailyBattles": 15,
       "dailyWins": 7,
-      "weeklyBattles": 104,
+      "weeklyBattles": 105,
       "weeklyWins": 68,
-      "allTimeBattles": 104,
+      "allTimeBattles": 105,
       "allTimeWins": 68,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -470,7 +470,7 @@
       "rankedSeasonWins": 15,
       "rankedAllTimeBattles": 30,
       "rankedAllTimeWins": 15,
-      "lastBattleTime": "20261224T161528.000Z"
+      "lastBattleTime": "20261224T161949.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -619,7 +619,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 25681,
+      "trophies": 25727,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 25238,
