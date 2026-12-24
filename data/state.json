@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T17:15:51+03:00",
+  "updatedAt": "2026-12-24T17:31:06+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -377,11 +377,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 68637,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 78,
+      "dailyBattles": 79,
       "dailyWins": 44,
-      "weeklyBattles": 244,
+      "weeklyBattles": 245,
       "weeklyWins": 116,
-      "allTimeBattles": 244,
+      "allTimeBattles": 245,
       "allTimeWins": 116,
       "rankedTier": 14,
       "rankedDayStartTier": 13,
@@ -397,7 +397,7 @@
       "rankedSeasonWins": 54,
       "rankedAllTimeBattles": 111,
       "rankedAllTimeWins": 54,
-      "lastBattleTime": "20261224T141610.000Z"
+      "lastBattleTime": "20261224T141753.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -517,12 +517,12 @@
       "initialTrophies": 36537,
       "dailyStartTrophies": 36537,
       "weeklyStartTrophies": 36537,
-      "dailyBattles": 3,
-      "dailyWins": 3,
-      "weeklyBattles": 6,
-      "weeklyWins": 5,
-      "allTimeBattles": 6,
-      "allTimeWins": 5,
+      "dailyBattles": 8,
+      "dailyWins": 8,
+      "weeklyBattles": 11,
+      "weeklyWins": 10,
+      "allTimeBattles": 11,
+      "allTimeWins": 10,
       "rankedTier": 17,
       "rankedDayStartTier": 17,
       "rankedSeasonTier": 17,
@@ -537,7 +537,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261224T141241.000Z"
+      "lastBattleTime": "20261224T142743.000Z"
     },
     "#2V88VP08GY": {
       "name": "ST|Dargen",
