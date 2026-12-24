@@ -5,7 +5,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T09:15:51+03:00",
+  "updatedAt": "2026-12-24T09:31:08+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -489,12 +489,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41631,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 5,
-      "dailyWins": 1,
-      "weeklyBattles": 115,
-      "weeklyWins": 90,
-      "allTimeBattles": 115,
-      "allTimeWins": 90,
+      "dailyBattles": 11,
+      "dailyWins": 5,
+      "weeklyBattles": 121,
+      "weeklyWins": 94,
+      "allTimeBattles": 121,
+      "allTimeWins": 94,
       "rankedTier": 14,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 14,
@@ -509,7 +509,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 2,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261224T061403.000Z"
+      "lastBattleTime": "20261224T062926.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -601,12 +601,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 25238,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 25,
-      "dailyWins": 13,
-      "weeklyBattles": 173,
-      "weeklyWins": 96,
-      "allTimeBattles": 173,
-      "allTimeWins": 96,
+      "dailyBattles": 31,
+      "dailyWins": 15,
+      "weeklyBattles": 179,
+      "weeklyWins": 98,
+      "allTimeBattles": 179,
+      "allTimeWins": 98,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -621,7 +621,7 @@
       "rankedSeasonWins": 4,
       "rankedAllTimeBattles": 18,
       "rankedAllTimeWins": 4,
-      "lastBattleTime": "20261223T215116.000Z"
+      "lastBattleTime": "20261224T063034.000Z"
     },
     "#98GY2QUG0": {
       "name": "lordishka💝🐾",
@@ -685,12 +685,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16098,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 5,
-      "dailyWins": 5,
-      "weeklyBattles": 79,
-      "weeklyWins": 53,
-      "allTimeBattles": 79,
-      "allTimeWins": 53,
+      "dailyBattles": 10,
+      "dailyWins": 7,
+      "weeklyBattles": 84,
+      "weeklyWins": 55,
+      "allTimeBattles": 84,
+      "allTimeWins": 55,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -705,7 +705,7 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 6,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20261224T061426.000Z"
+      "lastBattleTime": "20261224T063133.000Z"
     },
     "#2UYY2JU8CG": {
       "name": "боженька аима",
