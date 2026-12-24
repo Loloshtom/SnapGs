@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-24T19:55:38+03:00",
+  "updatedAt": "2026-12-24T20:01:23+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -740,12 +740,12 @@
       "initialTrophies": 10579,
       "dailyStartTrophies": 10579,
       "weeklyStartTrophies": 10579,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 52,
-      "weeklyWins": 26,
-      "allTimeBattles": 52,
-      "allTimeWins": 26,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "weeklyBattles": 53,
+      "weeklyWins": 27,
+      "allTimeBattles": 53,
+      "allTimeWins": 27,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -760,7 +760,7 @@
       "rankedSeasonWins": 23,
       "rankedAllTimeBattles": 49,
       "rankedAllTimeWins": 23,
-      "lastBattleTime": "20261223T174702.000Z"
+      "lastBattleTime": "20261224T170146.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
