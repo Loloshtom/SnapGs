@@ -431,6 +431,8 @@ def update_tracker() -> None:
     if reset_ranked_cache:
         print(f"[info] Ranked schema upgraded to v{RANKED_SCHEMA_VERSION}: rebuilding ranked tiers cleanly.")
 
+    archive: dict[str, Any] = state.get("archive", {}) if same_club else {}
+
     current_tags = {normalize_tag(m["tag"]) for m in raw_members if "tag" in m}
     removed_tags = sorted(set(prev_members.keys()) - current_tags)
     if removed_tags:
@@ -450,6 +452,18 @@ def update_tracker() -> None:
         icon_id = int(icon.get("id") or 28000000)
 
         prev = prev_members.get(tag)
+        old = archive.pop(tag, None)
+        if prev is None and old:
+            # Игрок вернулся: прогресс сохраняем, день и неделю начинаем заново.
+            gain = old.get("trophies", old["initialTrophies"]) - old["initialTrophies"]
+            prev = {**old, "initialTrophies": trophies - gain,
+                    "dailyStartTrophies": trophies, "weeklyStartTrophies": trophies,
+                    "rankedDayStartTier": None, "rankedDayStartElo": None}
+            for key in ("dailyBattles", "dailyWins", "weeklyBattles", "weeklyWins",
+                        "rankedDailyBattles", "rankedDailyWins"):
+                prev[key] = 0
+            if old.get("seasonKey") != season_key:
+                prev["rankedSeasonBattles"] = prev["rankedSeasonWins"] = 0
         is_new = prev is None
 
         if is_new:
@@ -669,6 +683,7 @@ def update_tracker() -> None:
 
         next_members_state[tag] = {
             "name": name,
+            "trophies": trophies,
             "joinedAt": joined_at,
             "initialTrophies": initial_trophies,
             "dailyStartTrophies": daily_start,
@@ -748,7 +763,19 @@ def update_tracker() -> None:
     total_weekly_battles = sum(m["weeklyBattles"] for m in public_members)
     active_today = sum(1 for m in public_members if m["dailyGain"] != 0 or m["dailyBattles"] > 0)
 
+    for tag in removed_tags:
+        archive[tag] = {**prev_members[tag], "seasonKey": prev_season}
+
+    history_path = ROOT_DIR / "history.json"
+    history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
+    for m in public_members:
+        days = history.setdefault(m["tag"], {})
+        days[day_key] = m["trophies"]
+        for old_day in sorted(days)[:-90]:
+            del days[old_day]
+
     next_state = {
+        "archive": archive,
         "clubTag": club_tag,
         "timezone": tz_name,
         "dayKey": day_key,
@@ -790,6 +817,7 @@ def update_tracker() -> None:
 
     save_json(STATE_PATH, next_state)
     save_json(PUBLIC_DATA_PATH, public_payload)
+    save_json(history_path, history)
 
     print(
         f"[ok] Updated {len(public_members)} members "
