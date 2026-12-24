@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T00:45:49+03:00",
+  "updatedAt": "2026-12-25T00:47:59+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -131,12 +131,12 @@
       "initialTrophies": 84845,
       "dailyStartTrophies": 84847,
       "weeklyStartTrophies": 84845,
-      "dailyBattles": 3,
-      "dailyWins": 3,
-      "weeklyBattles": 41,
-      "weeklyWins": 24,
-      "allTimeBattles": 41,
-      "allTimeWins": 24,
+      "dailyBattles": 4,
+      "dailyWins": 4,
+      "weeklyBattles": 42,
+      "weeklyWins": 25,
+      "allTimeBattles": 42,
+      "allTimeWins": 25,
       "rankedTier": 17,
       "rankedDayStartTier": 17,
       "rankedSeasonTier": 17,
@@ -151,7 +151,7 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 5,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20261224T214418.000Z"
+      "lastBattleTime": "20261224T214657.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -798,12 +798,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 7422,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 26,
-      "dailyWins": 20,
-      "weeklyBattles": 129,
-      "weeklyWins": 90,
-      "allTimeBattles": 129,
-      "allTimeWins": 90,
+      "dailyBattles": 27,
+      "dailyWins": 21,
+      "weeklyBattles": 130,
+      "weeklyWins": 91,
+      "allTimeBattles": 130,
+      "allTimeWins": 91,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -818,7 +818,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261224T214552.000Z"
+      "lastBattleTime": "20261224T214728.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
