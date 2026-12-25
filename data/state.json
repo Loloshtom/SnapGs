@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T02:45:49+03:00",
+  "updatedAt": "2026-12-26T02:50:54+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -549,12 +549,12 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68150,
       "weeklyStartTrophies": 67910,
-      "dailyBattles": 6,
-      "dailyWins": 6,
-      "weeklyBattles": 129,
-      "weeklyWins": 79,
-      "allTimeBattles": 129,
-      "allTimeWins": 79,
+      "dailyBattles": 7,
+      "dailyWins": 7,
+      "weeklyBattles": 130,
+      "weeklyWins": 80,
+      "allTimeBattles": 130,
+      "allTimeWins": 80,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -569,7 +569,7 @@
       "rankedSeasonWins": 31,
       "rankedAllTimeBattles": 59,
       "rankedAllTimeWins": 31,
-      "lastBattleTime": "20261225T234215.000Z"
+      "lastBattleTime": "20261225T234732.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
