@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T00:31:08+03:00",
+  "updatedAt": "2026-12-26T00:40:54+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -486,7 +486,7 @@
     },
     "#20PLPQUJL2": {
       "name": "🍏lightning😒",
-      "trophies": 74491,
+      "trophies": 74464,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 74192,
       "dailyStartTrophies": 74491,
@@ -515,7 +515,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69013,
+      "trophies": 69021,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69013,
@@ -602,7 +602,7 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 42100,
+      "trophies": 42092,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 42100,
@@ -747,7 +747,7 @@
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
-      "trophies": 16533,
+      "trophies": 16528,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 15618,
       "dailyStartTrophies": 16533,
@@ -805,17 +805,17 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 8513,
+      "trophies": 8564,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 8513,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 13,
-      "dailyWins": 9,
-      "weeklyBattles": 317,
-      "weeklyWins": 217,
-      "allTimeBattles": 317,
-      "allTimeWins": 217,
+      "dailyBattles": 16,
+      "dailyWins": 11,
+      "weeklyBattles": 320,
+      "weeklyWins": 219,
+      "allTimeBattles": 320,
+      "allTimeWins": 219,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261225T212636.000Z"
+      "lastBattleTime": "20261225T213904.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
