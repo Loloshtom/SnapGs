@@ -157,7 +157,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T18:55:41+03:00",
+  "updatedAt": "2026-12-25T19:01:20+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -717,12 +717,12 @@
       "initialTrophies": 20353,
       "dailyStartTrophies": 20353,
       "weeklyStartTrophies": 20353,
-      "dailyBattles": 27,
-      "dailyWins": 18,
-      "weeklyBattles": 58,
-      "weeklyWins": 31,
-      "allTimeBattles": 58,
-      "allTimeWins": 31,
+      "dailyBattles": 29,
+      "dailyWins": 19,
+      "weeklyBattles": 60,
+      "weeklyWins": 32,
+      "allTimeBattles": 60,
+      "allTimeWins": 32,
       "rankedTier": 11,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 11,
@@ -737,7 +737,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 36,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261225T155526.000Z"
+      "lastBattleTime": "20261225T160047.000Z"
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
@@ -804,12 +804,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 7422,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 128,
-      "dailyWins": 97,
-      "weeklyBattles": 231,
-      "weeklyWins": 167,
-      "allTimeBattles": 231,
-      "allTimeWins": 167,
+      "dailyBattles": 129,
+      "dailyWins": 98,
+      "weeklyBattles": 232,
+      "weeklyWins": 168,
+      "allTimeBattles": 232,
+      "allTimeWins": 168,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -824,7 +824,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261225T154945.000Z"
+      "lastBattleTime": "20261225T160116.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
