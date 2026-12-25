@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-25T15:55:38+03:00",
+  "updatedAt": "2026-12-25T16:01:22+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-25",
   "weekKey": "2026-W52",
@@ -9,7 +9,7 @@
   "club": {
     "tag": "#RUGLU82Q",
     "name": "SnapG's",
-    "description": "ОБЯЗАТЕЛЬНО ОТЫГРАТЬ ВСЕ БИЛЕТЫ ИНАЧЕ КИК",
+    "description": "",
     "type": "inviteOnly",
     "badgeId": 8000037,
     "requiredTrophies": 200,
