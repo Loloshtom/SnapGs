@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T07:05:46+03:00",
+  "updatedAt": "2026-12-25T07:10:53+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -508,12 +508,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 7,
-      "dailyWins": 4,
-      "weeklyBattles": 215,
-      "weeklyWins": 142,
-      "allTimeBattles": 215,
-      "allTimeWins": 142,
+      "dailyBattles": 10,
+      "dailyWins": 5,
+      "weeklyBattles": 218,
+      "weeklyWins": 143,
+      "allTimeBattles": 218,
+      "allTimeWins": 143,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -528,7 +528,7 @@
       "rankedSeasonWins": 4,
       "rankedAllTimeBattles": 8,
       "rankedAllTimeWins": 4,
-      "lastBattleTime": "20261225T040439.000Z"
+      "lastBattleTime": "20261225T041014.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -624,11 +624,11 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 25961,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 3,
+      "dailyBattles": 4,
       "dailyWins": 3,
-      "weeklyBattles": 295,
+      "weeklyBattles": 296,
       "weeklyWins": 180,
-      "allTimeBattles": 295,
+      "allTimeBattles": 296,
       "allTimeWins": 180,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -644,7 +644,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 41,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261225T035857.000Z"
+      "lastBattleTime": "20261225T040649.000Z"
     },
     "#98GY2QUG0": {
       "name": "lordishka💝🐾",
