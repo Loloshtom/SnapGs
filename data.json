@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-25T06:35:54+03:00",
+  "updatedAt": "2026-12-25T06:40:51+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-25",
   "weekKey": "2026-W52",
@@ -21,8 +21,8 @@
     "totalDailyGain": 723,
     "totalWeeklyGain": 12531,
     "totalAllTimeGain": 12531,
-    "totalWeeklyBattles": 2978,
-    "activeToday": 10
+    "totalWeeklyBattles": 2980,
+    "activeToday": 11
   },
   "members": [
     {
@@ -985,18 +985,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 10579,
       "allTimeGain": 13,
-      "allTimeBattles": 57,
-      "allTimeWins": 29,
+      "allTimeBattles": 59,
+      "allTimeWins": 30,
       "allTimeWinrate": 51,
       "dailyStartTrophies": 10592,
       "dailyGain": 0,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "dailyWinrate": null,
+      "dailyBattles": 2,
+      "dailyWins": 1,
+      "dailyWinrate": 50,
       "weeklyStartTrophies": 10579,
       "weeklyGain": 13,
-      "weeklyBattles": 57,
-      "weeklyWins": 29,
+      "weeklyBattles": 59,
+      "weeklyWins": 30,
       "weeklyWinrate": 51,
       "rankedTier": 15,
       "rankedSeasonTier": 15,
@@ -1006,12 +1006,12 @@
       "rankedEloExact": true,
       "rankedDailyDelta": 0,
       "rankedDailyEloDelta": 0,
-      "rankedDailyBattles": 0,
-      "rankedDailyWins": 0,
-      "rankedSeasonBattles": 53,
-      "rankedSeasonWins": 25,
-      "rankedAllTimeBattles": 53,
-      "rankedAllTimeWins": 25
+      "rankedDailyBattles": 2,
+      "rankedDailyWins": 1,
+      "rankedSeasonBattles": 55,
+      "rankedSeasonWins": 26,
+      "rankedAllTimeBattles": 55,
+      "rankedAllTimeWins": 26
     },
     {
       "tag": "#80JL2JU98R",
