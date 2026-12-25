@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T01:35:38+03:00",
+  "updatedAt": "2026-12-26T01:40:54+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -805,16 +805,16 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 8564,
+      "trophies": 8643,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 8513,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 27,
+      "dailyBattles": 28,
       "dailyWins": 20,
-      "weeklyBattles": 331,
+      "weeklyBattles": 332,
       "weeklyWins": 228,
-      "allTimeBattles": 331,
+      "allTimeBattles": 332,
       "allTimeWins": 228,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261225T223356.000Z"
+      "lastBattleTime": "20261225T223645.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
