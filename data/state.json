@@ -157,7 +157,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T18:31:16+03:00",
+  "updatedAt": "2026-12-25T18:35:37+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -572,11 +572,11 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 31,
+      "dailyBattles": 32,
       "dailyWins": 19,
-      "weeklyBattles": 239,
+      "weeklyBattles": 240,
       "weeklyWins": 157,
-      "allTimeBattles": 239,
+      "allTimeBattles": 240,
       "allTimeWins": 157,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -592,7 +592,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261225T153135.000Z"
+      "lastBattleTime": "20261225T153342.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -717,12 +717,12 @@
       "initialTrophies": 20353,
       "dailyStartTrophies": 20353,
       "weeklyStartTrophies": 20353,
-      "dailyBattles": 17,
-      "dailyWins": 12,
-      "weeklyBattles": 48,
-      "weeklyWins": 25,
-      "allTimeBattles": 48,
-      "allTimeWins": 25,
+      "dailyBattles": 20,
+      "dailyWins": 14,
+      "weeklyBattles": 51,
+      "weeklyWins": 27,
+      "allTimeBattles": 51,
+      "allTimeWins": 27,
       "rankedTier": 11,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 11,
@@ -737,7 +737,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 36,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261225T153128.000Z"
+      "lastBattleTime": "20261225T153602.000Z"
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
@@ -746,11 +746,11 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16318,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 9,
+      "dailyBattles": 10,
       "dailyWins": 2,
-      "weeklyBattles": 144,
+      "weeklyBattles": 145,
       "weeklyWins": 89,
-      "allTimeBattles": 144,
+      "allTimeBattles": 145,
       "allTimeWins": 89,
       "rankedTier": 13,
       "rankedDayStartTier": 14,
@@ -766,7 +766,7 @@
       "rankedSeasonWins": 18,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 18,
-      "lastBattleTime": "20261225T153103.000Z"
+      "lastBattleTime": "20261225T153437.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
