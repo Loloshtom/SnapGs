@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T21:10:51+03:00",
+  "updatedAt": "2026-12-25T21:15:49+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -404,12 +404,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 82647,
       "weeklyStartTrophies": 81880,
-      "dailyBattles": 24,
-      "dailyWins": 16,
-      "weeklyBattles": 166,
-      "weeklyWins": 106,
-      "allTimeBattles": 166,
-      "allTimeWins": 106,
+      "dailyBattles": 26,
+      "dailyWins": 17,
+      "weeklyBattles": 168,
+      "weeklyWins": 107,
+      "allTimeBattles": 168,
+      "allTimeWins": 107,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 10,
       "rankedAllTimeBattles": 17,
       "rankedAllTimeWins": 10,
-      "lastBattleTime": "20261225T181009.000Z"
+      "lastBattleTime": "20261225T181529.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
