@@ -157,7 +157,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T17:45:49+03:00",
+  "updatedAt": "2026-12-25T17:50:57+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -572,12 +572,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 26,
-      "dailyWins": 15,
-      "weeklyBattles": 234,
-      "weeklyWins": 153,
-      "allTimeBattles": 234,
-      "allTimeWins": 153,
+      "dailyBattles": 27,
+      "dailyWins": 16,
+      "weeklyBattles": 235,
+      "weeklyWins": 154,
+      "allTimeBattles": 235,
+      "allTimeWins": 154,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -592,7 +592,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261225T144600.000Z"
+      "lastBattleTime": "20261225T144739.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
