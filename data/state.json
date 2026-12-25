@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T09:15:51+03:00",
+  "updatedAt": "2026-12-25T09:20:50+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -508,11 +508,11 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 20,
+      "dailyBattles": 21,
       "dailyWins": 12,
-      "weeklyBattles": 228,
+      "weeklyBattles": 229,
       "weeklyWins": 150,
-      "allTimeBattles": 228,
+      "allTimeBattles": 229,
       "allTimeWins": 150,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -528,7 +528,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261225T061250.000Z"
+      "lastBattleTime": "20261225T061943.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
