@@ -127,7 +127,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T16:16:10+03:00",
+  "updatedAt": "2026-12-25T16:20:50+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -247,17 +247,17 @@
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
-      "trophies": 82647,
+      "trophies": 82688,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81880,
       "dailyStartTrophies": 82647,
       "weeklyStartTrophies": 81880,
-      "dailyBattles": 6,
-      "dailyWins": 4,
-      "weeklyBattles": 148,
-      "weeklyWins": 94,
-      "allTimeBattles": 148,
-      "allTimeWins": 94,
+      "dailyBattles": 7,
+      "dailyWins": 5,
+      "weeklyBattles": 149,
+      "weeklyWins": 95,
+      "allTimeBattles": 149,
+      "allTimeWins": 95,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -272,7 +272,7 @@
       "rankedSeasonWins": 10,
       "rankedAllTimeBattles": 17,
       "rankedAllTimeWins": 10,
-      "lastBattleTime": "20261225T131542.000Z"
+      "lastBattleTime": "20261225T131843.000Z"
     },
     "#8QUPULJYR": {
       "name": "tt:HarD1k",
@@ -450,17 +450,17 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 68935,
+      "trophies": 68933,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 68806,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 69,
-      "dailyWins": 32,
-      "weeklyBattles": 381,
-      "weeklyWins": 182,
-      "allTimeBattles": 381,
-      "allTimeWins": 182,
+      "dailyBattles": 72,
+      "dailyWins": 33,
+      "weeklyBattles": 384,
+      "weeklyWins": 183,
+      "allTimeBattles": 384,
+      "allTimeWins": 183,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -475,7 +475,7 @@
       "rankedSeasonWins": 66,
       "rankedAllTimeBattles": 132,
       "rankedAllTimeWins": 66,
-      "lastBattleTime": "20261225T124819.000Z"
+      "lastBattleTime": "20261225T132058.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -798,7 +798,7 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 8351,
+      "trophies": 8396,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 7422,
