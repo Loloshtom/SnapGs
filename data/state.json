@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T09:01:20+03:00",
+  "updatedAt": "2026-12-25T09:05:41+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -276,12 +276,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74314,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 14,
-      "dailyWins": 8,
-      "weeklyBattles": 73,
-      "weeklyWins": 45,
-      "allTimeBattles": 73,
-      "allTimeWins": 45,
+      "dailyBattles": 16,
+      "dailyWins": 9,
+      "weeklyBattles": 75,
+      "weeklyWins": 46,
+      "allTimeBattles": 75,
+      "allTimeWins": 46,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -296,7 +296,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261225T053945.000Z"
+      "lastBattleTime": "20261225T060413.000Z"
     },
     "#GJP8G28R9": {
       "name": "FATE|Dare",
@@ -517,7 +517,7 @@
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
-      "rankedSeasonElo": 5757,
+      "rankedSeasonElo": 5732,
       "rankedDayStartElo": 5641,
       "rankedPeakTier": 17,
       "rankedPeakElo": 6903,
