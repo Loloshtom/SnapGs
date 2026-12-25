@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T22:50:49+03:00",
+  "updatedAt": "2026-12-25T22:55:39+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -607,12 +607,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 43,
-      "dailyWins": 27,
-      "weeklyBattles": 251,
-      "weeklyWins": 165,
-      "allTimeBattles": 251,
-      "allTimeWins": 165,
+      "dailyBattles": 44,
+      "dailyWins": 28,
+      "weeklyBattles": 252,
+      "weeklyWins": 166,
+      "allTimeBattles": 252,
+      "allTimeWins": 166,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261225T195015.000Z"
+      "lastBattleTime": "20261225T195310.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -752,12 +752,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16318,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 29,
-      "dailyWins": 15,
-      "weeklyBattles": 164,
-      "weeklyWins": 102,
-      "allTimeBattles": 164,
-      "allTimeWins": 102,
+      "dailyBattles": 30,
+      "dailyWins": 16,
+      "weeklyBattles": 165,
+      "weeklyWins": 103,
+      "allTimeBattles": 165,
+      "allTimeWins": 103,
       "rankedTier": 13,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 13,
@@ -772,7 +772,7 @@
       "rankedSeasonWins": 18,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 18,
-      "lastBattleTime": "20261225T195015.000Z"
+      "lastBattleTime": "20261225T195310.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
