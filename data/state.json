@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T09:10:53+03:00",
+  "updatedAt": "2026-12-25T09:15:51+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -276,12 +276,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74314,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 18,
-      "dailyWins": 10,
-      "weeklyBattles": 77,
-      "weeklyWins": 47,
-      "allTimeBattles": 77,
-      "allTimeWins": 47,
+      "dailyBattles": 21,
+      "dailyWins": 12,
+      "weeklyBattles": 80,
+      "weeklyWins": 49,
+      "allTimeBattles": 80,
+      "allTimeWins": 49,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -296,7 +296,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261225T061028.000Z"
+      "lastBattleTime": "20261225T061534.000Z"
     },
     "#GJP8G28R9": {
       "name": "FATE|Dare",
@@ -508,11 +508,11 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 19,
+      "dailyBattles": 20,
       "dailyWins": 12,
-      "weeklyBattles": 227,
+      "weeklyBattles": 228,
       "weeklyWins": 150,
-      "allTimeBattles": 227,
+      "allTimeBattles": 228,
       "allTimeWins": 150,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -528,7 +528,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261225T061027.000Z"
+      "lastBattleTime": "20261225T061250.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
