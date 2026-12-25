@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T07:20:53+03:00",
+  "updatedAt": "2026-12-25T07:25:40+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -271,17 +271,17 @@
     },
     "#20PLPQUJL2": {
       "name": "🍏lightning😒",
-      "trophies": 74314,
+      "trophies": 74380,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 74192,
       "dailyStartTrophies": 74314,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 7,
-      "dailyWins": 5,
-      "weeklyBattles": 66,
-      "weeklyWins": 42,
-      "allTimeBattles": 66,
-      "allTimeWins": 42,
+      "dailyBattles": 8,
+      "dailyWins": 6,
+      "weeklyBattles": 67,
+      "weeklyWins": 43,
+      "allTimeBattles": 67,
+      "allTimeWins": 43,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -296,7 +296,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261225T041943.000Z"
+      "lastBattleTime": "20261225T042144.000Z"
     },
     "#GJP8G28R9": {
       "name": "FATE|Dare",
@@ -503,7 +503,7 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 41828,
+      "trophies": 41895,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
@@ -619,7 +619,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 26012,
+      "trophies": 26069,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 25961,
