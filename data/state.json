@@ -37,7 +37,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T13:15:52+03:00",
+  "updatedAt": "2026-12-25T13:20:56+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -394,12 +394,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 68806,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 55,
-      "dailyWins": 24,
-      "weeklyBattles": 367,
-      "weeklyWins": 174,
-      "allTimeBattles": 367,
-      "allTimeWins": 174,
+      "dailyBattles": 56,
+      "dailyWins": 25,
+      "weeklyBattles": 368,
+      "weeklyWins": 175,
+      "allTimeBattles": 368,
+      "allTimeWins": 175,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -414,7 +414,7 @@
       "rankedSeasonWins": 66,
       "rankedAllTimeBattles": 132,
       "rankedAllTimeWins": 66,
-      "lastBattleTime": "20261225T101603.000Z"
+      "lastBattleTime": "20261225T101855.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -626,12 +626,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 25961,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 58,
-      "dailyWins": 32,
-      "weeklyBattles": 350,
-      "weeklyWins": 209,
-      "allTimeBattles": 350,
-      "allTimeWins": 209,
+      "dailyBattles": 61,
+      "dailyWins": 33,
+      "weeklyBattles": 353,
+      "weeklyWins": 210,
+      "allTimeBattles": 353,
+      "allTimeWins": 210,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -646,7 +646,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 41,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261225T101540.000Z"
+      "lastBattleTime": "20261225T101944.000Z"
     },
     "#98GY2QUG0": {
       "name": "lordishka💝🐾",
