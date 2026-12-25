@@ -6,7 +6,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T07:10:53+03:00",
+  "updatedAt": "2026-12-25T07:16:08+03:00",
   "members": {
     "#9U9V92R2J": {
       "name": "uglydarklord",
@@ -276,12 +276,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74314,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 3,
-      "dailyWins": 1,
-      "weeklyBattles": 62,
-      "weeklyWins": 38,
-      "allTimeBattles": 62,
-      "allTimeWins": 38,
+      "dailyBattles": 5,
+      "dailyWins": 3,
+      "weeklyBattles": 64,
+      "weeklyWins": 40,
+      "allTimeBattles": 64,
+      "allTimeWins": 40,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -296,7 +296,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261225T025855.000Z"
+      "lastBattleTime": "20261225T041542.000Z"
     },
     "#GJP8G28R9": {
       "name": "FATE|Dare",
@@ -508,12 +508,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 41828,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 10,
-      "dailyWins": 5,
-      "weeklyBattles": 218,
-      "weeklyWins": 143,
-      "allTimeBattles": 218,
-      "allTimeWins": 143,
+      "dailyBattles": 12,
+      "dailyWins": 7,
+      "weeklyBattles": 220,
+      "weeklyWins": 145,
+      "allTimeBattles": 220,
+      "allTimeWins": 145,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -528,7 +528,7 @@
       "rankedSeasonWins": 4,
       "rankedAllTimeBattles": 8,
       "rankedAllTimeWins": 4,
-      "lastBattleTime": "20261225T041014.000Z"
+      "lastBattleTime": "20261225T041538.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -624,12 +624,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 25961,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 4,
-      "dailyWins": 3,
-      "weeklyBattles": 296,
-      "weeklyWins": 180,
-      "allTimeBattles": 296,
-      "allTimeWins": 180,
+      "dailyBattles": 6,
+      "dailyWins": 5,
+      "weeklyBattles": 298,
+      "weeklyWins": 182,
+      "allTimeBattles": 298,
+      "allTimeWins": 182,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -644,7 +644,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 41,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261225T040649.000Z"
+      "lastBattleTime": "20261225T041422.000Z"
     },
     "#98GY2QUG0": {
       "name": "lordishka💝🐾",
