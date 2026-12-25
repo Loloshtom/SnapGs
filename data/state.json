@@ -157,7 +157,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T19:35:40+03:00",
+  "updatedAt": "2026-12-25T19:40:51+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -190,7 +190,7 @@
     },
     "#LVGVLR2RQ": {
       "name": "mab1X🥷🏼🚯",
-      "trophies": 89267,
+      "trophies": 89336,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 89256,
       "dailyStartTrophies": 89256,
@@ -480,7 +480,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 68939,
+      "trophies": 68949,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 68806,
@@ -712,7 +712,7 @@
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
-      "trophies": 20461,
+      "trophies": 20474,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 20353,
       "dailyStartTrophies": 20353,
@@ -799,17 +799,17 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 8396,
+      "trophies": 8458,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 7422,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 143,
-      "dailyWins": 106,
-      "weeklyBattles": 246,
-      "weeklyWins": 176,
-      "allTimeBattles": 246,
-      "allTimeWins": 176,
+      "dailyBattles": 146,
+      "dailyWins": 108,
+      "weeklyBattles": 249,
+      "weeklyWins": 178,
+      "allTimeBattles": 249,
+      "allTimeWins": 178,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -824,7 +824,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261225T163551.000Z"
+      "lastBattleTime": "20261225T164125.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
