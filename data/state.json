@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-25T23:45:54+03:00",
+  "updatedAt": "2026-12-25T23:50:51+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -491,11 +491,11 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74314,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 29,
+      "dailyBattles": 30,
       "dailyWins": 18,
-      "weeklyBattles": 88,
+      "weeklyBattles": 89,
       "weeklyWins": 55,
-      "allTimeBattles": 88,
+      "allTimeBattles": 89,
       "allTimeWins": 55,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -511,7 +511,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261225T204417.000Z"
+      "lastBattleTime": "20261225T204814.000Z"
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
@@ -810,12 +810,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 7422,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 196,
-      "dailyWins": 135,
-      "weeklyBattles": 299,
-      "weeklyWins": 205,
-      "allTimeBattles": 299,
-      "allTimeWins": 205,
+      "dailyBattles": 198,
+      "dailyWins": 136,
+      "weeklyBattles": 301,
+      "weeklyWins": 206,
+      "allTimeBattles": 301,
+      "allTimeWins": 206,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261225T204559.000Z"
+      "lastBattleTime": "20261225T205112.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
