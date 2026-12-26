@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T16:01:23+03:00",
+  "updatedAt": "2026-12-26T16:05:38+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -428,7 +428,7 @@
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
-      "trophies": 82671,
+      "trophies": 82666,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81861,
       "dailyStartTrophies": 82330,
@@ -486,7 +486,7 @@
     },
     "#20PLPQUJL2": {
       "name": "🍏lightning😒",
-      "trophies": 74487,
+      "trophies": 74497,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 74192,
       "dailyStartTrophies": 74491,
@@ -602,17 +602,17 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 42402,
+      "trophies": 42488,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 42100,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 108,
-      "dailyWins": 53,
-      "weeklyBattles": 380,
-      "weeklyWins": 231,
-      "allTimeBattles": 380,
-      "allTimeWins": 231,
+      "dailyBattles": 110,
+      "dailyWins": 54,
+      "weeklyBattles": 382,
+      "weeklyWins": 232,
+      "allTimeBattles": 382,
+      "allTimeWins": 232,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261226T125941.000Z"
+      "lastBattleTime": "20261226T130417.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -689,7 +689,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 26499,
+      "trophies": 26617,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 26212,
@@ -805,17 +805,17 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 8950,
+      "trophies": 8974,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 8513,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 114,
-      "dailyWins": 76,
-      "weeklyBattles": 418,
-      "weeklyWins": 284,
-      "allTimeBattles": 418,
-      "allTimeWins": 284,
+      "dailyBattles": 115,
+      "dailyWins": 77,
+      "weeklyBattles": 419,
+      "weeklyWins": 285,
+      "allTimeBattles": 419,
+      "allTimeWins": 285,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T122022.000Z"
+      "lastBattleTime": "20261226T130438.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
