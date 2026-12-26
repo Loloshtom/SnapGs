@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T20:01:38+03:00",
+  "updatedAt": "2026-12-26T20:05:40+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -399,16 +399,16 @@
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
-      "trophies": 83097,
+      "trophies": 83146,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81861,
       "dailyStartTrophies": 82330,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 125,
+      "dailyBattles": 126,
       "dailyWins": 79,
-      "weeklyBattles": 275,
+      "weeklyBattles": 276,
       "weeklyWins": 168,
-      "allTimeBattles": 275,
+      "allTimeBattles": 276,
       "allTimeWins": 168,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T170111.000Z"
+      "lastBattleTime": "20261226T170422.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -486,7 +486,7 @@
     },
     "#20PLPQUJL2": {
       "name": "🍏lightning😒",
-      "trophies": 74497,
+      "trophies": 74509,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 74192,
       "dailyStartTrophies": 74491,
@@ -515,7 +515,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69207,
+      "trophies": 69247,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69013,
@@ -602,7 +602,7 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 42747,
+      "trophies": 42796,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 42100,
@@ -689,7 +689,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 26640,
+      "trophies": 26628,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 26212,
