@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T16:45:51+03:00",
+  "updatedAt": "2026-12-26T16:50:49+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -433,12 +433,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 82330,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 70,
-      "dailyWins": 42,
-      "weeklyBattles": 220,
-      "weeklyWins": 131,
-      "allTimeBattles": 220,
-      "allTimeWins": 131,
+      "dailyBattles": 72,
+      "dailyWins": 44,
+      "weeklyBattles": 222,
+      "weeklyWins": 133,
+      "allTimeBattles": 222,
+      "allTimeWins": 133,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -453,7 +453,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T134318.000Z"
+      "lastBattleTime": "20261226T134941.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -520,12 +520,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69013,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 109,
-      "dailyWins": 50,
-      "weeklyBattles": 521,
-      "weeklyWins": 248,
-      "allTimeBattles": 521,
-      "allTimeWins": 248,
+      "dailyBattles": 111,
+      "dailyWins": 51,
+      "weeklyBattles": 523,
+      "weeklyWins": 249,
+      "allTimeBattles": 523,
+      "allTimeWins": 249,
       "rankedTier": 15,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261226T134330.000Z"
+      "lastBattleTime": "20261226T134926.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -578,11 +578,11 @@
       "initialTrophies": 45035,
       "dailyStartTrophies": 45035,
       "weeklyStartTrophies": 45035,
-      "dailyBattles": 5,
+      "dailyBattles": 6,
       "dailyWins": 2,
-      "weeklyBattles": 29,
+      "weeklyBattles": 30,
       "weeklyWins": 14,
-      "allTimeBattles": 29,
+      "allTimeBattles": 30,
       "allTimeWins": 14,
       "rankedTier": 7,
       "rankedDayStartTier": 7,
@@ -598,7 +598,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 2,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T134307.000Z"
+      "lastBattleTime": "20261226T135037.000Z"
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
@@ -607,11 +607,11 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42100,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 116,
+      "dailyBattles": 119,
       "dailyWins": 56,
-      "weeklyBattles": 388,
+      "weeklyBattles": 391,
       "weeklyWins": 234,
-      "allTimeBattles": 388,
+      "allTimeBattles": 391,
       "allTimeWins": 234,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261226T131607.000Z"
+      "lastBattleTime": "20261226T135053.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -810,11 +810,11 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 8513,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 125,
+      "dailyBattles": 128,
       "dailyWins": 84,
-      "weeklyBattles": 429,
+      "weeklyBattles": 432,
       "weeklyWins": 292,
-      "allTimeBattles": 429,
+      "allTimeBattles": 432,
       "allTimeWins": 292,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T134524.000Z"
+      "lastBattleTime": "20261226T134938.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
