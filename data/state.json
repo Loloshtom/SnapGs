@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T02:40:51+03:00",
+  "updatedAt": "2026-12-27T02:45:54+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -573,7 +573,7 @@
     },
     "#V0VPYG8U": {
       "name": "кумичка",
-      "trophies": 45096,
+      "trophies": 45103,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 45035,
       "dailyStartTrophies": 45089,
