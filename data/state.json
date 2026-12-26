@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T01:01:21+03:00",
+  "updatedAt": "2026-12-27T01:05:42+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -515,17 +515,17 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69400,
+      "trophies": 69473,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 9,
-      "dailyWins": 5,
-      "weeklyBattles": 604,
-      "weeklyWins": 293,
-      "allTimeBattles": 604,
-      "allTimeWins": 293,
+      "dailyBattles": 11,
+      "dailyWins": 7,
+      "weeklyBattles": 606,
+      "weeklyWins": 295,
+      "allTimeBattles": 606,
+      "allTimeWins": 295,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261226T220027.000Z"
+      "lastBattleTime": "20261226T220507.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -636,12 +636,12 @@
       "initialTrophies": 36537,
       "dailyStartTrophies": 36537,
       "weeklyStartTrophies": 36537,
-      "dailyBattles": 3,
-      "dailyWins": 3,
-      "weeklyBattles": 15,
-      "weeklyWins": 13,
-      "allTimeBattles": 15,
-      "allTimeWins": 13,
+      "dailyBattles": 4,
+      "dailyWins": 4,
+      "weeklyBattles": 16,
+      "weeklyWins": 14,
+      "allTimeBattles": 16,
+      "allTimeWins": 14,
       "rankedTier": 17,
       "rankedDayStartTier": 17,
       "rankedSeasonTier": 17,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T220124.000Z"
+      "lastBattleTime": "20261226T220529.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
@@ -805,7 +805,7 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 9180,
+      "trophies": 9209,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
