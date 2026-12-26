@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T01:35:39+03:00",
+  "updatedAt": "2026-12-27T01:40:47+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -375,12 +375,12 @@
       "initialTrophies": 84845,
       "dailyStartTrophies": 84847,
       "weeklyStartTrophies": 84845,
-      "dailyBattles": 6,
-      "dailyWins": 6,
-      "weeklyBattles": 77,
-      "weeklyWins": 45,
-      "allTimeBattles": 77,
-      "allTimeWins": 45,
+      "dailyBattles": 7,
+      "dailyWins": 7,
+      "weeklyBattles": 78,
+      "weeklyWins": 46,
+      "allTimeBattles": 78,
+      "allTimeWins": 46,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -395,7 +395,7 @@
       "rankedSeasonWins": 16,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 16,
-      "lastBattleTime": "20261226T223415.000Z"
+      "lastBattleTime": "20261226T223706.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -520,12 +520,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 23,
-      "dailyWins": 10,
-      "weeklyBattles": 618,
-      "weeklyWins": 298,
-      "allTimeBattles": 618,
-      "allTimeWins": 298,
+      "dailyBattles": 26,
+      "dailyWins": 13,
+      "weeklyBattles": 621,
+      "weeklyWins": 301,
+      "allTimeBattles": 621,
+      "allTimeWins": 301,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261226T223317.000Z"
+      "lastBattleTime": "20261226T223927.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
