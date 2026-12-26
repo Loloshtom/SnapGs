@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T21:25:40+03:00",
+  "updatedAt": "2026-12-26T21:31:13+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -694,12 +694,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26212,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 75,
-      "dailyWins": 42,
-      "weeklyBattles": 453,
-      "weeklyWins": 264,
-      "allTimeBattles": 453,
-      "allTimeWins": 264,
+      "dailyBattles": 77,
+      "dailyWins": 43,
+      "weeklyBattles": 455,
+      "weeklyWins": 265,
+      "allTimeBattles": 455,
+      "allTimeWins": 265,
       "rankedTier": 14,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 14,
@@ -714,7 +714,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261226T182424.000Z"
+      "lastBattleTime": "20261226T182833.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
@@ -810,12 +810,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 8513,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 141,
-      "dailyWins": 93,
-      "weeklyBattles": 445,
-      "weeklyWins": 301,
-      "allTimeBattles": 445,
-      "allTimeWins": 301,
+      "dailyBattles": 144,
+      "dailyWins": 95,
+      "weeklyBattles": 448,
+      "weeklyWins": 303,
+      "allTimeBattles": 448,
+      "allTimeWins": 303,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T182339.000Z"
+      "lastBattleTime": "20261226T183120.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
