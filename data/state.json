@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T01:25:41+03:00",
+  "updatedAt": "2026-12-27T01:31:09+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -375,12 +375,12 @@
       "initialTrophies": 84845,
       "dailyStartTrophies": 84847,
       "weeklyStartTrophies": 84845,
-      "dailyBattles": 2,
-      "dailyWins": 2,
-      "weeklyBattles": 73,
-      "weeklyWins": 41,
-      "allTimeBattles": 73,
-      "allTimeWins": 41,
+      "dailyBattles": 4,
+      "dailyWins": 4,
+      "weeklyBattles": 75,
+      "weeklyWins": 43,
+      "allTimeBattles": 75,
+      "allTimeWins": 43,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -395,7 +395,7 @@
       "rankedSeasonWins": 16,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 16,
-      "lastBattleTime": "20261226T222524.000Z"
+      "lastBattleTime": "20261226T222935.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -520,11 +520,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 20,
+      "dailyBattles": 22,
       "dailyWins": 10,
-      "weeklyBattles": 615,
+      "weeklyBattles": 617,
       "weeklyWins": 298,
-      "allTimeBattles": 615,
+      "allTimeBattles": 617,
       "allTimeWins": 298,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261226T222538.000Z"
+      "lastBattleTime": "20261226T222955.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -636,12 +636,12 @@
       "initialTrophies": 36537,
       "dailyStartTrophies": 36537,
       "weeklyStartTrophies": 36537,
-      "dailyBattles": 10,
-      "dailyWins": 9,
-      "weeklyBattles": 22,
-      "weeklyWins": 19,
-      "allTimeBattles": 22,
-      "allTimeWins": 19,
+      "dailyBattles": 12,
+      "dailyWins": 11,
+      "weeklyBattles": 24,
+      "weeklyWins": 21,
+      "allTimeBattles": 24,
+      "allTimeWins": 21,
       "rankedTier": 17,
       "rankedDayStartTier": 17,
       "rankedSeasonTier": 17,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T222502.000Z"
+      "lastBattleTime": "20261226T222929.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
