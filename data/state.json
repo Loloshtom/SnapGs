@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T00:01:23+03:00",
+  "updatedAt": "2026-12-27T00:05:40+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -486,7 +486,7 @@
     },
     "#20PLPQUJL2": {
       "name": "🍏lightning😒",
-      "trophies": 74509,
+      "trophies": 74576,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 74192,
       "dailyStartTrophies": 74509,
@@ -515,16 +515,16 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69320,
+      "trophies": 69400,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 1,
+      "dailyBattles": 2,
       "dailyWins": 0,
-      "weeklyBattles": 596,
+      "weeklyBattles": 597,
       "weeklyWins": 288,
-      "allTimeBattles": 596,
+      "allTimeBattles": 597,
       "allTimeWins": 288,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261226T205607.000Z"
+      "lastBattleTime": "20261226T210416.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -573,7 +573,7 @@
     },
     "#V0VPYG8U": {
       "name": "кумичка",
-      "trophies": 45089,
+      "trophies": 45096,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 45035,
       "dailyStartTrophies": 45089,
@@ -602,16 +602,16 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 42968,
+      "trophies": 43047,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 42968,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 3,
+      "dailyBattles": 5,
       "dailyWins": 1,
-      "weeklyBattles": 488,
+      "weeklyBattles": 490,
       "weeklyWins": 292,
-      "allTimeBattles": 488,
+      "allTimeBattles": 490,
       "allTimeWins": 292,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261226T210018.000Z"
+      "lastBattleTime": "20261226T210416.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -689,7 +689,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 26654,
+      "trophies": 26698,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 26654,
@@ -805,17 +805,17 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 9111,
+      "trophies": 9180,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 1,
-      "dailyWins": 1,
-      "weeklyBattles": 493,
-      "weeklyWins": 334,
-      "allTimeBattles": 493,
-      "allTimeWins": 334,
+      "dailyBattles": 2,
+      "dailyWins": 2,
+      "weeklyBattles": 494,
+      "weeklyWins": 335,
+      "allTimeBattles": 494,
+      "allTimeWins": 335,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T205731.000Z"
+      "lastBattleTime": "20261226T210210.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
