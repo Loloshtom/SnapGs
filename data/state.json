@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T01:16:01+03:00",
+  "updatedAt": "2026-12-27T01:20:51+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -520,11 +520,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 15,
+      "dailyBattles": 17,
       "dailyWins": 9,
-      "weeklyBattles": 610,
+      "weeklyBattles": 612,
       "weeklyWins": 297,
-      "allTimeBattles": 610,
+      "allTimeBattles": 612,
       "allTimeWins": 297,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261226T221512.000Z"
+      "lastBattleTime": "20261226T222006.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -636,12 +636,12 @@
       "initialTrophies": 36537,
       "dailyStartTrophies": 36537,
       "weeklyStartTrophies": 36537,
-      "dailyBattles": 7,
-      "dailyWins": 6,
-      "weeklyBattles": 19,
-      "weeklyWins": 16,
-      "allTimeBattles": 19,
-      "allTimeWins": 16,
+      "dailyBattles": 8,
+      "dailyWins": 7,
+      "weeklyBattles": 20,
+      "weeklyWins": 17,
+      "allTimeBattles": 20,
+      "allTimeWins": 17,
       "rankedTier": 17,
       "rankedDayStartTier": 17,
       "rankedSeasonTier": 17,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T221612.000Z"
+      "lastBattleTime": "20261226T221925.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
