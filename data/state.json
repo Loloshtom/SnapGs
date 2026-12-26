@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T12:15:51+03:00",
+  "updatedAt": "2026-12-26T12:20:54+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -520,11 +520,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69013,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 40,
+      "dailyBattles": 41,
       "dailyWins": 16,
-      "weeklyBattles": 452,
+      "weeklyBattles": 453,
       "weeklyWins": 214,
-      "allTimeBattles": 452,
+      "allTimeBattles": 453,
       "allTimeWins": 214,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 68,
       "rankedAllTimeBattles": 136,
       "rankedAllTimeWins": 68,
-      "lastBattleTime": "20261226T091438.000Z"
+      "lastBattleTime": "20261226T091644.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -607,11 +607,11 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42100,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 33,
+      "dailyBattles": 34,
       "dailyWins": 15,
-      "weeklyBattles": 305,
+      "weeklyBattles": 306,
       "weeklyWins": 193,
-      "allTimeBattles": 305,
+      "allTimeBattles": 306,
       "allTimeWins": 193,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261226T090344.000Z"
+      "lastBattleTime": "20261226T092002.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -810,11 +810,11 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 8513,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 56,
+      "dailyBattles": 58,
       "dailyWins": 37,
-      "weeklyBattles": 360,
+      "weeklyBattles": 362,
       "weeklyWins": 245,
-      "allTimeBattles": 360,
+      "allTimeBattles": 362,
       "allTimeWins": 245,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T091609.000Z"
+      "lastBattleTime": "20261226T092119.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
