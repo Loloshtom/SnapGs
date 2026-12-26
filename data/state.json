@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T11:20:51+03:00",
+  "updatedAt": "2026-12-26T11:25:36+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -433,11 +433,11 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 82330,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 8,
+      "dailyBattles": 9,
       "dailyWins": 3,
-      "weeklyBattles": 158,
+      "weeklyBattles": 159,
       "weeklyWins": 92,
-      "allTimeBattles": 158,
+      "allTimeBattles": 159,
       "allTimeWins": 92,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -453,7 +453,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T081808.000Z"
+      "lastBattleTime": "20261226T082133.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -491,11 +491,11 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74491,
       "weeklyStartTrophies": 74192,
-      "dailyBattles": 6,
+      "dailyBattles": 8,
       "dailyWins": 2,
-      "weeklyBattles": 95,
+      "weeklyBattles": 97,
       "weeklyWins": 57,
-      "allTimeBattles": 95,
+      "allTimeBattles": 97,
       "allTimeWins": 57,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -511,7 +511,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261226T081924.000Z"
+      "lastBattleTime": "20261226T082333.000Z"
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
@@ -607,12 +607,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42100,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 13,
-      "dailyWins": 6,
-      "weeklyBattles": 285,
-      "weeklyWins": 184,
-      "allTimeBattles": 285,
-      "allTimeWins": 184,
+      "dailyBattles": 16,
+      "dailyWins": 7,
+      "weeklyBattles": 288,
+      "weeklyWins": 185,
+      "allTimeBattles": 288,
+      "allTimeWins": 185,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 10,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261226T074419.000Z"
+      "lastBattleTime": "20261226T082514.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -723,12 +723,12 @@
       "initialTrophies": 20353,
       "dailyStartTrophies": 20575,
       "weeklyStartTrophies": 20353,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 77,
-      "weeklyWins": 43,
-      "allTimeBattles": 77,
-      "allTimeWins": 43,
+      "dailyBattles": 3,
+      "dailyWins": 1,
+      "weeklyBattles": 80,
+      "weeklyWins": 44,
+      "allTimeBattles": 80,
+      "allTimeWins": 44,
       "rankedTier": 11,
       "rankedDayStartTier": 11,
       "rankedSeasonTier": 11,
@@ -743,7 +743,7 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 36,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261225T190137.000Z"
+      "lastBattleTime": "20261226T082543.000Z"
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
