@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-26T09:55:41+03:00",
+  "updatedAt": "2026-12-26T10:01:33+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -433,11 +433,11 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 82330,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 1,
+      "dailyBattles": 2,
       "dailyWins": 1,
-      "weeklyBattles": 151,
+      "weeklyBattles": 152,
       "weeklyWins": 90,
-      "allTimeBattles": 151,
+      "allTimeBattles": 152,
       "allTimeWins": 90,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -453,7 +453,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T065439.000Z"
+      "lastBattleTime": "20261226T065654.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
