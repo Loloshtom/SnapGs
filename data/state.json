@@ -337,7 +337,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T00:05:56+03:00",
+  "updatedAt": "2026-12-28T00:10:49+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -602,16 +602,16 @@
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
-      "trophies": 70074,
+      "trophies": 70101,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 3,
+      "dailyBattles": 4,
       "dailyWins": 2,
-      "weeklyBattles": 3,
+      "weeklyBattles": 4,
       "weeklyWins": 2,
-      "allTimeBattles": 743,
+      "allTimeBattles": 744,
       "allTimeWins": 367,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 89,
       "rankedAllTimeBattles": 179,
       "rankedAllTimeWins": 89,
-      "lastBattleTime": "20261227T210448.000Z"
+      "lastBattleTime": "20261227T210700.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -689,7 +689,7 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 43334,
+      "trophies": 43333,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 43334,
@@ -834,7 +834,7 @@
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
-      "trophies": 17217,
+      "trophies": 17243,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 15618,
       "dailyStartTrophies": 17217,
