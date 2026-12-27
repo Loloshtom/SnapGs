@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T15:25:39+03:00",
+  "updatedAt": "2026-12-27T15:31:10+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -810,12 +810,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 88,
-      "dailyWins": 54,
-      "weeklyBattles": 580,
-      "weeklyWins": 387,
-      "allTimeBattles": 580,
-      "allTimeWins": 387,
+      "dailyBattles": 91,
+      "dailyWins": 55,
+      "weeklyBattles": 583,
+      "weeklyWins": 388,
+      "allTimeBattles": 583,
+      "allTimeWins": 388,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T122329.000Z"
+      "lastBattleTime": "20261227T123040.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
