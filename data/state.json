@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T17:45:50+03:00",
+  "updatedAt": "2026-12-27T17:50:50+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -578,12 +578,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 78,
-      "dailyWins": 45,
-      "weeklyBattles": 673,
-      "weeklyWins": 333,
-      "allTimeBattles": 673,
-      "allTimeWins": 333,
+      "dailyBattles": 81,
+      "dailyWins": 48,
+      "weeklyBattles": 676,
+      "weeklyWins": 336,
+      "allTimeBattles": 676,
+      "allTimeWins": 336,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -598,7 +598,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261227T144150.000Z"
+      "lastBattleTime": "20261227T145022.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -926,11 +926,11 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3427,
       "weeklyStartTrophies": 3252,
-      "dailyBattles": 15,
+      "dailyBattles": 16,
       "dailyWins": 9,
-      "weeklyBattles": 104,
+      "weeklyBattles": 105,
       "weeklyWins": 63,
-      "allTimeBattles": 104,
+      "allTimeBattles": 105,
       "allTimeWins": 63,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -940,13 +940,13 @@
       "rankedPeakTier": 16,
       "rankedPeakElo": 6719,
       "rankedEloExact": true,
-      "rankedDailyBattles": 2,
+      "rankedDailyBattles": 3,
       "rankedDailyWins": 0,
-      "rankedSeasonBattles": 57,
+      "rankedSeasonBattles": 58,
       "rankedSeasonWins": 27,
-      "rankedAllTimeBattles": 57,
+      "rankedAllTimeBattles": 58,
       "rankedAllTimeWins": 27,
-      "lastBattleTime": "20261227T144427.000Z"
+      "lastBattleTime": "20261227T145018.000Z"
     }
   }
 }
