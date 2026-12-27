@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T19:15:52+03:00",
+  "updatedAt": "2026-12-27T19:20:51+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -462,12 +462,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 73,
-      "dailyWins": 37,
-      "weeklyBattles": 351,
-      "weeklyWins": 206,
-      "allTimeBattles": 351,
-      "allTimeWins": 206,
+      "dailyBattles": 76,
+      "dailyWins": 38,
+      "weeklyBattles": 354,
+      "weeklyWins": 207,
+      "allTimeBattles": 354,
+      "allTimeWins": 207,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -482,7 +482,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T160640.000Z"
+      "lastBattleTime": "20261227T162040.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -636,11 +636,11 @@
       "initialTrophies": 45035,
       "dailyStartTrophies": 45089,
       "weeklyStartTrophies": 45035,
-      "dailyBattles": 30,
+      "dailyBattles": 33,
       "dailyWins": 11,
-      "weeklyBattles": 83,
+      "weeklyBattles": 86,
       "weeklyWins": 37,
-      "allTimeBattles": 83,
+      "allTimeBattles": 86,
       "allTimeWins": 37,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 10,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 10,
-      "lastBattleTime": "20261227T161430.000Z"
+      "lastBattleTime": "20261227T162101.000Z"
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
@@ -868,12 +868,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 125,
-      "dailyWins": 74,
-      "weeklyBattles": 617,
-      "weeklyWins": 407,
-      "allTimeBattles": 617,
-      "allTimeWins": 407,
+      "dailyBattles": 128,
+      "dailyWins": 75,
+      "weeklyBattles": 620,
+      "weeklyWins": 408,
+      "allTimeBattles": 620,
+      "allTimeWins": 408,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -888,7 +888,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T135959.000Z"
+      "lastBattleTime": "20261227T162043.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
