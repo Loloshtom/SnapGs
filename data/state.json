@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T09:10:53+03:00",
+  "updatedAt": "2026-12-27T09:15:52+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -660,7 +660,7 @@
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
-      "trophies": 30361,
+      "trophies": 30360,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 30361,
       "dailyStartTrophies": 30361,
