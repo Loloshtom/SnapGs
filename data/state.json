@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T21:55:37+03:00",
+  "updatedAt": "2026-12-27T22:01:30+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -839,12 +839,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16625,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 25,
-      "dailyWins": 18,
-      "weeklyBattles": 256,
-      "weeklyWins": 156,
-      "allTimeBattles": 256,
-      "allTimeWins": 156,
+      "dailyBattles": 29,
+      "dailyWins": 21,
+      "weeklyBattles": 260,
+      "weeklyWins": 159,
+      "allTimeBattles": 260,
+      "allTimeWins": 159,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -859,7 +859,7 @@
       "rankedSeasonWins": 23,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 23,
-      "lastBattleTime": "20261227T185419.000Z"
+      "lastBattleTime": "20261227T190109.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
@@ -897,12 +897,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 172,
-      "dailyWins": 99,
-      "weeklyBattles": 664,
-      "weeklyWins": 432,
-      "allTimeBattles": 664,
-      "allTimeWins": 432,
+      "dailyBattles": 174,
+      "dailyWins": 101,
+      "weeklyBattles": 666,
+      "weeklyWins": 434,
+      "allTimeBattles": 666,
+      "allTimeWins": 434,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -917,7 +917,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T185506.000Z"
+      "lastBattleTime": "20261227T190112.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
