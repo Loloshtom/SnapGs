@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T12:55:37+03:00",
+  "updatedAt": "2026-12-27T13:01:21+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -404,12 +404,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 25,
-      "dailyWins": 16,
-      "weeklyBattles": 303,
-      "weeklyWins": 185,
-      "allTimeBattles": 303,
-      "allTimeWins": 185,
+      "dailyBattles": 28,
+      "dailyWins": 18,
+      "weeklyBattles": 306,
+      "weeklyWins": 187,
+      "allTimeBattles": 306,
+      "allTimeWins": 187,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T095507.000Z"
+      "lastBattleTime": "20261227T100125.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -607,12 +607,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42968,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 45,
-      "dailyWins": 15,
-      "weeklyBattles": 530,
-      "weeklyWins": 306,
-      "allTimeBattles": 530,
-      "allTimeWins": 306,
+      "dailyBattles": 47,
+      "dailyWins": 16,
+      "weeklyBattles": 532,
+      "weeklyWins": 307,
+      "allTimeBattles": 532,
+      "allTimeWins": 307,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261227T095409.000Z"
+      "lastBattleTime": "20261227T100054.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -694,12 +694,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26654,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 1,
-      "dailyWins": 1,
-      "weeklyBattles": 467,
-      "weeklyWins": 271,
-      "allTimeBattles": 467,
-      "allTimeWins": 271,
+      "dailyBattles": 2,
+      "dailyWins": 2,
+      "weeklyBattles": 468,
+      "weeklyWins": 272,
+      "allTimeBattles": 468,
+      "allTimeWins": 272,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -714,7 +714,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261227T095352.000Z"
+      "lastBattleTime": "20261227T100111.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
@@ -810,12 +810,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 50,
-      "dailyWins": 28,
-      "weeklyBattles": 542,
-      "weeklyWins": 361,
-      "allTimeBattles": 542,
-      "allTimeWins": 361,
+      "dailyBattles": 54,
+      "dailyWins": 30,
+      "weeklyBattles": 546,
+      "weeklyWins": 363,
+      "allTimeBattles": 546,
+      "allTimeWins": 363,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T095216.000Z"
+      "lastBattleTime": "20261227T100130.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
@@ -868,12 +868,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3427,
       "weeklyStartTrophies": 3252,
-      "dailyBattles": 11,
-      "dailyWins": 7,
-      "weeklyBattles": 100,
-      "weeklyWins": 61,
-      "allTimeBattles": 100,
-      "allTimeWins": 61,
+      "dailyBattles": 13,
+      "dailyWins": 9,
+      "weeklyBattles": 102,
+      "weeklyWins": 63,
+      "allTimeBattles": 102,
+      "allTimeWins": 63,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -888,7 +888,7 @@
       "rankedSeasonWins": 27,
       "rankedAllTimeBattles": 55,
       "rankedAllTimeWins": 27,
-      "lastBattleTime": "20261227T095551.000Z"
+      "lastBattleTime": "20261227T100105.000Z"
     }
   }
 }
