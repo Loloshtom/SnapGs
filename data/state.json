@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T13:10:55+03:00",
+  "updatedAt": "2026-12-27T13:15:52+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -399,17 +399,17 @@
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
-      "trophies": 83213,
+      "trophies": 83319,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 35,
-      "dailyWins": 21,
-      "weeklyBattles": 313,
-      "weeklyWins": 190,
-      "allTimeBattles": 313,
-      "allTimeWins": 190,
+      "dailyBattles": 37,
+      "dailyWins": 22,
+      "weeklyBattles": 315,
+      "weeklyWins": 191,
+      "allTimeBattles": 315,
+      "allTimeWins": 191,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T100858.000Z"
+      "lastBattleTime": "20261227T101408.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -515,7 +515,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69606,
+      "trophies": 69654,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
@@ -602,7 +602,7 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 43047,
+      "trophies": 43193,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 42968,
@@ -660,7 +660,7 @@
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
-      "trophies": 30360,
+      "trophies": 30386,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 30361,
       "dailyStartTrophies": 30361,
@@ -689,7 +689,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 26698,
+      "trophies": 26740,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 26654,
@@ -805,17 +805,17 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 9184,
+      "trophies": 9210,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 58,
-      "dailyWins": 33,
-      "weeklyBattles": 550,
-      "weeklyWins": 366,
-      "allTimeBattles": 550,
-      "allTimeWins": 366,
+      "dailyBattles": 60,
+      "dailyWins": 34,
+      "weeklyBattles": 552,
+      "weeklyWins": 367,
+      "allTimeBattles": 552,
+      "allTimeWins": 367,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T101003.000Z"
+      "lastBattleTime": "20261227T101602.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
@@ -863,7 +863,7 @@
     },
     "#RV8QLVG0U": {
       "name": "Tpycики ДжyДжy",
-      "trophies": 3427,
+      "trophies": 3540,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 3252,
       "dailyStartTrophies": 3427,
