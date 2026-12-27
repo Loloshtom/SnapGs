@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T20:11:00+03:00",
+  "updatedAt": "2026-12-27T20:15:54+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -491,12 +491,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 101,
-      "dailyWins": 50,
-      "weeklyBattles": 379,
-      "weeklyWins": 219,
-      "allTimeBattles": 379,
-      "allTimeWins": 219,
+      "dailyBattles": 106,
+      "dailyWins": 52,
+      "weeklyBattles": 384,
+      "weeklyWins": 221,
+      "allTimeBattles": 384,
+      "allTimeWins": 221,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -511,7 +511,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T170959.000Z"
+      "lastBattleTime": "20261227T171539.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -607,12 +607,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 113,
-      "dailyWins": 63,
-      "weeklyBattles": 708,
-      "weeklyWins": 351,
-      "allTimeBattles": 708,
-      "allTimeWins": 351,
+      "dailyBattles": 115,
+      "dailyWins": 64,
+      "weeklyBattles": 710,
+      "weeklyWins": 352,
+      "allTimeBattles": 710,
+      "allTimeWins": 352,
       "rankedTier": 14,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 14,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 89,
       "rankedAllTimeBattles": 179,
       "rankedAllTimeWins": 89,
-      "lastBattleTime": "20261227T170916.000Z"
+      "lastBattleTime": "20261227T171549.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -694,12 +694,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42968,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 51,
-      "dailyWins": 18,
-      "weeklyBattles": 536,
-      "weeklyWins": 309,
-      "allTimeBattles": 536,
-      "allTimeWins": 309,
+      "dailyBattles": 52,
+      "dailyWins": 19,
+      "weeklyBattles": 537,
+      "weeklyWins": 310,
+      "allTimeBattles": 537,
+      "allTimeWins": 310,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -714,7 +714,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261227T170926.000Z"
+      "lastBattleTime": "20261227T171219.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
