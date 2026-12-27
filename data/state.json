@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T16:05:39+03:00",
+  "updatedAt": "2026-12-27T16:11:10+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -491,11 +491,11 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83001,
       "weeklyStartTrophies": 81880,
-      "dailyBattles": 1,
+      "dailyBattles": 2,
       "dailyWins": 0,
-      "weeklyBattles": 227,
+      "weeklyBattles": 228,
       "weeklyWins": 143,
-      "allTimeBattles": 227,
+      "allTimeBattles": 228,
       "allTimeWins": 143,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
@@ -511,7 +511,7 @@
       "rankedSeasonWins": 15,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 15,
-      "lastBattleTime": "20261227T122346.000Z"
+      "lastBattleTime": "20261227T131014.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -607,11 +607,11 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68171,
       "weeklyStartTrophies": 67910,
-      "dailyBattles": 1,
+      "dailyBattles": 2,
       "dailyWins": 1,
-      "weeklyBattles": 149,
+      "weeklyBattles": 150,
       "weeklyWins": 89,
-      "allTimeBattles": 149,
+      "allTimeBattles": 150,
       "allTimeWins": 89,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 34,
       "rankedAllTimeBattles": 65,
       "rankedAllTimeWins": 34,
-      "lastBattleTime": "20261227T013217.000Z"
+      "lastBattleTime": "20261227T131014.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -752,12 +752,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26654,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 4,
-      "dailyWins": 4,
-      "weeklyBattles": 470,
-      "weeklyWins": 274,
-      "allTimeBattles": 470,
-      "allTimeWins": 274,
+      "dailyBattles": 6,
+      "dailyWins": 6,
+      "weeklyBattles": 472,
+      "weeklyWins": 276,
+      "allTimeBattles": 472,
+      "allTimeWins": 276,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -772,7 +772,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261227T102000.000Z"
+      "lastBattleTime": "20261227T131056.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
@@ -868,12 +868,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 100,
-      "dailyWins": 61,
-      "weeklyBattles": 592,
-      "weeklyWins": 394,
-      "allTimeBattles": 592,
-      "allTimeWins": 394,
+      "dailyBattles": 101,
+      "dailyWins": 62,
+      "weeklyBattles": 593,
+      "weeklyWins": 395,
+      "allTimeBattles": 593,
+      "allTimeWins": 395,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -888,7 +888,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T125447.000Z"
+      "lastBattleTime": "20261227T130945.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
