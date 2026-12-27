@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T17:50:50+03:00",
+  "updatedAt": "2026-12-27T17:55:42+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -578,12 +578,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 81,
-      "dailyWins": 48,
-      "weeklyBattles": 676,
-      "weeklyWins": 336,
-      "allTimeBattles": 676,
-      "allTimeWins": 336,
+      "dailyBattles": 83,
+      "dailyWins": 49,
+      "weeklyBattles": 678,
+      "weeklyWins": 337,
+      "allTimeBattles": 678,
+      "allTimeWins": 337,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -598,7 +598,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261227T145022.000Z"
+      "lastBattleTime": "20261227T145457.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -926,27 +926,27 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3427,
       "weeklyStartTrophies": 3252,
-      "dailyBattles": 16,
+      "dailyBattles": 17,
       "dailyWins": 9,
-      "weeklyBattles": 105,
+      "weeklyBattles": 106,
       "weeklyWins": 63,
-      "allTimeBattles": 105,
+      "allTimeBattles": 106,
       "allTimeWins": 63,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
-      "rankedSeasonElo": 5129,
+      "rankedSeasonElo": 5010,
       "rankedDayStartElo": 5226,
       "rankedPeakTier": 16,
       "rankedPeakElo": 6719,
       "rankedEloExact": true,
-      "rankedDailyBattles": 3,
+      "rankedDailyBattles": 4,
       "rankedDailyWins": 0,
-      "rankedSeasonBattles": 58,
+      "rankedSeasonBattles": 59,
       "rankedSeasonWins": 27,
-      "rankedAllTimeBattles": 58,
+      "rankedAllTimeBattles": 59,
       "rankedAllTimeWins": 27,
-      "lastBattleTime": "20261227T145018.000Z"
+      "lastBattleTime": "20261227T145254.000Z"
     }
   }
 }
