@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T11:10:50+03:00",
+  "updatedAt": "2026-12-27T11:15:50+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -515,7 +515,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69572,
+      "trophies": 69597,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
@@ -752,12 +752,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16625,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 2,
-      "dailyWins": 1,
-      "weeklyBattles": 233,
-      "weeklyWins": 139,
-      "allTimeBattles": 233,
-      "allTimeWins": 139,
+      "dailyBattles": 4,
+      "dailyWins": 2,
+      "weeklyBattles": 235,
+      "weeklyWins": 140,
+      "allTimeBattles": 235,
+      "allTimeWins": 140,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -772,7 +772,7 @@
       "rankedSeasonWins": 23,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 23,
-      "lastBattleTime": "20261227T035448.000Z"
+      "lastBattleTime": "20261227T081407.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
@@ -810,12 +810,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 22,
-      "dailyWins": 13,
-      "weeklyBattles": 514,
-      "weeklyWins": 346,
-      "allTimeBattles": 514,
-      "allTimeWins": 346,
+      "dailyBattles": 24,
+      "dailyWins": 15,
+      "weeklyBattles": 516,
+      "weeklyWins": 348,
+      "allTimeBattles": 516,
+      "allTimeWins": 348,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T080924.000Z"
+      "lastBattleTime": "20261227T081614.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
@@ -868,11 +868,11 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3427,
       "weeklyStartTrophies": 3252,
-      "dailyBattles": 2,
+      "dailyBattles": 3,
       "dailyWins": 1,
-      "weeklyBattles": 91,
+      "weeklyBattles": 92,
       "weeklyWins": 55,
-      "allTimeBattles": 91,
+      "allTimeBattles": 92,
       "allTimeWins": 55,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -888,7 +888,7 @@
       "rankedSeasonWins": 27,
       "rankedAllTimeBattles": 55,
       "rankedAllTimeWins": 27,
-      "lastBattleTime": "20261227T081116.000Z"
+      "lastBattleTime": "20261227T081349.000Z"
     }
   }
 }
