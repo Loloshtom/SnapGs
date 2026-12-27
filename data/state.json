@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T09:05:40+03:00",
+  "updatedAt": "2026-12-27T09:10:53+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -665,12 +665,12 @@
       "initialTrophies": 30361,
       "dailyStartTrophies": 30361,
       "weeklyStartTrophies": 30361,
-      "dailyBattles": 1,
-      "dailyWins": 0,
-      "weeklyBattles": 1,
-      "weeklyWins": 0,
-      "allTimeBattles": 1,
-      "allTimeWins": 0,
+      "dailyBattles": 3,
+      "dailyWins": 1,
+      "weeklyBattles": 3,
+      "weeklyWins": 1,
+      "allTimeBattles": 3,
+      "allTimeWins": 1,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -685,7 +685,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T060508.000Z"
+      "lastBattleTime": "20261227T061010.000Z"
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
