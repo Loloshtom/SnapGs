@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T13:15:52+03:00",
+  "updatedAt": "2026-12-27T13:20:54+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -404,12 +404,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 37,
-      "dailyWins": 22,
-      "weeklyBattles": 315,
-      "weeklyWins": 191,
-      "allTimeBattles": 315,
-      "allTimeWins": 191,
+      "dailyBattles": 38,
+      "dailyWins": 23,
+      "weeklyBattles": 316,
+      "weeklyWins": 192,
+      "allTimeBattles": 316,
+      "allTimeWins": 192,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T101408.000Z"
+      "lastBattleTime": "20261227T101758.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -607,11 +607,11 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42968,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 48,
+      "dailyBattles": 49,
       "dailyWins": 17,
-      "weeklyBattles": 533,
+      "weeklyBattles": 534,
       "weeklyWins": 308,
-      "allTimeBattles": 533,
+      "allTimeBattles": 534,
       "allTimeWins": 308,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261227T100720.000Z"
+      "lastBattleTime": "20261227T101927.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -694,12 +694,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26654,
       "weeklyStartTrophies": 24559,
-      "dailyBattles": 3,
-      "dailyWins": 3,
-      "weeklyBattles": 469,
-      "weeklyWins": 273,
-      "allTimeBattles": 469,
-      "allTimeWins": 273,
+      "dailyBattles": 4,
+      "dailyWins": 4,
+      "weeklyBattles": 470,
+      "weeklyWins": 274,
+      "allTimeBattles": 470,
+      "allTimeWins": 274,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -714,7 +714,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261227T100324.000Z"
+      "lastBattleTime": "20261227T102000.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
