@@ -337,7 +337,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T02:31:09+03:00",
+  "updatedAt": "2026-12-28T02:35:50+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -433,11 +433,11 @@
       "initialTrophies": 84845,
       "dailyStartTrophies": 84945,
       "weeklyStartTrophies": 84945,
-      "dailyBattles": 0,
+      "dailyBattles": 1,
       "dailyWins": 0,
-      "weeklyBattles": 0,
+      "weeklyBattles": 1,
       "weeklyWins": 0,
-      "allTimeBattles": 109,
+      "allTimeBattles": 110,
       "allTimeWins": 64,
       "rankedTier": 17,
       "rankedDayStartTier": 17,
@@ -447,13 +447,13 @@
       "rankedPeakTier": 19,
       "rankedPeakElo": 8670,
       "rankedEloExact": true,
-      "rankedDailyBattles": 0,
+      "rankedDailyBattles": 1,
       "rankedDailyWins": 0,
-      "rankedSeasonBattles": 64,
+      "rankedSeasonBattles": 65,
       "rankedSeasonWins": 34,
-      "rankedAllTimeBattles": 64,
+      "rankedAllTimeBattles": 65,
       "rankedAllTimeWins": 34,
-      "lastBattleTime": "20261227T205502.000Z"
+      "lastBattleTime": "20261227T233554.000Z"
     },
     "#QPUPCLQ99": {
       "name": "ТТМ | ΞRMX",
