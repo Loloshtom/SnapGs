@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T11:35:45+03:00",
+  "updatedAt": "2026-12-27T11:40:49+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -404,12 +404,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 278,
-      "weeklyWins": 169,
-      "allTimeBattles": 278,
-      "allTimeWins": 169,
+      "dailyBattles": 2,
+      "dailyWins": 1,
+      "weeklyBattles": 280,
+      "weeklyWins": 170,
+      "allTimeBattles": 280,
+      "allTimeWins": 170,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261226T171012.000Z"
+      "lastBattleTime": "20261227T083800.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -520,12 +520,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 45,
-      "dailyWins": 24,
-      "weeklyBattles": 640,
-      "weeklyWins": 312,
-      "allTimeBattles": 640,
-      "allTimeWins": 312,
+      "dailyBattles": 47,
+      "dailyWins": 25,
+      "weeklyBattles": 642,
+      "weeklyWins": 313,
+      "allTimeBattles": 642,
+      "allTimeWins": 313,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -540,7 +540,7 @@
       "rankedSeasonWins": 87,
       "rankedAllTimeBattles": 173,
       "rankedAllTimeWins": 87,
-      "lastBattleTime": "20261227T082914.000Z"
+      "lastBattleTime": "20261227T083857.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -723,12 +723,12 @@
       "initialTrophies": 20353,
       "dailyStartTrophies": 20690,
       "weeklyStartTrophies": 20353,
-      "dailyBattles": 4,
-      "dailyWins": 2,
-      "weeklyBattles": 117,
-      "weeklyWins": 61,
-      "allTimeBattles": 117,
-      "allTimeWins": 61,
+      "dailyBattles": 5,
+      "dailyWins": 3,
+      "weeklyBattles": 118,
+      "weeklyWins": 62,
+      "allTimeBattles": 118,
+      "allTimeWins": 62,
       "rankedTier": 11,
       "rankedDayStartTier": 11,
       "rankedSeasonTier": 11,
@@ -743,7 +743,7 @@
       "rankedSeasonWins": 19,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 19,
-      "lastBattleTime": "20261227T083537.000Z"
+      "lastBattleTime": "20261227T083911.000Z"
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
