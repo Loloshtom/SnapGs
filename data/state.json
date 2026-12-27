@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T19:05:39+03:00",
+  "updatedAt": "2026-12-27T19:10:50+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -462,11 +462,11 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 72,
+      "dailyBattles": 73,
       "dailyWins": 37,
-      "weeklyBattles": 350,
+      "weeklyBattles": 351,
       "weeklyWins": 206,
-      "allTimeBattles": 350,
+      "allTimeBattles": 351,
       "allTimeWins": 206,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -482,7 +482,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T160411.000Z"
+      "lastBattleTime": "20261227T160640.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -636,12 +636,12 @@
       "initialTrophies": 45035,
       "dailyStartTrophies": 45089,
       "weeklyStartTrophies": 45035,
-      "dailyBattles": 25,
-      "dailyWins": 9,
-      "weeklyBattles": 78,
-      "weeklyWins": 35,
-      "allTimeBattles": 78,
-      "allTimeWins": 35,
+      "dailyBattles": 28,
+      "dailyWins": 11,
+      "weeklyBattles": 81,
+      "weeklyWins": 37,
+      "allTimeBattles": 81,
+      "allTimeWins": 37,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 10,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 10,
-      "lastBattleTime": "20261227T160408.000Z"
+      "lastBattleTime": "20261227T161027.000Z"
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
