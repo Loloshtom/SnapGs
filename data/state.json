@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T19:25:40+03:00",
+  "updatedAt": "2026-12-27T19:31:08+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -868,12 +868,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 130,
-      "dailyWins": 76,
-      "weeklyBattles": 622,
-      "weeklyWins": 409,
-      "allTimeBattles": 622,
-      "allTimeWins": 409,
+      "dailyBattles": 132,
+      "dailyWins": 78,
+      "weeklyBattles": 624,
+      "weeklyWins": 411,
+      "allTimeBattles": 624,
+      "allTimeWins": 411,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -888,7 +888,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T162519.000Z"
+      "lastBattleTime": "20261227T163033.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
