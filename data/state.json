@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T13:25:39+03:00",
+  "updatedAt": "2026-12-27T13:31:17+03:00",
   "members": {
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -404,12 +404,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 38,
-      "dailyWins": 23,
-      "weeklyBattles": 316,
-      "weeklyWins": 192,
-      "allTimeBattles": 316,
-      "allTimeWins": 192,
+      "dailyBattles": 40,
+      "dailyWins": 25,
+      "weeklyBattles": 318,
+      "weeklyWins": 194,
+      "allTimeBattles": 318,
+      "allTimeWins": 194,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T101758.000Z"
+      "lastBattleTime": "20261227T102914.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -810,12 +810,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 64,
-      "dailyWins": 36,
-      "weeklyBattles": 556,
-      "weeklyWins": 369,
-      "allTimeBattles": 556,
-      "allTimeWins": 369,
+      "dailyBattles": 67,
+      "dailyWins": 39,
+      "weeklyBattles": 559,
+      "weeklyWins": 372,
+      "allTimeBattles": 559,
+      "allTimeWins": 372,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T102305.000Z"
+      "lastBattleTime": "20261227T103031.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
