@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T18:25:37+03:00",
+  "updatedAt": "2026-12-27T18:31:09+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -462,12 +462,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83153,
       "weeklyStartTrophies": 81861,
-      "dailyBattles": 55,
-      "dailyWins": 29,
-      "weeklyBattles": 333,
-      "weeklyWins": 198,
-      "allTimeBattles": 333,
-      "allTimeWins": 198,
+      "dailyBattles": 59,
+      "dailyWins": 31,
+      "weeklyBattles": 337,
+      "weeklyWins": 200,
+      "allTimeBattles": 337,
+      "allTimeWins": 200,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -482,7 +482,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T152451.000Z"
+      "lastBattleTime": "20261227T153104.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -578,12 +578,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
       "weeklyStartTrophies": 68570,
-      "dailyBattles": 91,
-      "dailyWins": 52,
-      "weeklyBattles": 686,
-      "weeklyWins": 340,
-      "allTimeBattles": 686,
-      "allTimeWins": 340,
+      "dailyBattles": 92,
+      "dailyWins": 53,
+      "weeklyBattles": 687,
+      "weeklyWins": 341,
+      "allTimeBattles": 687,
+      "allTimeWins": 341,
       "rankedTier": 14,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 14,
@@ -598,7 +598,7 @@
       "rankedSeasonWins": 89,
       "rankedAllTimeBattles": 179,
       "rankedAllTimeWins": 89,
-      "lastBattleTime": "20261227T151659.000Z"
+      "lastBattleTime": "20261227T152856.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -810,12 +810,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16625,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 9,
-      "dailyWins": 6,
-      "weeklyBattles": 240,
-      "weeklyWins": 144,
-      "allTimeBattles": 240,
-      "allTimeWins": 144,
+      "dailyBattles": 12,
+      "dailyWins": 8,
+      "weeklyBattles": 243,
+      "weeklyWins": 146,
+      "allTimeBattles": 243,
+      "allTimeWins": 146,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -830,7 +830,7 @@
       "rankedSeasonWins": 23,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 23,
-      "lastBattleTime": "20261227T152419.000Z"
+      "lastBattleTime": "20261227T153100.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
