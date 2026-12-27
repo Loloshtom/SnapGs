@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T21:25:38+03:00",
+  "updatedAt": "2026-12-27T21:31:05+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -694,12 +694,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 42968,
       "weeklyStartTrophies": 40598,
-      "dailyBattles": 60,
-      "dailyWins": 27,
-      "weeklyBattles": 545,
-      "weeklyWins": 318,
-      "allTimeBattles": 545,
-      "allTimeWins": 318,
+      "dailyBattles": 62,
+      "dailyWins": 28,
+      "weeklyBattles": 547,
+      "weeklyWins": 319,
+      "allTimeBattles": 547,
+      "allTimeWins": 319,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -714,7 +714,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261227T175901.000Z"
+      "lastBattleTime": "20261227T183047.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -839,12 +839,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 16625,
       "weeklyStartTrophies": 15618,
-      "dailyBattles": 15,
-      "dailyWins": 10,
-      "weeklyBattles": 246,
-      "weeklyWins": 148,
-      "allTimeBattles": 246,
-      "allTimeWins": 148,
+      "dailyBattles": 16,
+      "dailyWins": 11,
+      "weeklyBattles": 247,
+      "weeklyWins": 149,
+      "allTimeBattles": 247,
+      "allTimeWins": 149,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -859,7 +859,7 @@
       "rankedSeasonWins": 23,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 23,
-      "lastBattleTime": "20261227T155343.000Z"
+      "lastBattleTime": "20261227T182933.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
@@ -897,12 +897,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 160,
-      "dailyWins": 93,
-      "weeklyBattles": 652,
-      "weeklyWins": 426,
-      "allTimeBattles": 652,
-      "allTimeWins": 426,
+      "dailyBattles": 162,
+      "dailyWins": 94,
+      "weeklyBattles": 654,
+      "weeklyWins": 427,
+      "allTimeBattles": 654,
+      "allTimeWins": 427,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -917,7 +917,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T182505.000Z"
+      "lastBattleTime": "20261227T183011.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
