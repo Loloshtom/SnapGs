@@ -337,7 +337,7 @@
   "weekKey": "2026-W52",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-27T16:40:59+03:00",
+  "updatedAt": "2026-12-27T16:45:51+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -486,17 +486,17 @@
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
-      "trophies": 82999,
+      "trophies": 83045,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81880,
       "dailyStartTrophies": 83001,
       "weeklyStartTrophies": 81880,
-      "dailyBattles": 13,
-      "dailyWins": 7,
-      "weeklyBattles": 239,
-      "weeklyWins": 150,
-      "allTimeBattles": 239,
-      "allTimeWins": 150,
+      "dailyBattles": 15,
+      "dailyWins": 8,
+      "weeklyBattles": 241,
+      "weeklyWins": 151,
+      "allTimeBattles": 241,
+      "allTimeWins": 151,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -511,7 +511,7 @@
       "rankedSeasonWins": 15,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 15,
-      "lastBattleTime": "20261227T134017.000Z"
+      "lastBattleTime": "20261227T134522.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -573,7 +573,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Rmz64🥀",
-      "trophies": 69708,
+      "trophies": 69716,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 69320,
@@ -602,17 +602,17 @@
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
-      "trophies": 68187,
+      "trophies": 68236,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 67910,
       "dailyStartTrophies": 68171,
       "weeklyStartTrophies": 67910,
-      "dailyBattles": 13,
-      "dailyWins": 8,
-      "weeklyBattles": 161,
-      "weeklyWins": 96,
-      "allTimeBattles": 161,
-      "allTimeWins": 96,
+      "dailyBattles": 15,
+      "dailyWins": 9,
+      "weeklyBattles": 163,
+      "weeklyWins": 97,
+      "allTimeBattles": 163,
+      "allTimeWins": 97,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -627,7 +627,7 @@
       "rankedSeasonWins": 34,
       "rankedAllTimeBattles": 65,
       "rankedAllTimeWins": 34,
-      "lastBattleTime": "20261227T134017.000Z"
+      "lastBattleTime": "20261227T134522.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -747,7 +747,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 26753,
+      "trophies": 26850,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 26654,
@@ -863,17 +863,17 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 9271,
+      "trophies": 9285,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 9111,
       "weeklyStartTrophies": 7018,
-      "dailyBattles": 115,
-      "dailyWins": 69,
-      "weeklyBattles": 607,
-      "weeklyWins": 402,
-      "allTimeBattles": 607,
-      "allTimeWins": 402,
+      "dailyBattles": 117,
+      "dailyWins": 71,
+      "weeklyBattles": 609,
+      "weeklyWins": 404,
+      "allTimeBattles": 609,
+      "allTimeWins": 404,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -888,7 +888,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T133902.000Z"
+      "lastBattleTime": "20261227T134500.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
