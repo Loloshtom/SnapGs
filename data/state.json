@@ -337,7 +337,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T03:50:53+03:00",
+  "updatedAt": "2026-12-28T03:55:40+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -404,12 +404,12 @@
       "initialTrophies": 94632,
       "dailyStartTrophies": 94632,
       "weeklyStartTrophies": 94632,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 0,
-      "weeklyWins": 0,
-      "allTimeBattles": 0,
-      "allTimeWins": 0,
+      "dailyBattles": 2,
+      "dailyWins": 2,
+      "weeklyBattles": 2,
+      "weeklyWins": 2,
+      "allTimeBattles": 2,
+      "allTimeWins": 2,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -424,7 +424,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T004900.000Z"
+      "lastBattleTime": "20261228T005343.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
