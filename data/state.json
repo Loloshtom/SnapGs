@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T08:45:53+03:00",
+  "updatedAt": "2026-12-28T08:50:51+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -400,17 +400,17 @@
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
-      "trophies": 95090,
+      "trophies": 95134,
       "joinedAt": "2026-12-28T03:50:53+03:00",
       "initialTrophies": 94632,
       "dailyStartTrophies": 94632,
       "weeklyStartTrophies": 94632,
-      "dailyBattles": 109,
-      "dailyWins": 66,
-      "weeklyBattles": 109,
-      "weeklyWins": 66,
-      "allTimeBattles": 109,
-      "allTimeWins": 66,
+      "dailyBattles": 112,
+      "dailyWins": 69,
+      "weeklyBattles": 112,
+      "weeklyWins": 69,
+      "allTimeBattles": 112,
+      "allTimeWins": 69,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T054554.000Z"
+      "lastBattleTime": "20261228T055040.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -608,12 +608,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74576,
       "weeklyStartTrophies": 74576,
-      "dailyBattles": 14,
-      "dailyWins": 10,
-      "weeklyBattles": 14,
-      "weeklyWins": 10,
-      "allTimeBattles": 129,
-      "allTimeWins": 80,
+      "dailyBattles": 15,
+      "dailyWins": 11,
+      "weeklyBattles": 15,
+      "weeklyWins": 11,
+      "allTimeBattles": 130,
+      "allTimeWins": 81,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -628,7 +628,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261228T054402.000Z"
+      "lastBattleTime": "20261228T054714.000Z"
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -869,12 +869,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 17217,
       "weeklyStartTrophies": 17217,
-      "dailyBattles": 1,
-      "dailyWins": 0,
-      "weeklyBattles": 1,
-      "weeklyWins": 0,
-      "allTimeBattles": 306,
-      "allTimeWins": 193,
+      "dailyBattles": 2,
+      "dailyWins": 1,
+      "weeklyBattles": 2,
+      "weeklyWins": 1,
+      "allTimeBattles": 307,
+      "allTimeWins": 194,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -889,7 +889,7 @@
       "rankedSeasonWins": 23,
       "rankedAllTimeBattles": 54,
       "rankedAllTimeWins": 23,
-      "lastBattleTime": "20261227T205747.000Z"
+      "lastBattleTime": "20261228T054927.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
@@ -922,16 +922,16 @@
     },
     "#80CPVPQR0Y": {
       "name": "野豬|ᴡɪʟᴅʙᴏᴀʀ🎍",
-      "trophies": 9311,
+      "trophies": 9518,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 7018,
       "dailyStartTrophies": 9275,
       "weeklyStartTrophies": 9275,
-      "dailyBattles": 31,
+      "dailyBattles": 32,
       "dailyWins": 24,
-      "weeklyBattles": 31,
+      "weeklyBattles": 32,
       "weeklyWins": 24,
-      "allTimeBattles": 731,
+      "allTimeBattles": 732,
       "allTimeWins": 474,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
@@ -947,7 +947,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T054151.000Z"
+      "lastBattleTime": "20261228T054651.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
@@ -985,12 +985,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3540,
       "weeklyStartTrophies": 3540,
-      "dailyBattles": 5,
-      "dailyWins": 2,
-      "weeklyBattles": 5,
-      "weeklyWins": 2,
-      "allTimeBattles": 111,
-      "allTimeWins": 65,
+      "dailyBattles": 6,
+      "dailyWins": 3,
+      "weeklyBattles": 6,
+      "weeklyWins": 3,
+      "allTimeBattles": 112,
+      "allTimeWins": 66,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -1005,7 +1005,7 @@
       "rankedSeasonWins": 27,
       "rankedAllTimeBattles": 59,
       "rankedAllTimeWins": 27,
-      "lastBattleTime": "20261228T054535.000Z"
+      "lastBattleTime": "20261228T054709.000Z"
     }
   }
 }
