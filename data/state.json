@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T23:25:41+03:00",
+  "updatedAt": "2026-12-28T23:31:21+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -666,11 +666,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 250,
+      "dailyBattles": 251,
       "dailyWins": 169,
-      "weeklyBattles": 250,
+      "weeklyBattles": 251,
       "weeklyWins": 169,
-      "allTimeBattles": 990,
+      "allTimeBattles": 991,
       "allTimeWins": 534,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
@@ -686,7 +686,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261228T202444.000Z"
+      "lastBattleTime": "20261228T202629.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
