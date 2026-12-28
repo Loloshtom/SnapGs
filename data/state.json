@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T22:50:57+03:00",
+  "updatedAt": "2026-12-28T22:55:39+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -753,12 +753,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 43334,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 140,
-      "dailyWins": 84,
-      "weeklyBattles": 140,
-      "weeklyWins": 84,
-      "allTimeBattles": 718,
-      "allTimeWins": 415,
+      "dailyBattles": 141,
+      "dailyWins": 85,
+      "weeklyBattles": 141,
+      "weeklyWins": 85,
+      "allTimeBattles": 719,
+      "allTimeWins": 416,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -773,7 +773,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261228T194807.000Z"
+      "lastBattleTime": "20261228T195212.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
@@ -811,12 +811,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26994,
       "weeklyStartTrophies": 26994,
-      "dailyBattles": 44,
-      "dailyWins": 28,
-      "weeklyBattles": 44,
-      "weeklyWins": 28,
-      "allTimeBattles": 553,
-      "allTimeWins": 324,
+      "dailyBattles": 45,
+      "dailyWins": 29,
+      "weeklyBattles": 45,
+      "weeklyWins": 29,
+      "allTimeBattles": 554,
+      "allTimeWins": 325,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -831,7 +831,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 56,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261228T161757.000Z"
+      "lastBattleTime": "20261228T195456.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
