@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T00:40:51+03:00",
+  "updatedAt": "2026-12-29T00:46:08+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -492,12 +492,12 @@
       "initialTrophies": 84845,
       "dailyStartTrophies": 85130,
       "weeklyStartTrophies": 84945,
-      "dailyBattles": 11,
-      "dailyWins": 8,
-      "weeklyBattles": 58,
-      "weeklyWins": 35,
-      "allTimeBattles": 167,
-      "allTimeWins": 99,
+      "dailyBattles": 13,
+      "dailyWins": 9,
+      "weeklyBattles": 60,
+      "weeklyWins": 36,
+      "allTimeBattles": 169,
+      "allTimeWins": 100,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -512,7 +512,7 @@
       "rankedSeasonWins": 45,
       "rankedAllTimeBattles": 93,
       "rankedAllTimeWins": 45,
-      "lastBattleTime": "20261228T214024.000Z"
+      "lastBattleTime": "20261228T214503.000Z"
     },
     "#QPUPCLQ99": {
       "name": "ТТМ | ΞRMX",
@@ -521,12 +521,12 @@
       "initialTrophies": 84536,
       "dailyStartTrophies": 84765,
       "weeklyStartTrophies": 84536,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 46,
-      "weeklyWins": 33,
-      "allTimeBattles": 63,
-      "allTimeWins": 44,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "weeklyBattles": 47,
+      "weeklyWins": 34,
+      "allTimeBattles": 64,
+      "allTimeWins": 45,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -541,7 +541,7 @@
       "rankedSeasonWins": 28,
       "rankedAllTimeBattles": 42,
       "rankedAllTimeWins": 28,
-      "lastBattleTime": "20261228T183026.000Z"
+      "lastBattleTime": "20261228T214544.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -579,11 +579,11 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83165,
       "weeklyStartTrophies": 83115,
-      "dailyBattles": 4,
+      "dailyBattles": 6,
       "dailyWins": 1,
-      "weeklyBattles": 41,
+      "weeklyBattles": 43,
       "weeklyWins": 19,
-      "allTimeBattles": 292,
+      "allTimeBattles": 294,
       "allTimeWins": 177,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
@@ -599,7 +599,7 @@
       "rankedSeasonWins": 22,
       "rankedAllTimeBattles": 43,
       "rankedAllTimeWins": 22,
-      "lastBattleTime": "20261228T213748.000Z"
+      "lastBattleTime": "20261228T214454.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -666,12 +666,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 17,
-      "dailyWins": 13,
-      "weeklyBattles": 270,
-      "weeklyWins": 184,
-      "allTimeBattles": 1010,
-      "allTimeWins": 549,
+      "dailyBattles": 19,
+      "dailyWins": 14,
+      "weeklyBattles": 272,
+      "weeklyWins": 185,
+      "allTimeBattles": 1012,
+      "allTimeWins": 550,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -686,7 +686,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261228T213956.000Z"
+      "lastBattleTime": "20261228T214405.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
