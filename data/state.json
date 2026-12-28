@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T09:25:40+03:00",
+  "updatedAt": "2026-12-28T09:31:11+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -376,12 +376,12 @@
       "initialTrophies": 118527,
       "dailyStartTrophies": 118527,
       "weeklyStartTrophies": 118527,
-      "dailyBattles": 4,
-      "dailyWins": 2,
-      "weeklyBattles": 4,
-      "weeklyWins": 2,
-      "allTimeBattles": 4,
-      "allTimeWins": 2,
+      "dailyBattles": 5,
+      "dailyWins": 3,
+      "weeklyBattles": 5,
+      "weeklyWins": 3,
+      "allTimeBattles": 5,
+      "allTimeWins": 3,
       "rankedTier": 6,
       "rankedDayStartTier": 6,
       "rankedSeasonTier": 6,
@@ -396,7 +396,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T062312.000Z"
+      "lastBattleTime": "20261228T063104.000Z"
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -405,12 +405,12 @@
       "initialTrophies": 94632,
       "dailyStartTrophies": 94632,
       "weeklyStartTrophies": 94632,
-      "dailyBattles": 127,
-      "dailyWins": 76,
-      "weeklyBattles": 127,
-      "weeklyWins": 76,
-      "allTimeBattles": 127,
-      "allTimeWins": 76,
+      "dailyBattles": 129,
+      "dailyWins": 77,
+      "weeklyBattles": 129,
+      "weeklyWins": 77,
+      "allTimeBattles": 129,
+      "allTimeWins": 77,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T062459.000Z"
+      "lastBattleTime": "20261228T062939.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -869,12 +869,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 17217,
       "weeklyStartTrophies": 17217,
-      "dailyBattles": 16,
-      "dailyWins": 9,
-      "weeklyBattles": 16,
-      "weeklyWins": 9,
-      "allTimeBattles": 321,
-      "allTimeWins": 202,
+      "dailyBattles": 18,
+      "dailyWins": 10,
+      "weeklyBattles": 18,
+      "weeklyWins": 10,
+      "allTimeBattles": 323,
+      "allTimeWins": 203,
       "rankedTier": 14,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 14,
@@ -889,7 +889,7 @@
       "rankedSeasonWins": 27,
       "rankedAllTimeBattles": 60,
       "rankedAllTimeWins": 27,
-      "lastBattleTime": "20261228T062531.000Z"
+      "lastBattleTime": "20261228T063105.000Z"
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
