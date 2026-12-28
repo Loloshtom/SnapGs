@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T14:46:08+03:00",
+  "updatedAt": "2026-12-28T14:50:52+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -516,7 +516,7 @@
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
-      "trophies": 83837,
+      "trophies": 83854,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81861,
       "dailyStartTrophies": 83827,
@@ -637,12 +637,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 107,
-      "dailyWins": 82,
-      "weeklyBattles": 107,
-      "weeklyWins": 82,
-      "allTimeBattles": 847,
-      "allTimeWins": 447,
+      "dailyBattles": 109,
+      "dailyWins": 84,
+      "weeklyBattles": 109,
+      "weeklyWins": 84,
+      "allTimeBattles": 849,
+      "allTimeWins": 449,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -657,7 +657,7 @@
       "rankedSeasonWins": 104,
       "rankedAllTimeBattles": 199,
       "rankedAllTimeWins": 104,
-      "lastBattleTime": "20261228T113127.000Z"
+      "lastBattleTime": "20261228T114859.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -719,7 +719,7 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 43603,
+      "trophies": 43626,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 43334,
@@ -806,7 +806,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 27165,
+      "trophies": 27211,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 26994,
@@ -864,7 +864,7 @@
     },
     "#80J9RJVPQG": {
       "name": "chopiz",
-      "trophies": 17991,
+      "trophies": 18080,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 15618,
       "dailyStartTrophies": 17217,
