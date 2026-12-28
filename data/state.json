@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T08:25:41+03:00",
+  "updatedAt": "2026-12-28T08:31:08+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -405,12 +405,12 @@
       "initialTrophies": 94632,
       "dailyStartTrophies": 94632,
       "weeklyStartTrophies": 94632,
-      "dailyBattles": 101,
-      "dailyWins": 62,
-      "weeklyBattles": 101,
-      "weeklyWins": 62,
-      "allTimeBattles": 101,
-      "allTimeWins": 62,
+      "dailyBattles": 103,
+      "dailyWins": 63,
+      "weeklyBattles": 103,
+      "weeklyWins": 63,
+      "allTimeBattles": 103,
+      "allTimeWins": 63,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T052346.000Z"
+      "lastBattleTime": "20261228T052936.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -608,12 +608,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74576,
       "weeklyStartTrophies": 74576,
-      "dailyBattles": 7,
-      "dailyWins": 3,
-      "weeklyBattles": 7,
-      "weeklyWins": 3,
-      "allTimeBattles": 122,
-      "allTimeWins": 73,
+      "dailyBattles": 9,
+      "dailyWins": 5,
+      "weeklyBattles": 9,
+      "weeklyWins": 5,
+      "allTimeBattles": 124,
+      "allTimeWins": 75,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -628,7 +628,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261228T052418.000Z"
+      "lastBattleTime": "20261228T052938.000Z"
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -927,12 +927,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9275,
       "weeklyStartTrophies": 9275,
-      "dailyBattles": 24,
-      "dailyWins": 18,
-      "weeklyBattles": 24,
-      "weeklyWins": 18,
-      "allTimeBattles": 724,
-      "allTimeWins": 468,
+      "dailyBattles": 26,
+      "dailyWins": 19,
+      "weeklyBattles": 26,
+      "weeklyWins": 19,
+      "allTimeBattles": 726,
+      "allTimeWins": 469,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -947,7 +947,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T052534.000Z"
+      "lastBattleTime": "20261228T052951.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
