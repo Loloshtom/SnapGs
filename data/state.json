@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T01:31:13+03:00",
+  "updatedAt": "2026-12-29T01:35:41+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -521,11 +521,11 @@
       "initialTrophies": 84536,
       "dailyStartTrophies": 84765,
       "weeklyStartTrophies": 84536,
-      "dailyBattles": 16,
+      "dailyBattles": 17,
       "dailyWins": 9,
-      "weeklyBattles": 62,
+      "weeklyBattles": 63,
       "weeklyWins": 42,
-      "allTimeBattles": 79,
+      "allTimeBattles": 80,
       "allTimeWins": 53,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -535,13 +535,13 @@
       "rankedPeakTier": 17,
       "rankedPeakElo": 6816,
       "rankedEloExact": true,
-      "rankedDailyBattles": 12,
+      "rankedDailyBattles": 13,
       "rankedDailyWins": 6,
-      "rankedSeasonBattles": 54,
+      "rankedSeasonBattles": 55,
       "rankedSeasonWins": 34,
-      "rankedAllTimeBattles": 54,
+      "rankedAllTimeBattles": 55,
       "rankedAllTimeWins": 34,
-      "lastBattleTime": "20261228T223101.000Z"
+      "lastBattleTime": "20261228T223454.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
