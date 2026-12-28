@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T10:10:49+03:00",
+  "updatedAt": "2026-12-28T10:15:50+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -405,12 +405,12 @@
       "initialTrophies": 94632,
       "dailyStartTrophies": 94632,
       "weeklyStartTrophies": 94632,
-      "dailyBattles": 146,
-      "dailyWins": 87,
-      "weeklyBattles": 146,
-      "weeklyWins": 87,
-      "allTimeBattles": 146,
-      "allTimeWins": 87,
+      "dailyBattles": 149,
+      "dailyWins": 88,
+      "weeklyBattles": 149,
+      "weeklyWins": 88,
+      "allTimeBattles": 149,
+      "allTimeWins": 88,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -425,7 +425,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T070820.000Z"
+      "lastBattleTime": "20261228T071536.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -521,12 +521,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83827,
       "weeklyStartTrophies": 83827,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 0,
-      "weeklyWins": 0,
-      "allTimeBattles": 435,
-      "allTimeWins": 243,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "weeklyBattles": 1,
+      "weeklyWins": 1,
+      "allTimeBattles": 436,
+      "allTimeWins": 244,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -541,7 +541,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261227T201102.000Z"
+      "lastBattleTime": "20261228T071338.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -637,12 +637,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 48,
-      "dailyWins": 37,
-      "weeklyBattles": 48,
-      "weeklyWins": 37,
-      "allTimeBattles": 788,
-      "allTimeWins": 402,
+      "dailyBattles": 49,
+      "dailyWins": 38,
+      "weeklyBattles": 49,
+      "weeklyWins": 38,
+      "allTimeBattles": 789,
+      "allTimeWins": 403,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -657,7 +657,7 @@
       "rankedSeasonWins": 89,
       "rankedAllTimeBattles": 179,
       "rankedAllTimeWins": 89,
-      "lastBattleTime": "20261228T070313.000Z"
+      "lastBattleTime": "20261228T071542.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
