@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T23:11:02+03:00",
+  "updatedAt": "2026-12-28T23:15:53+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -666,12 +666,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 245,
-      "dailyWins": 168,
-      "weeklyBattles": 245,
-      "weeklyWins": 168,
-      "allTimeBattles": 985,
-      "allTimeWins": 533,
+      "dailyBattles": 248,
+      "dailyWins": 169,
+      "weeklyBattles": 248,
+      "weeklyWins": 169,
+      "allTimeBattles": 988,
+      "allTimeWins": 534,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -686,7 +686,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261228T200942.000Z"
+      "lastBattleTime": "20261228T201551.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -811,12 +811,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26994,
       "weeklyStartTrophies": 26994,
-      "dailyBattles": 51,
-      "dailyWins": 33,
-      "weeklyBattles": 51,
-      "weeklyWins": 33,
-      "allTimeBattles": 560,
-      "allTimeWins": 329,
+      "dailyBattles": 52,
+      "dailyWins": 34,
+      "weeklyBattles": 52,
+      "weeklyWins": 34,
+      "allTimeBattles": 561,
+      "allTimeWins": 330,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -831,7 +831,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 56,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261228T200955.000Z"
+      "lastBattleTime": "20261228T201218.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
