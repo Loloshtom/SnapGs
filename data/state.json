@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T17:25:39+03:00",
+  "updatedAt": "2026-12-28T17:31:13+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -637,12 +637,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 155,
-      "dailyWins": 112,
-      "weeklyBattles": 155,
-      "weeklyWins": 112,
-      "allTimeBattles": 895,
-      "allTimeWins": 477,
+      "dailyBattles": 157,
+      "dailyWins": 113,
+      "weeklyBattles": 157,
+      "weeklyWins": 113,
+      "allTimeBattles": 897,
+      "allTimeWins": 478,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -657,7 +657,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261228T140014.000Z"
+      "lastBattleTime": "20261228T143123.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -666,12 +666,12 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68275,
       "weeklyStartTrophies": 68275,
-      "dailyBattles": 6,
-      "dailyWins": 5,
-      "weeklyBattles": 6,
-      "weeklyWins": 5,
-      "allTimeBattles": 184,
-      "allTimeWins": 110,
+      "dailyBattles": 8,
+      "dailyWins": 6,
+      "weeklyBattles": 8,
+      "weeklyWins": 6,
+      "allTimeBattles": 186,
+      "allTimeWins": 111,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -686,7 +686,7 @@
       "rankedSeasonWins": 34,
       "rankedAllTimeBattles": 65,
       "rankedAllTimeWins": 34,
-      "lastBattleTime": "20261228T121938.000Z"
+      "lastBattleTime": "20261228T143123.000Z"
     },
     "#V0VPYG8U": {
       "name": "кумичка",
