@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T22:40:50+03:00",
+  "updatedAt": "2026-12-28T22:42:18+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -753,12 +753,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 43334,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 136,
-      "dailyWins": 81,
-      "weeklyBattles": 136,
-      "weeklyWins": 81,
-      "allTimeBattles": 714,
-      "allTimeWins": 412,
+      "dailyBattles": 137,
+      "dailyWins": 82,
+      "weeklyBattles": 137,
+      "weeklyWins": 82,
+      "allTimeBattles": 715,
+      "allTimeWins": 413,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -773,7 +773,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261228T193932.000Z"
+      "lastBattleTime": "20261228T194204.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
@@ -878,7 +878,7 @@
       "rankedTier": 15,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 15,
-      "rankedSeasonElo": 5518,
+      "rankedSeasonElo": 5655,
       "rankedDayStartElo": 4815,
       "rankedPeakTier": 16,
       "rankedPeakElo": 6001,
