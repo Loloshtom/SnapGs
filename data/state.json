@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T16:10:55+03:00",
+  "updatedAt": "2026-12-28T16:15:52+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -376,12 +376,12 @@
       "initialTrophies": 118527,
       "dailyStartTrophies": 118527,
       "weeklyStartTrophies": 118527,
-      "dailyBattles": 37,
-      "dailyWins": 23,
-      "weeklyBattles": 37,
-      "weeklyWins": 23,
-      "allTimeBattles": 37,
-      "allTimeWins": 23,
+      "dailyBattles": 39,
+      "dailyWins": 25,
+      "weeklyBattles": 39,
+      "weeklyWins": 25,
+      "allTimeBattles": 39,
+      "allTimeWins": 25,
       "rankedTier": 6,
       "rankedDayStartTier": 6,
       "rankedSeasonTier": 6,
@@ -396,7 +396,7 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20261228T131052.000Z"
+      "lastBattleTime": "20261228T131343.000Z"
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -550,11 +550,11 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83115,
       "weeklyStartTrophies": 83115,
-      "dailyBattles": 10,
+      "dailyBattles": 12,
       "dailyWins": 7,
-      "weeklyBattles": 10,
+      "weeklyBattles": 12,
       "weeklyWins": 7,
-      "allTimeBattles": 261,
+      "allTimeBattles": 263,
       "allTimeWins": 165,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
@@ -570,7 +570,7 @@
       "rankedSeasonWins": 15,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 15,
-      "lastBattleTime": "20261228T130933.000Z"
+      "lastBattleTime": "20261228T131508.000Z"
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -637,12 +637,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 70074,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 135,
-      "dailyWins": 103,
-      "weeklyBattles": 135,
-      "weeklyWins": 103,
-      "allTimeBattles": 875,
-      "allTimeWins": 468,
+      "dailyBattles": 138,
+      "dailyWins": 104,
+      "weeklyBattles": 138,
+      "weeklyWins": 104,
+      "allTimeBattles": 878,
+      "allTimeWins": 469,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -657,7 +657,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261228T130745.000Z"
+      "lastBattleTime": "20261228T131547.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -927,12 +927,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9275,
       "weeklyStartTrophies": 9275,
-      "dailyBattles": 96,
-      "dailyWins": 62,
-      "weeklyBattles": 96,
-      "weeklyWins": 62,
-      "allTimeBattles": 796,
-      "allTimeWins": 512,
+      "dailyBattles": 98,
+      "dailyWins": 63,
+      "weeklyBattles": 98,
+      "weeklyWins": 63,
+      "allTimeBattles": 798,
+      "allTimeWins": 513,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -947,7 +947,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T131100.000Z"
+      "lastBattleTime": "20261228T131555.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
