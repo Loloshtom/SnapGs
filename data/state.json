@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T14:20:53+03:00",
+  "updatedAt": "2026-12-28T14:25:40+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -724,12 +724,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 43334,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 42,
-      "dailyWins": 25,
-      "weeklyBattles": 42,
-      "weeklyWins": 25,
-      "allTimeBattles": 620,
-      "allTimeWins": 356,
+      "dailyBattles": 44,
+      "dailyWins": 26,
+      "weeklyBattles": 44,
+      "weeklyWins": 26,
+      "allTimeBattles": 622,
+      "allTimeWins": 357,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -744,7 +744,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261228T095123.000Z"
+      "lastBattleTime": "20261228T112443.000Z"
     },
     "#Y2V9QVQR9": {
       "name": "Aeri Uchinaga",
@@ -927,12 +927,12 @@
       "initialTrophies": 7018,
       "dailyStartTrophies": 9275,
       "weeklyStartTrophies": 9275,
-      "dailyBattles": 75,
-      "dailyWins": 50,
-      "weeklyBattles": 75,
-      "weeklyWins": 50,
-      "allTimeBattles": 775,
-      "allTimeWins": 500,
+      "dailyBattles": 76,
+      "dailyWins": 51,
+      "weeklyBattles": 76,
+      "weeklyWins": 51,
+      "allTimeBattles": 776,
+      "allTimeWins": 501,
       "rankedTier": 10,
       "rankedDayStartTier": 10,
       "rankedSeasonTier": 10,
@@ -947,7 +947,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261228T111956.000Z"
+      "lastBattleTime": "20261228T112300.000Z"
     },
     "#LPQLP2YYP": {
       "name": "i just wanted..",
