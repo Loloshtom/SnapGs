@@ -367,7 +367,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-28T19:05:44+03:00",
+  "updatedAt": "2026-12-28T19:10:55+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -521,12 +521,12 @@
       "initialTrophies": 84536,
       "dailyStartTrophies": 84536,
       "weeklyStartTrophies": 84536,
-      "dailyBattles": 7,
-      "dailyWins": 3,
-      "weeklyBattles": 7,
-      "weeklyWins": 3,
-      "allTimeBattles": 24,
-      "allTimeWins": 14,
+      "dailyBattles": 10,
+      "dailyWins": 6,
+      "weeklyBattles": 10,
+      "weeklyWins": 6,
+      "allTimeBattles": 27,
+      "allTimeWins": 17,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -541,7 +541,7 @@
       "rankedSeasonWins": 11,
       "rankedAllTimeBattles": 17,
       "rankedAllTimeWins": 11,
-      "lastBattleTime": "20261228T160505.000Z"
+      "lastBattleTime": "20261228T161048.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -811,11 +811,11 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 26994,
       "weeklyStartTrophies": 26994,
-      "dailyBattles": 38,
+      "dailyBattles": 40,
       "dailyWins": 26,
-      "weeklyBattles": 38,
+      "weeklyBattles": 40,
       "weeklyWins": 26,
-      "allTimeBattles": 547,
+      "allTimeBattles": 549,
       "allTimeWins": 322,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -831,7 +831,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 56,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261228T160558.000Z"
+      "lastBattleTime": "20261228T160953.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
