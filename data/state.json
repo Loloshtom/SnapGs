@@ -427,7 +427,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T13:22:29+03:00",
+  "updatedAt": "2026-12-29T13:25:58+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -581,11 +581,11 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83854,
       "weeklyStartTrophies": 83827,
-      "dailyBattles": 18,
+      "dailyBattles": 20,
       "dailyWins": 11,
-      "weeklyBattles": 33,
+      "weeklyBattles": 35,
       "weeklyWins": 21,
-      "allTimeBattles": 468,
+      "allTimeBattles": 470,
       "allTimeWins": 264,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -601,7 +601,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T102020.000Z"
+      "lastBattleTime": "20261229T102559.000Z"
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -697,12 +697,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 137,
-      "dailyWins": 95,
-      "weeklyBattles": 390,
-      "weeklyWins": 266,
-      "allTimeBattles": 1130,
-      "allTimeWins": 631,
+      "dailyBattles": 139,
+      "dailyWins": 97,
+      "weeklyBattles": 392,
+      "weeklyWins": 268,
+      "allTimeBattles": 1132,
+      "allTimeWins": 633,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -717,7 +717,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261229T101510.000Z"
+      "lastBattleTime": "20261229T102541.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -784,12 +784,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44177,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 30,
-      "dailyWins": 18,
-      "weeklyBattles": 172,
-      "weeklyWins": 103,
-      "allTimeBattles": 750,
-      "allTimeWins": 434,
+      "dailyBattles": 31,
+      "dailyWins": 19,
+      "weeklyBattles": 173,
+      "weeklyWins": 104,
+      "allTimeBattles": 751,
+      "allTimeWins": 435,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -804,7 +804,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261229T102136.000Z"
+      "lastBattleTime": "20261229T102506.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
