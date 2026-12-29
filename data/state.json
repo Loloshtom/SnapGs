@@ -427,7 +427,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T15:10:49+03:00",
+  "updatedAt": "2026-12-29T15:15:55+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -552,12 +552,12 @@
       "initialTrophies": 84536,
       "dailyStartTrophies": 84765,
       "weeklyStartTrophies": 84536,
-      "dailyBattles": 60,
-      "dailyWins": 32,
-      "weeklyBattles": 106,
-      "weeklyWins": 65,
-      "allTimeBattles": 123,
-      "allTimeWins": 76,
+      "dailyBattles": 62,
+      "dailyWins": 33,
+      "weeklyBattles": 108,
+      "weeklyWins": 66,
+      "allTimeBattles": 125,
+      "allTimeWins": 77,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -572,7 +572,7 @@
       "rankedSeasonWins": 54,
       "rankedAllTimeBattles": 92,
       "rankedAllTimeWins": 54,
-      "lastBattleTime": "20261229T105017.000Z"
+      "lastBattleTime": "20261229T121418.000Z"
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -784,12 +784,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44177,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 84,
-      "dailyWins": 47,
-      "weeklyBattles": 226,
-      "weeklyWins": 132,
-      "allTimeBattles": 804,
-      "allTimeWins": 463,
+      "dailyBattles": 86,
+      "dailyWins": 48,
+      "weeklyBattles": 228,
+      "weeklyWins": 133,
+      "allTimeBattles": 806,
+      "allTimeWins": 464,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -804,7 +804,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261229T120928.000Z"
+      "lastBattleTime": "20261229T121437.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
