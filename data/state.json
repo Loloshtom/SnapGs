@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T01:01:22+03:00",
+  "updatedAt": "2026-12-30T01:05:40+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -157,12 +157,12 @@
       "initialTrophies": 84819,
       "dailyStartTrophies": 84819,
       "weeklyStartTrophies": 84819,
-      "dailyBattles": 15,
-      "dailyWins": 9,
-      "weeklyBattles": 17,
-      "weeklyWins": 9,
-      "allTimeBattles": 17,
-      "allTimeWins": 9,
+      "dailyBattles": 16,
+      "dailyWins": 10,
+      "weeklyBattles": 18,
+      "weeklyWins": 10,
+      "allTimeBattles": 18,
+      "allTimeWins": 10,
       "rankedTier": 16,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 16,
@@ -177,7 +177,7 @@
       "rankedSeasonWins": 9,
       "rankedAllTimeBattles": 17,
       "rankedAllTimeWins": 9,
-      "lastBattleTime": "20261229T220012.000Z",
+      "lastBattleTime": "20261229T220502.000Z",
       "modeCounts": {
         "ranked": 29,
         "soloShowdown": 4,
@@ -186,9 +186,10 @@
         "heist": 1,
         "brawlBall": 3,
         "hotZone": 1,
-        "basketBrawl": 1
+        "basketBrawl": 1,
+        "knockout": 1
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
@@ -449,12 +450,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44850,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 30,
-      "dailyWins": 22,
-      "weeklyBattles": 105,
-      "weeklyWins": 66,
-      "allTimeBattles": 185,
-      "allTimeWins": 131,
+      "dailyBattles": 32,
+      "dailyWins": 23,
+      "weeklyBattles": 107,
+      "weeklyWins": 67,
+      "allTimeBattles": 187,
+      "allTimeWins": 132,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -469,13 +470,13 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T215947.000Z",
+      "lastBattleTime": "20261229T220417.000Z",
       "modeCounts": {
         "soloShowdown": 79,
         "siege": 2,
         "knockout": 1,
         "duoShowdown": 1,
-        "brawlBall": 4,
+        "brawlBall": 6,
         "basketBrawl": 18
       },
       "winStreak": 0
