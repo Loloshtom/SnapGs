@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T21:31:11+03:00",
+  "updatedAt": "2026-12-29T21:35:42+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -300,12 +300,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74636,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 25,
-      "dailyWins": 16,
-      "weeklyBattles": 25,
-      "weeklyWins": 16,
-      "allTimeBattles": 45,
-      "allTimeWins": 28,
+      "dailyBattles": 27,
+      "dailyWins": 18,
+      "weeklyBattles": 27,
+      "weeklyWins": 18,
+      "allTimeBattles": 47,
+      "allTimeWins": 30,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -320,14 +320,15 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261229T082132.000Z",
+      "lastBattleTime": "20261229T183509.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 3,
         "brawlBall": 9,
-        "bounty": 10
+        "bounty": 10,
+        "hotZone": 2
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -582,12 +583,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18296,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 42,
-      "dailyWins": 22,
-      "weeklyBattles": 42,
-      "weeklyWins": 22,
-      "allTimeBattles": 99,
-      "allTimeWins": 62,
+      "dailyBattles": 45,
+      "dailyWins": 25,
+      "weeklyBattles": 45,
+      "weeklyWins": 25,
+      "allTimeBattles": 102,
+      "allTimeWins": 65,
       "rankedTier": 14,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 14,
@@ -602,16 +603,16 @@
       "rankedSeasonWins": 12,
       "rankedAllTimeBattles": 25,
       "rankedAllTimeWins": 12,
-      "lastBattleTime": "20261229T182953.000Z",
+      "lastBattleTime": "20261229T183518.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 5,
         "soloShowdown": 7,
         "ranked": 19,
         "heist": 2,
-        "knockout": 8
+        "knockout": 11
       },
-      "winStreak": 5
+      "winStreak": 8
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
