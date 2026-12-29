@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T16:55:39+03:00",
+  "updatedAt": "2026-12-29T17:01:27+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -334,11 +334,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72226,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 34,
+      "dailyBattles": 37,
       "dailyWins": 24,
-      "weeklyBattles": 34,
+      "weeklyBattles": 37,
       "weeklyWins": 24,
-      "allTimeBattles": 84,
+      "allTimeBattles": 87,
       "allTimeWins": 51,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
@@ -354,9 +354,9 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261229T135505.000Z",
+      "lastBattleTime": "20261229T140118.000Z",
       "modeCounts": {
-        "soloShowdown": 19,
+        "soloShowdown": 22,
         "brawlBall": 13,
         "hotZone": 1,
         "knockout": 1
@@ -369,11 +369,11 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68464,
       "weeklyStartTrophies": 68464,
-      "dailyBattles": 25,
+      "dailyBattles": 26,
       "dailyWins": 15,
-      "weeklyBattles": 25,
+      "weeklyBattles": 26,
       "weeklyWins": 15,
-      "allTimeBattles": 52,
+      "allTimeBattles": 53,
       "allTimeWins": 28,
       "rankedTier": 15,
       "rankedDayStartTier": 14,
@@ -389,12 +389,13 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 12,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261228T181903.000Z",
+      "lastBattleTime": "20261229T140004.000Z",
       "modeCounts": {
         "duoShowdown": 12,
-        "brawlBall": 13
+        "brawlBall": 13,
+        "basketBrawl": 1
       },
-      "winStreak": 3
+      "winStreak": 0
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -402,12 +403,12 @@
       "initialTrophies": 45035,
       "dailyStartTrophies": 45137,
       "weeklyStartTrophies": 45137,
-      "dailyBattles": 26,
-      "dailyWins": 9,
-      "weeklyBattles": 26,
-      "weeklyWins": 9,
-      "allTimeBattles": 28,
-      "allTimeWins": 10,
+      "dailyBattles": 27,
+      "dailyWins": 10,
+      "weeklyBattles": 27,
+      "weeklyWins": 10,
+      "allTimeBattles": 29,
+      "allTimeWins": 11,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -422,7 +423,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T135430.000Z",
+      "lastBattleTime": "20261229T135716.000Z",
       "modeCounts": {
         "siege": 5,
         "duoShowdown": 1,
@@ -431,9 +432,10 @@
         "hotZone": 3,
         "heist": 5,
         "gemGrab": 1,
-        "bounty": 1
+        "bounty": 1,
+        "knockout": 1
       },
-      "winStreak": 4
+      "winStreak": 5
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
@@ -441,12 +443,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44668,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 28,
-      "dailyWins": 18,
-      "weeklyBattles": 28,
-      "weeklyWins": 18,
-      "allTimeBattles": 108,
-      "allTimeWins": 83,
+      "dailyBattles": 30,
+      "dailyWins": 19,
+      "weeklyBattles": 30,
+      "weeklyWins": 19,
+      "allTimeBattles": 110,
+      "allTimeWins": 84,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -461,11 +463,11 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T133525.000Z",
+      "lastBattleTime": "20261229T140143.000Z",
       "modeCounts": {
-        "soloShowdown": 28
+        "soloShowdown": 30
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
