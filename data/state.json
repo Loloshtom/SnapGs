@@ -397,7 +397,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T10:05:39+03:00",
+  "updatedAt": "2026-12-29T10:10:54+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -696,12 +696,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 58,
-      "dailyWins": 38,
-      "weeklyBattles": 311,
-      "weeklyWins": 209,
-      "allTimeBattles": 1051,
-      "allTimeWins": 574,
+      "dailyBattles": 61,
+      "dailyWins": 41,
+      "weeklyBattles": 314,
+      "weeklyWins": 212,
+      "allTimeBattles": 1054,
+      "allTimeWins": 577,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -716,7 +716,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261229T070445.000Z"
+      "lastBattleTime": "20261229T071053.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -986,27 +986,27 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3540,
       "weeklyStartTrophies": 3540,
-      "dailyBattles": 13,
+      "dailyBattles": 15,
       "dailyWins": 7,
-      "weeklyBattles": 33,
+      "weeklyBattles": 35,
       "weeklyWins": 22,
-      "allTimeBattles": 139,
+      "allTimeBattles": 141,
       "allTimeWins": 85,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
-      "rankedSeasonElo": 5430,
+      "rankedSeasonElo": 5358,
       "rankedDayStartElo": 5248,
       "rankedPeakTier": 16,
       "rankedPeakElo": 6719,
       "rankedEloExact": true,
-      "rankedDailyBattles": 13,
+      "rankedDailyBattles": 15,
       "rankedDailyWins": 7,
-      "rankedSeasonBattles": 76,
+      "rankedSeasonBattles": 78,
       "rankedSeasonWins": 38,
-      "rankedAllTimeBattles": 76,
+      "rankedAllTimeBattles": 78,
       "rankedAllTimeWins": 38,
-      "lastBattleTime": "20261229T070257.000Z"
+      "lastBattleTime": "20261229T070934.000Z"
     }
   }
 }
