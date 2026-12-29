@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T16:35:57+03:00",
+  "updatedAt": "2026-12-29T16:40:54+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -334,12 +334,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72226,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 28,
-      "dailyWins": 22,
-      "weeklyBattles": 28,
-      "weeklyWins": 22,
-      "allTimeBattles": 78,
-      "allTimeWins": 49,
+      "dailyBattles": 29,
+      "dailyWins": 23,
+      "weeklyBattles": 29,
+      "weeklyWins": 23,
+      "allTimeBattles": 79,
+      "allTimeWins": 50,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -354,12 +354,12 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261229T133606.000Z",
+      "lastBattleTime": "20261229T133948.000Z",
       "modeCounts": {
         "soloShowdown": 18,
-        "brawlBall": 10
+        "brawlBall": 11
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
