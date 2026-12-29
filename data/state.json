@@ -427,7 +427,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T13:05:42+03:00",
+  "updatedAt": "2026-12-29T13:10:54+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -697,12 +697,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 133,
-      "dailyWins": 91,
-      "weeklyBattles": 386,
-      "weeklyWins": 262,
-      "allTimeBattles": 1126,
-      "allTimeWins": 627,
+      "dailyBattles": 135,
+      "dailyWins": 93,
+      "weeklyBattles": 388,
+      "weeklyWins": 264,
+      "allTimeBattles": 1128,
+      "allTimeWins": 629,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -717,7 +717,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261229T100504.000Z"
+      "lastBattleTime": "20261229T100855.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -784,12 +784,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44177,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 19,
-      "dailyWins": 12,
-      "weeklyBattles": 161,
-      "weeklyWins": 97,
-      "allTimeBattles": 739,
-      "allTimeWins": 428,
+      "dailyBattles": 22,
+      "dailyWins": 15,
+      "weeklyBattles": 164,
+      "weeklyWins": 100,
+      "allTimeBattles": 742,
+      "allTimeWins": 431,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -804,7 +804,7 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261229T093158.000Z"
+      "lastBattleTime": "20261229T100854.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
@@ -842,12 +842,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 27302,
       "weeklyStartTrophies": 26994,
-      "dailyBattles": 41,
-      "dailyWins": 33,
-      "weeklyBattles": 93,
-      "weeklyWins": 67,
-      "allTimeBattles": 602,
-      "allTimeWins": 363,
+      "dailyBattles": 42,
+      "dailyWins": 34,
+      "weeklyBattles": 94,
+      "weeklyWins": 68,
+      "allTimeBattles": 603,
+      "allTimeWins": 364,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -862,7 +862,7 @@
       "rankedSeasonWins": 20,
       "rankedAllTimeBattles": 56,
       "rankedAllTimeWins": 20,
-      "lastBattleTime": "20261229T100519.000Z"
+      "lastBattleTime": "20261229T100710.000Z"
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
