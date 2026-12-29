@@ -397,7 +397,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T09:31:10+03:00",
+  "updatedAt": "2026-12-29T09:36:02+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -406,12 +406,12 @@
       "initialTrophies": 118527,
       "dailyStartTrophies": 119103,
       "weeklyStartTrophies": 118527,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 85,
-      "weeklyWins": 59,
-      "allTimeBattles": 85,
-      "allTimeWins": 59,
+      "dailyBattles": 2,
+      "dailyWins": 1,
+      "weeklyBattles": 87,
+      "weeklyWins": 60,
+      "allTimeBattles": 87,
+      "allTimeWins": 60,
       "rankedTier": 7,
       "rankedDayStartTier": 7,
       "rankedSeasonTier": 7,
@@ -426,7 +426,7 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20261228T174404.000Z"
+      "lastBattleTime": "20261229T063423.000Z"
     },
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -696,12 +696,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 41,
-      "dailyWins": 24,
-      "weeklyBattles": 294,
-      "weeklyWins": 195,
-      "allTimeBattles": 1034,
-      "allTimeWins": 560,
+      "dailyBattles": 44,
+      "dailyWins": 26,
+      "weeklyBattles": 297,
+      "weeklyWins": 197,
+      "allTimeBattles": 1037,
+      "allTimeWins": 562,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -716,7 +716,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261229T062906.000Z"
+      "lastBattleTime": "20261229T063556.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
