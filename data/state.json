@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T21:15:52+03:00",
+  "updatedAt": "2026-12-29T21:20:53+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -582,12 +582,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18296,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 33,
-      "dailyWins": 14,
-      "weeklyBattles": 33,
-      "weeklyWins": 14,
-      "allTimeBattles": 90,
-      "allTimeWins": 54,
+      "dailyBattles": 36,
+      "dailyWins": 17,
+      "weeklyBattles": 36,
+      "weeklyWins": 17,
+      "allTimeBattles": 93,
+      "allTimeWins": 57,
       "rankedTier": 14,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 14,
@@ -602,15 +602,16 @@
       "rankedSeasonWins": 12,
       "rankedAllTimeBattles": 25,
       "rankedAllTimeWins": 12,
-      "lastBattleTime": "20261229T181134.000Z",
+      "lastBattleTime": "20261229T182020.000Z",
       "modeCounts": {
         "bounty": 1,
-        "brawlBall": 4,
+        "brawlBall": 5,
         "soloShowdown": 7,
         "ranked": 19,
-        "heist": 2
+        "heist": 2,
+        "knockout": 2
       },
-      "winStreak": 0
+      "winStreak": 3
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
