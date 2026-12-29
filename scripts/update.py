@@ -353,6 +353,40 @@ def is_win(entry: dict[str, Any]) -> bool:
     return False
 
 
+def battle_mode(entry: dict[str, Any]) -> str:
+    """Mode key used for the "favourite modes" block on the site."""
+    if is_ranked_entry(entry):
+        return "ranked"
+    battle = entry.get("battle") or {}
+    event = entry.get("event") or {}
+    return str(battle.get("mode") or event.get("mode") or "unknown")
+
+
+def current_win_streak(items: list[dict[str, Any]]) -> int:
+    """Consecutive wins counted back from the newest battle in the log."""
+    streak = 0
+    for entry in sorted(items, key=lambda e: str(e.get("battleTime") or ""), reverse=True):
+        if not is_win(entry):
+            break
+        streak += 1
+    return streak
+
+
+def count_modes(
+    items: list[dict[str, Any]],
+    saved: dict[str, int],
+    last_battle_time: str,
+) -> dict[str, int]:
+    """Add new battles to per-mode counters; seed from the whole log when empty."""
+    counts = dict(saved)
+    since = last_battle_time if saved else ""
+    for entry in items:
+        if str(entry.get("battleTime") or "") > since:
+            key = battle_mode(entry)
+            counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
 def count_new_battles(
     items: list[dict[str, Any]],
     last_battle_time: str,
@@ -387,6 +421,168 @@ def fetch_club_and_members(
     return club, members
 
 
+
+
+# ---------- SnapGs AI News (free, template-based generation) ----------
+NEWS_LIMIT = 40
+NEWS_MILESTONES = (3000, 5000, 10000)
+RANKED_TIER_LABELS = {
+    1: "Бронзу I", 2: "Бронзу II", 3: "Бронзу III",
+    4: "Серебро I", 5: "Серебро II", 6: "Серебро III",
+    7: "Золото I", 8: "Золото II", 9: "Золото III",
+    10: "Алмаз I", 11: "Алмаз II", 12: "Алмаз III",
+    13: "Мифик I", 14: "Мифик II", 15: "Мифик III",
+    16: "Легенду I", 17: "Легенду II", 18: "Легенду III",
+    19: "Мастерс I", 20: "Мастерс II", 21: "Мастерс III",
+    22: "Про",
+}
+
+
+def _news_date(now: datetime) -> str:
+    return now.strftime("%d.%m.%Y")
+
+
+def _make_news(event_id: str, kind: str, title: str, text: str, date: str) -> dict[str, str]:
+    return {
+        "id": event_id,
+        "type": kind,
+        "date": date,
+        "title": title,
+        "text": text,
+        "author": "SnapGs AI",
+    }
+
+
+def generate_club_news(
+    old_state: dict[str, Any],
+    old_public: dict[str, Any],
+    current_members: list[dict[str, Any]],
+    now: datetime,
+    week_key: str,
+) -> tuple[list[dict[str, str]], list[str]]:
+    """Create factual, energetic news without any paid AI/API.
+
+    Python detects events from tracked statistics and writes varied text from
+    local templates. Event IDs prevent duplicate posts across 30-minute runs.
+    """
+    news = old_state.get("news", [])
+    if not isinstance(news, list):
+        news = []
+    news = [item for item in news if isinstance(item, dict)]
+    seen = old_state.get("newsSeen", [])
+    if not isinstance(seen, list):
+        seen = []
+    seen_order = list(dict.fromkeys(str(x) for x in seen))
+    seen_set = set(seen_order)
+    created: list[dict[str, str]] = []
+    date = _news_date(now)
+    old_week = old_public.get("weekKey")
+    old_public_members = {
+        normalize_tag(str(m.get("tag", ""))): m
+        for m in old_public.get("members", [])
+        if isinstance(m, dict) and m.get("tag")
+    } if isinstance(old_public.get("members"), list) else {}
+    current_by_tag = {
+        normalize_tag(str(m.get("tag", ""))): m
+        for m in current_members if m.get("tag")
+    }
+
+    def add(event_id: str, kind: str, title: str, body: str) -> None:
+        if event_id in seen_set:
+            return
+        seen_set.add(event_id)
+        seen_order.append(event_id)
+        created.append(_make_news(event_id, kind, title, body, date))
+
+    # New members: one compact post per batch of entrants.
+    has_previous_snapshot = bool(old_public_members)
+    joined = [
+        m for tag, m in current_by_tag.items()
+        if tag not in old_public_members and has_previous_snapshot
+    ]
+    if joined:
+        names = ", ".join(str(m.get("name") or "Игрок") for m in joined[:4])
+        extra = f" и ещё {len(joined) - 4}" if len(joined) > 4 else ""
+        event_id = f"joined:{date}:" + ",".join(sorted(
+            tag for tag in current_by_tag if tag not in old_public_members
+        ))
+        add(
+            event_id, "member",
+            "🔥 Новое пополнение в SnapGs!",
+            f"Добро пожаловать! К нам присоединились: {names}{extra}. Желаем ярких боёв и больших достижений!",
+        )
+
+    # Weekly trophy milestones. Only announce a threshold when it is crossed.
+    for tag, member in current_by_tag.items():
+        previous = old_public_members.get(tag, {}) if old_week == week_key else {}
+        old_gain = int(previous.get("weeklyGain") or 0)
+        gain = int(member.get("weeklyGain") or 0)
+        crossed = [milestone for milestone in NEWS_MILESTONES if old_gain < milestone <= gain]
+        if crossed:
+            milestone = max(crossed)
+            event_id = f"weekly-cups:{week_key}:{tag}:{milestone}"
+            add(
+                event_id, "achievement",
+                "🏆 Серьёзный кубковый рывок!",
+                f"{member.get('name') or 'Игрок'} набрал {gain:,} кубков за неделю и преодолел отметку {milestone:,}! Так держать, SnapGs! 🔥".replace(f"{gain:,}", f"{gain:,}".replace(",", " ")).replace(f"{milestone:,}", f"{milestone:,}".replace(",", " ")),
+            )
+
+    # Current weekly leader: announce only once per player/week and only after
+    # a meaningful gain, so the feed does not spam on every small increment.
+    if current_members:
+        leader = max(current_members, key=lambda m: int(m.get("weeklyGain") or 0))
+        leader_gain = int(leader.get("weeklyGain") or 0)
+        old_best = max(
+            (int(m.get("weeklyGain") or 0) for m in old_public_members.values()),
+            default=0,
+        ) if old_week == week_key else 0
+        leader_tag = normalize_tag(str(leader.get("tag", "")))
+        if old_best > 0 and leader_gain >= 3000 and leader_gain >= old_best + 1000:
+            add(
+                f"weekly-leader:{week_key}:{leader_tag}",
+                "leader",
+                "👑 Новый лидер недели!",
+                f"{leader.get('name') or 'Игрок'} сейчас возглавляет недельный рейтинг SnapGs с результатом +{leader_gain:,} кубков! Кто сможет превзойти этот результат?".replace(f"{leader_gain:,}", f"{leader_gain:,}".replace(",", " ")),
+            )
+
+    # New personal Ranked peak.
+    for tag, member in current_by_tag.items():
+        previous = old_public_members.get(tag, {})
+        old_peak = int(previous.get("rankedPeakTier") or 0)
+        new_peak = int(member.get("rankedPeakTier") or 0)
+        if new_peak > old_peak and new_peak > 0:
+            tier_name = RANKED_TIER_LABELS.get(new_peak, f"лигу {new_peak}")
+            add(
+                f"ranked-peak:{week_key}:{tag}:{new_peak}",
+                "ranked",
+                "⚔️ Новый ранговый рекорд!",
+                f"{member.get('name') or 'Игрок'} поднял личный рекорд до уровня {tier_name}! Поздравляем с мощным апом! 💪",
+            )
+
+    # A weekly activity milestone, announced once when the club crosses it.
+    current_battles = sum(int(m.get("weeklyBattles") or 0) for m in current_members)
+    old_battles = sum(
+        int(m.get("weeklyBattles") or 0) for m in old_public_members.values()
+    ) if old_week == week_key else 0
+    crossed_battles = [m for m in (500, 1000, 2000, 5000) if old_battles < m <= current_battles]
+    if crossed_battles:
+        milestone = max(crossed_battles)
+        battle_count = f"{current_battles:,}".replace(",", " ")
+        add(
+            f"club-battles:{week_key}:{milestone}",
+            "club",
+            "🔥 Клуб на полной скорости!",
+            f"Участники SnapGs вместе провели уже {battle_count} боёв на этой неделе! Продолжаем в том же духе!",
+        )
+
+    combined = created + news
+    combined = combined[:NEWS_LIMIT]
+    # Keep a bounded de-duplication ledger while preserving insertion order.
+    seen_list = seen_order[-500:]
+    return combined, seen_list
+
+
+
 def update_tracker() -> None:
     token = (os.getenv("BRAWL_STARS_TOKEN") or "").strip()
     api_base = (os.getenv("API_BASE_URL") or DEFAULT_API_BASE).strip().rstrip("/")
@@ -410,6 +606,12 @@ def update_tracker() -> None:
     club_data, raw_members = fetch_club_and_members(api_base, club_tag, token)
 
     state = load_state()
+    try:
+        old_public = json.loads(PUBLIC_DATA_PATH.read_text(encoding="utf-8")) if PUBLIC_DATA_PATH.exists() else {}
+        if not isinstance(old_public, dict):
+            old_public = {}
+    except Exception:
+        old_public = {}
     seeded_records = load_rank_records()
     same_club = state.get("clubTag") == club_tag
     prev_day = state.get("dayKey") if same_club else day_key
@@ -431,8 +633,6 @@ def update_tracker() -> None:
     if reset_ranked_cache:
         print(f"[info] Ranked schema upgraded to v{RANKED_SCHEMA_VERSION}: rebuilding ranked tiers cleanly.")
 
-    archive: dict[str, Any] = state.get("archive", {}) if same_club else {}
-
     current_tags = {normalize_tag(m["tag"]) for m in raw_members if "tag" in m}
     removed_tags = sorted(set(prev_members.keys()) - current_tags)
     if removed_tags:
@@ -452,18 +652,6 @@ def update_tracker() -> None:
         icon_id = int(icon.get("id") or 28000000)
 
         prev = prev_members.get(tag)
-        old = archive.pop(tag, None)
-        if prev is None and old:
-            # Игрок вернулся: прогресс сохраняем, день и неделю начинаем заново.
-            gain = old.get("trophies", old["initialTrophies"]) - old["initialTrophies"]
-            prev = {**old, "initialTrophies": trophies - gain,
-                    "dailyStartTrophies": trophies, "weeklyStartTrophies": trophies,
-                    "rankedDayStartTier": None, "rankedDayStartElo": None}
-            for key in ("dailyBattles", "dailyWins", "weeklyBattles", "weeklyWins",
-                        "rankedDailyBattles", "rankedDailyWins"):
-                prev[key] = 0
-            if old.get("seasonKey") != season_key:
-                prev["rankedSeasonBattles"] = prev["rankedSeasonWins"] = 0
         is_new = prev is None
 
         if is_new:
@@ -552,6 +740,9 @@ def update_tracker() -> None:
             )
             last_battle_time = str(prev.get("lastBattleTime") or "")
 
+        mode_counts: dict[str, int] = dict((prev or {}).get("modeCounts") or {})
+        win_streak = (prev or {}).get("winStreak")
+
         if fetch_battlelogs:
             try:
                 battlelog_url = f"{api_base}/players/{encode_tag(tag)}/battlelog"
@@ -559,6 +750,8 @@ def update_tracker() -> None:
                 items = battlelog.get("items") or []
                 if isinstance(items, list):
                     res = analyze_battlelog(items, tag, last_battle_time)
+                    mode_counts = count_modes(items, mode_counts, last_battle_time)
+                    win_streak = current_win_streak(items)
                     if not last_battle_time:
                         # First sighting: baseline at latest battle so past matches aren't counted,
                         # while still capturing the player's latest known Ranked tier.
@@ -683,7 +876,6 @@ def update_tracker() -> None:
 
         next_members_state[tag] = {
             "name": name,
-            "trophies": trophies,
             "joinedAt": joined_at,
             "initialTrophies": initial_trophies,
             "dailyStartTrophies": daily_start,
@@ -709,6 +901,8 @@ def update_tracker() -> None:
             "rankedAllTimeBattles": ranked_all_time_battles,
             "rankedAllTimeWins": ranked_all_time_wins,
             "lastBattleTime": last_battle_time,
+            "modeCounts": mode_counts,
+            "winStreak": win_streak,
         }
 
         public_members.append(
@@ -749,6 +943,9 @@ def update_tracker() -> None:
                 "rankedSeasonWins": ranked_season_wins,
                 "rankedAllTimeBattles": ranked_all_time_battles,
                 "rankedAllTimeWins": ranked_all_time_wins,
+                "lastBattleTime": last_battle_time,
+                "modeCounts": mode_counts,
+                "winStreak": win_streak,
             }
         )
 
@@ -763,19 +960,7 @@ def update_tracker() -> None:
     total_weekly_battles = sum(m["weeklyBattles"] for m in public_members)
     active_today = sum(1 for m in public_members if m["dailyGain"] != 0 or m["dailyBattles"] > 0)
 
-    for tag in removed_tags:
-        archive[tag] = {**prev_members[tag], "seasonKey": prev_season}
-
-    history_path = ROOT_DIR / "history.json"
-    history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
-    for m in public_members:
-        days = history.setdefault(m["tag"], {})
-        days[day_key] = m["trophies"]
-        for old_day in sorted(days)[:-90]:
-            del days[old_day]
-
     next_state = {
-        "archive": archive,
         "clubTag": club_tag,
         "timezone": tz_name,
         "dayKey": day_key,
@@ -815,9 +1000,16 @@ def update_tracker() -> None:
         "members": public_members,
     }
 
+    # Generate factual, energetic news locally. No external AI service or API key is used.
+    generated_news, news_seen = generate_club_news(
+        state, old_public, public_members, now, week_key
+    )
+    next_state["news"] = generated_news
+    next_state["newsSeen"] = news_seen
+    public_payload["news"] = generated_news
+
     save_json(STATE_PATH, next_state)
     save_json(PUBLIC_DATA_PATH, public_payload)
-    save_json(history_path, history)
 
     print(
         f"[ok] Updated {len(public_members)} members "

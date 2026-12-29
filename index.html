@@ -1,14 +1,157 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SnapG's — трекер клуба</title>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"></head><body><main>
-<header><h1 id="name">Загрузка…</h1><p id="desc"></p><p class="dim" id="upd"></p><div id="totals"></div></header>
-<div class="bar">
-<div class="seg" id="period"><button data-p="daily" class="on">День</button><button data-p="weekly">Неделя</button><button data-p="allTime">Всё время</button></div>
-<div class="row"><input id="q" type="search" placeholder="Найти игрока" aria-label="Найти игрока">
-<select id="sort" aria-label="Сортировка"><option value="gain">По приросту</option><option value="trophies">По кубкам</option><option value="battles">По боям</option><option value="wr">По винрейту</option><option value="rank">По рангу</option></select></div>
-<div class="row"><button id="idle" aria-pressed="false">Не играли сегодня</button><button id="csv">Скачать CSV</button></div>
-</div>
-<ol id="list"></ol>
-</main><script src="app.js"></script></body></html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Клуб Brawl Stars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="?page=home" data-go="home">
+      <img src="assets/club_logo.png" alt="" />
+      <span class="logo-name" data-club-name>Клуб</span>
+      <span class="logo-sub">CLUB</span>
+    </a>
+    <nav class="menu" aria-label="Разделы">
+      <a href="?page=home" data-go="home"><i data-icon="home"></i><span>Главная</span></a>
+      <a href="?page=members" data-go="members"><i data-icon="users"></i><span>Участники</span></a>
+      <a href="?page=stats" data-go="stats"><i data-icon="chart"></i><span>Статистика<em> клуба</em></span></a>
+      <a href="?page=news" data-go="news"><i data-icon="news"></i><span>Новости</span></a>
+      <a href="?page=settings" data-go="settings"><i data-icon="gear"></i><span>Настройки</span></a>
+    </nav>
+    <button class="slogan" type="button" data-action="slogan"><b>👑</b><span id="slogan"></span></button>
+  </aside>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="club">
+        <img src="assets/club_logo.png" alt="" />
+        <div>
+          <h1 data-club-name>Загрузка…</h1>
+          <p id="motto"></p>
+          <div class="club-links">
+            <button type="button" id="copyTag" class="chip" title="Скопировать тег клуба">#—</button>
+            <a id="clubLink" class="chip" target="_blank" rel="noopener noreferrer">Brawlify ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="kpis">
+        <button type="button" data-go="stats"><img src="assets/trophy.png" alt="" /><span><b id="kpiTrophies">—</b><small>Кубков клуба</small></span></button>
+        <button type="button" data-go="members"><i data-icon="users"></i><span><b id="kpiMembers">—</b><small>Участников</small></span></button>
+        <button type="button" data-action="ranked"><span id="kpiLeagueIcon"></span><span><b id="kpiLeague">—</b><small>Средняя лига</small></span></button>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="round" data-action="discord" title="Discord клуба" aria-label="Discord клуба"><i data-icon="discord"></i></button>
+        <details class="dropdown" id="userMenu">
+          <summary><span id="meAvatar" class="avatar sm">?</span><span id="meName">Кто вы?</span> ▾</summary>
+          <div class="dropdown-list">
+            <button type="button" data-action="my-profile">Мой профиль</button>
+            <button type="button" data-action="choose-me">Выбрать свой ник</button>
+            <button type="button" data-go="settings">Настройки</button>
+            <button type="button" data-action="forget-me">Сбросить выбор</button>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <p id="error" class="error hidden" role="alert"></p>
+
+    <main>
+      <section class="page" data-page="home">
+        <div class="home-grid">
+          <div class="panel list-panel">
+            <div class="panel-head">
+              <h2><i data-icon="users"></i> Список участников</h2>
+              <div class="segmented" id="listSort">
+                <button type="button" data-list-sort="trophies">🏆 По кубкам</button>
+                <button type="button" data-list-sort="activity">🕒 По активности</button>
+                <button type="button" data-list-sort="role">👑 По роли</button>
+              </div>
+            </div>
+            <input type="search" class="search" data-search placeholder="Поиск по нику или тегу" aria-label="Поиск игрока" />
+            <ol id="playerList" class="player-list"></ol>
+            <nav id="pager" class="pager" aria-label="Страницы списка"></nav>
+          </div>
+          <aside id="profile" class="panel profile" aria-label="Профиль игрока"></aside>
+        </div>
+      </section>
+
+      <section class="page" data-page="members">
+        <div class="panel">
+          <div class="panel-head">
+            <h2><i data-icon="users"></i> Все участники</h2>
+            <div class="tools">
+              <input type="search" class="search" data-search placeholder="Поиск по нику или тегу" aria-label="Поиск игрока" />
+              <details class="dropdown">
+                <summary class="button">Скачать ▾</summary>
+                <div class="dropdown-list">
+                  <button type="button" data-export="xls">Excel (.xls)</button>
+                  <button type="button" data-export="csv">CSV (.csv)</button>
+                  <button type="button" data-export="json">JSON (.json)</button>
+                </div>
+              </details>
+            </div>
+          </div>
+          <p class="hint">Нажмите на заголовок столбца, чтобы отсортировать, или на строку, чтобы открыть профиль.</p>
+          <div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+        </div>
+      </section>
+
+      <section class="page" data-page="stats">
+        <div class="stat-cards" id="clubStats"></div>
+        <div class="two-col">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Лидеры за неделю</h2>
+              <div class="segmented" id="weeklyTabs">
+                <button type="button" data-weekly="gain">Кубки</button>
+                <button type="button" data-weekly="battles">Бои</button>
+                <button type="button" data-weekly="winrate">Винрейт</button>
+              </div>
+            </div>
+            <ol id="weeklyList" class="player-list compact"></ol>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Лидеры за всё время</h2></div>
+            <ol id="allTimeList" class="player-list compact"></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" data-page="news">
+        <div class="panel"><div class="panel-head"><h2><i data-icon="news"></i> Новости клуба</h2></div><div id="newsList" class="news"></div></div>
+      </section>
+
+      <section class="page" data-page="settings">
+        <div class="panel settings">
+          <div class="panel-head"><h2><i data-icon="gear"></i> Настройки</h2></div>
+          <p class="hint">Настройки сохраняются только в этом браузере.</p>
+          <label>Игроков на странице
+            <select id="setPageSize"><option>10</option><option>15</option><option>30</option></select>
+          </label>
+          <label>Цвет акцента
+            <select id="setAccent"><option value="blue">Синий</option><option value="red">Красный</option><option value="purple">Фиолетовый</option></select>
+          </label>
+          <div class="tools">
+            <button type="button" class="button primary" data-action="save-settings">Сохранить</button>
+            <button type="button" class="button" data-action="reload">Обновить данные</button>
+            <button type="button" class="button" data-action="reset-settings">Сбросить настройки</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer"></footer>
+  </div>
+
+  <dialog id="dialog">
+    <form method="dialog"><button class="dialog-x" aria-label="Закрыть">×</button></form>
+    <div id="dialogBody"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
