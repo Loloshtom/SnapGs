@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T17:50:58+03:00",
+  "updatedAt": "2026-12-29T17:55:41+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 99225,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 3,
-      "dailyWins": 1,
-      "weeklyBattles": 3,
-      "weeklyWins": 1,
-      "allTimeBattles": 3,
-      "allTimeWins": 1,
+      "dailyBattles": 4,
+      "dailyWins": 2,
+      "weeklyBattles": 4,
+      "weeklyWins": 2,
+      "allTimeBattles": 4,
+      "allTimeWins": 2,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,7 +33,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T145012.000Z",
+      "lastBattleTime": "20261229T145514.000Z",
       "modeCounts": {
         "brawlBall": 3,
         "soloShowdown": 15,
@@ -41,9 +41,9 @@
         "hotZone": 1,
         "knockout": 1,
         "duoShowdown": 4,
-        "wipeout": 1
+        "wipeout": 2
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -335,11 +335,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72226,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 48,
+      "dailyBattles": 50,
       "dailyWins": 33,
-      "weeklyBattles": 48,
+      "weeklyBattles": 50,
       "weeklyWins": 33,
-      "allTimeBattles": 98,
+      "allTimeBattles": 100,
       "allTimeWins": 60,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
@@ -355,15 +355,15 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261229T144941.000Z",
+      "lastBattleTime": "20261229T145331.000Z",
       "modeCounts": {
-        "soloShowdown": 32,
+        "soloShowdown": 34,
         "brawlBall": 13,
         "hotZone": 1,
         "knockout": 1,
         "duoShowdown": 1
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
