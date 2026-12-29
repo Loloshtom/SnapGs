@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T21:12:19+03:00",
+  "updatedAt": "2026-12-29T21:15:52+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -591,7 +591,7 @@
       "rankedTier": 14,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 14,
-      "rankedSeasonElo": 5377,
+      "rankedSeasonElo": 5352,
       "rankedDayStartElo": 4731,
       "rankedPeakTier": 16,
       "rankedPeakElo": 6001,
