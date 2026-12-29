@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T23:31:10+03:00",
+  "updatedAt": "2026-12-29T23:35:41+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -449,12 +449,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44668,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 58,
-      "dailyWins": 36,
-      "weeklyBattles": 58,
-      "weeklyWins": 36,
-      "allTimeBattles": 138,
-      "allTimeWins": 101,
+      "dailyBattles": 61,
+      "dailyWins": 38,
+      "weeklyBattles": 61,
+      "weeklyWins": 38,
+      "allTimeBattles": 141,
+      "allTimeWins": 103,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -469,15 +469,15 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T202946.000Z",
+      "lastBattleTime": "20261229T203424.000Z",
       "modeCounts": {
-        "soloShowdown": 52,
+        "soloShowdown": 55,
         "siege": 2,
         "knockout": 1,
         "duoShowdown": 1,
         "brawlBall": 2
       },
-      "winStreak": 3
+      "winStreak": 1
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
