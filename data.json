@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-30T02:20:49+03:00",
+  "updatedAt": "2026-12-30T02:25:42+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-30",
   "weekKey": "2026-W53",
@@ -21,7 +21,7 @@
     "totalDailyGain": 478,
     "totalWeeklyGain": 1065,
     "totalAllTimeGain": 20912,
-    "totalWeeklyBattles": 634,
+    "totalWeeklyBattles": 637,
     "activeToday": 3
   },
   "members": [
@@ -552,18 +552,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "allTimeGain": 4709,
-      "allTimeBattles": 214,
-      "allTimeWins": 154,
-      "allTimeWinrate": 72,
+      "allTimeBattles": 217,
+      "allTimeWins": 155,
+      "allTimeWinrate": 71,
       "dailyStartTrophies": 44850,
       "dailyGain": 457,
-      "dailyBattles": 59,
-      "dailyWins": 45,
-      "dailyWinrate": 76,
+      "dailyBattles": 62,
+      "dailyWins": 46,
+      "dailyWinrate": 74,
       "weeklyStartTrophies": 44668,
       "weeklyGain": 639,
-      "weeklyBattles": 134,
-      "weeklyWins": 89,
+      "weeklyBattles": 137,
+      "weeklyWins": 90,
       "weeklyWinrate": 66,
       "rankedTier": 15,
       "rankedSeasonTier": 15,
@@ -579,16 +579,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T231931.000Z",
+      "lastBattleTime": "20261229T232528.000Z",
       "modeCounts": {
-        "soloShowdown": 81,
+        "soloShowdown": 84,
         "siege": 2,
         "knockout": 1,
         "duoShowdown": 1,
         "brawlBall": 31,
         "basketBrawl": 18
       },
-      "winStreak": 4
+      "winStreak": 1
     },
     {
       "tag": "#V0VPYG8U",
