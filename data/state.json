@@ -397,7 +397,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T07:31:17+03:00",
+  "updatedAt": "2026-12-29T07:35:50+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -464,12 +464,12 @@
       "initialTrophies": 94632,
       "dailyStartTrophies": 95415,
       "weeklyStartTrophies": 94632,
-      "dailyBattles": 35,
-      "dailyWins": 18,
-      "weeklyBattles": 257,
-      "weeklyWins": 146,
-      "allTimeBattles": 257,
-      "allTimeWins": 146,
+      "dailyBattles": 37,
+      "dailyWins": 20,
+      "weeklyBattles": 259,
+      "weeklyWins": 148,
+      "allTimeBattles": 259,
+      "allTimeWins": 148,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -484,7 +484,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T043058.000Z"
+      "lastBattleTime": "20261229T043357.000Z"
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -667,12 +667,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74576,
       "weeklyStartTrophies": 74576,
-      "dailyBattles": 5,
-      "dailyWins": 3,
-      "weeklyBattles": 20,
-      "weeklyWins": 14,
-      "allTimeBattles": 135,
-      "allTimeWins": 84,
+      "dailyBattles": 6,
+      "dailyWins": 4,
+      "weeklyBattles": 21,
+      "weeklyWins": 15,
+      "allTimeBattles": 136,
+      "allTimeWins": 85,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -687,7 +687,7 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261229T043121.000Z"
+      "lastBattleTime": "20261229T043310.000Z"
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
