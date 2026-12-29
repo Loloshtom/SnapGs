@@ -397,7 +397,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T09:20:52+03:00",
+  "updatedAt": "2026-12-29T09:25:40+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -459,7 +459,7 @@
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
-      "trophies": 95541,
+      "trophies": 95549,
       "joinedAt": "2026-12-28T03:50:53+03:00",
       "initialTrophies": 94632,
       "dailyStartTrophies": 95415,
@@ -691,17 +691,17 @@
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
-      "trophies": 71576,
+      "trophies": 71606,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
       "weeklyStartTrophies": 70074,
-      "dailyBattles": 35,
-      "dailyWins": 22,
-      "weeklyBattles": 288,
-      "weeklyWins": 193,
-      "allTimeBattles": 1028,
-      "allTimeWins": 558,
+      "dailyBattles": 39,
+      "dailyWins": 24,
+      "weeklyBattles": 292,
+      "weeklyWins": 195,
+      "allTimeBattles": 1032,
+      "allTimeWins": 560,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -716,7 +716,7 @@
       "rankedSeasonWins": 105,
       "rankedAllTimeBattles": 202,
       "rankedAllTimeWins": 105,
-      "lastBattleTime": "20261229T061909.000Z"
+      "lastBattleTime": "20261229T062553.000Z"
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -836,7 +836,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 27302,
+      "trophies": 27383,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 27302,
