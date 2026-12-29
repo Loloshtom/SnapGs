@@ -427,7 +427,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T13:20:52+03:00",
+  "updatedAt": "2026-12-29T13:22:29+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -518,7 +518,7 @@
     },
     "#GYJGJQGL0": {
       "name": "анютка про",
-      "trophies": 85276,
+      "trophies": 85329,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 84845,
       "dailyStartTrophies": 85130,
@@ -576,7 +576,7 @@
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
-      "trophies": 83957,
+      "trophies": 83960,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 81861,
       "dailyStartTrophies": 83854,
@@ -692,7 +692,7 @@
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
-      "trophies": 71900,
+      "trophies": 72024,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "dailyStartTrophies": 71515,
@@ -779,17 +779,17 @@
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
-      "trophies": 44263,
+      "trophies": 44320,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "dailyStartTrophies": 44177,
       "weeklyStartTrophies": 43334,
-      "dailyBattles": 29,
-      "dailyWins": 17,
-      "weeklyBattles": 171,
-      "weeklyWins": 102,
-      "allTimeBattles": 749,
-      "allTimeWins": 433,
+      "dailyBattles": 30,
+      "dailyWins": 18,
+      "weeklyBattles": 172,
+      "weeklyWins": 103,
+      "allTimeBattles": 750,
+      "allTimeWins": 434,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -804,11 +804,11 @@
       "rankedSeasonWins": 7,
       "rankedAllTimeBattles": 15,
       "rankedAllTimeWins": 7,
-      "lastBattleTime": "20261229T102007.000Z"
+      "lastBattleTime": "20261229T102136.000Z"
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
-      "trophies": 30527,
+      "trophies": 30552,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 30361,
       "dailyStartTrophies": 30527,
@@ -837,7 +837,7 @@
     },
     "#820QRJUYLV": {
       "name": "АЛЬФА БАНК",
-      "trophies": 27620,
+      "trophies": 27670,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 24559,
       "dailyStartTrophies": 27302,
@@ -866,7 +866,7 @@
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
-      "trophies": 20713,
+      "trophies": 20710,
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 20353,
       "dailyStartTrophies": 20723,
