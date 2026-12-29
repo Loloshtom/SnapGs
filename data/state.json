@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T17:01:27+03:00",
+  "updatedAt": "2026-12-29T17:06:03+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -334,12 +334,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72226,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 37,
-      "dailyWins": 24,
-      "weeklyBattles": 37,
-      "weeklyWins": 24,
-      "allTimeBattles": 87,
-      "allTimeWins": 51,
+      "dailyBattles": 39,
+      "dailyWins": 26,
+      "weeklyBattles": 39,
+      "weeklyWins": 26,
+      "allTimeBattles": 89,
+      "allTimeWins": 53,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -354,14 +354,14 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261229T140118.000Z",
+      "lastBattleTime": "20261229T140503.000Z",
       "modeCounts": {
-        "soloShowdown": 22,
+        "soloShowdown": 24,
         "brawlBall": 13,
         "hotZone": 1,
         "knockout": 1
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -369,12 +369,12 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68464,
       "weeklyStartTrophies": 68464,
-      "dailyBattles": 26,
-      "dailyWins": 15,
-      "weeklyBattles": 26,
-      "weeklyWins": 15,
-      "allTimeBattles": 53,
-      "allTimeWins": 28,
+      "dailyBattles": 27,
+      "dailyWins": 16,
+      "weeklyBattles": 27,
+      "weeklyWins": 16,
+      "allTimeBattles": 54,
+      "allTimeWins": 29,
       "rankedTier": 15,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 15,
@@ -389,13 +389,13 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 12,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261229T140004.000Z",
+      "lastBattleTime": "20261229T140307.000Z",
       "modeCounts": {
         "duoShowdown": 12,
         "brawlBall": 13,
-        "basketBrawl": 1
+        "basketBrawl": 2
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -443,12 +443,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44668,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 30,
-      "dailyWins": 19,
-      "weeklyBattles": 30,
-      "weeklyWins": 19,
-      "allTimeBattles": 110,
-      "allTimeWins": 84,
+      "dailyBattles": 31,
+      "dailyWins": 20,
+      "weeklyBattles": 31,
+      "weeklyWins": 20,
+      "allTimeBattles": 111,
+      "allTimeWins": 85,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -463,11 +463,11 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T140143.000Z",
+      "lastBattleTime": "20261229T140401.000Z",
       "modeCounts": {
-        "soloShowdown": 30
+        "soloShowdown": 31
       },
-      "winStreak": 1
+      "winStreak": 2
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
