@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-29T16:31:11+03:00",
+  "updatedAt": "2026-12-29T16:35:57+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -334,12 +334,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72226,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 25,
-      "dailyWins": 21,
-      "weeklyBattles": 25,
-      "weeklyWins": 21,
-      "allTimeBattles": 75,
-      "allTimeWins": 48,
+      "dailyBattles": 28,
+      "dailyWins": 22,
+      "weeklyBattles": 28,
+      "weeklyWins": 22,
+      "allTimeBattles": 78,
+      "allTimeWins": 49,
       "rankedTier": 16,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 16,
@@ -354,12 +354,12 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261229T132105.000Z",
+      "lastBattleTime": "20261229T133606.000Z",
       "modeCounts": {
-        "soloShowdown": 15,
+        "soloShowdown": 18,
         "brawlBall": 10
       },
-      "winStreak": 4
+      "winStreak": 0
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -439,12 +439,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44668,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 25,
-      "dailyWins": 16,
-      "weeklyBattles": 25,
-      "weeklyWins": 16,
-      "allTimeBattles": 105,
-      "allTimeWins": 81,
+      "dailyBattles": 28,
+      "dailyWins": 18,
+      "weeklyBattles": 28,
+      "weeklyWins": 18,
+      "allTimeBattles": 108,
+      "allTimeWins": 83,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -459,11 +459,11 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T132905.000Z",
+      "lastBattleTime": "20261229T133525.000Z",
       "modeCounts": {
-        "soloShowdown": 25
+        "soloShowdown": 28
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",

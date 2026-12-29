@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-29T16:31:11+03:00",
+  "updatedAt": "2026-12-29T16:35:57+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-29",
   "weekKey": "2026-W53",
@@ -21,7 +21,7 @@
     "totalDailyGain": 0,
     "totalWeeklyGain": 0,
     "totalAllTimeGain": 19847,
-    "totalWeeklyBattles": 366,
+    "totalWeeklyBattles": 372,
     "activeToday": 16
   },
   "members": [
@@ -455,19 +455,19 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "allTimeGain": 3656,
-      "allTimeBattles": 75,
-      "allTimeWins": 48,
-      "allTimeWinrate": 64,
+      "allTimeBattles": 78,
+      "allTimeWins": 49,
+      "allTimeWinrate": 63,
       "dailyStartTrophies": 72226,
       "dailyGain": 0,
-      "dailyBattles": 25,
-      "dailyWins": 21,
-      "dailyWinrate": 84,
+      "dailyBattles": 28,
+      "dailyWins": 22,
+      "dailyWinrate": 79,
       "weeklyStartTrophies": 72226,
       "weeklyGain": 0,
-      "weeklyBattles": 25,
-      "weeklyWins": 21,
-      "weeklyWinrate": 84,
+      "weeklyBattles": 28,
+      "weeklyWins": 22,
+      "weeklyWinrate": 79,
       "rankedTier": 16,
       "rankedSeasonTier": 16,
       "rankedSeasonElo": 6000,
@@ -482,12 +482,12 @@
       "rankedSeasonWins": 17,
       "rankedAllTimeBattles": 33,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20261229T132105.000Z",
+      "lastBattleTime": "20261229T133606.000Z",
       "modeCounts": {
-        "soloShowdown": 15,
+        "soloShowdown": 18,
         "brawlBall": 10
       },
-      "winStreak": 4
+      "winStreak": 0
     },
     {
       "tag": "#UPV0Y2L9",
@@ -593,18 +593,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 40598,
       "allTimeGain": 4070,
-      "allTimeBattles": 105,
-      "allTimeWins": 81,
+      "allTimeBattles": 108,
+      "allTimeWins": 83,
       "allTimeWinrate": 77,
       "dailyStartTrophies": 44668,
       "dailyGain": 0,
-      "dailyBattles": 25,
-      "dailyWins": 16,
+      "dailyBattles": 28,
+      "dailyWins": 18,
       "dailyWinrate": 64,
       "weeklyStartTrophies": 44668,
       "weeklyGain": 0,
-      "weeklyBattles": 25,
-      "weeklyWins": 16,
+      "weeklyBattles": 28,
+      "weeklyWins": 18,
       "weeklyWinrate": 64,
       "rankedTier": 15,
       "rankedSeasonTier": 15,
@@ -620,11 +620,11 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T132905.000Z",
+      "lastBattleTime": "20261229T133525.000Z",
       "modeCounts": {
-        "soloShowdown": 25
+        "soloShowdown": 28
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     {
       "tag": "#Q09GYLGJP",
