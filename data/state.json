@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T12:55:39+03:00",
+  "updatedAt": "2026-12-30T13:01:29+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -199,12 +199,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83982,
       "weeklyStartTrophies": 83982,
-      "dailyBattles": 20,
-      "dailyWins": 12,
-      "weeklyBattles": 45,
-      "weeklyWins": 26,
-      "allTimeBattles": 99,
-      "allTimeWins": 53,
+      "dailyBattles": 22,
+      "dailyWins": 13,
+      "weeklyBattles": 47,
+      "weeklyWins": 27,
+      "allTimeBattles": 101,
+      "allTimeWins": 54,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -219,12 +219,12 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T095112.000Z",
+      "lastBattleTime": "20261230T095921.000Z",
       "modeCounts": {
         "gemGrab": 8,
         "knockout": 4,
         "brawlBall": 1,
-        "soloShowdown": 31,
+        "soloShowdown": 33,
         "hotZone": 1
       },
       "winStreak": 0
@@ -598,11 +598,11 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18589,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 20,
+      "dailyBattles": 21,
       "dailyWins": 10,
-      "weeklyBattles": 76,
+      "weeklyBattles": 77,
       "weeklyWins": 44,
-      "allTimeBattles": 133,
+      "allTimeBattles": 134,
       "allTimeWins": 84,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -618,16 +618,17 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T095443.000Z",
+      "lastBattleTime": "20261230T095904.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 10,
         "soloShowdown": 17,
         "ranked": 22,
         "heist": 3,
-        "knockout": 23
+        "knockout": 23,
+        "hotZone": 1
       },
-      "winStreak": 3
+      "winStreak": 0
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
