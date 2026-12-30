@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-30T20:25:41+03:00",
+  "updatedAt": "2026-12-30T20:31:13+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-30",
   "weekKey": "2026-W53",
@@ -10,7 +10,7 @@
     "tag": "#RUGLU82Q",
     "name": "SnapG's",
     "description": "🏆 Вход: от 2 Леги | 6 дней офлайн - кик | Мега-копилка: от 4 побед | SnapGs",
-    "type": "inviteOnly",
+    "type": "open",
     "badgeId": 8000037,
     "requiredTrophies": 200,
     "trophies": 1249181,
