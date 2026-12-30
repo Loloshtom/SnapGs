@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T18:50:50+03:00",
+  "updatedAt": "2026-12-30T18:55:40+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -563,11 +563,11 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 27705,
       "weeklyStartTrophies": 27670,
-      "dailyBattles": 11,
+      "dailyBattles": 13,
       "dailyWins": 5,
-      "weeklyBattles": 40,
+      "weeklyBattles": 42,
       "weeklyWins": 29,
-      "allTimeBattles": 144,
+      "allTimeBattles": 146,
       "allTimeWins": 93,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -583,18 +583,18 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20261230T155020.000Z",
+      "lastBattleTime": "20261230T155434.000Z",
       "modeCounts": {
-        "bounty": 3,
+        "bounty": 4,
         "knockout": 8,
         "soloShowdown": 3,
         "brawlBall": 16,
         "duoShowdown": 3,
         "ranked": 4,
         "hotZone": 1,
-        "gemGrab": 2
+        "gemGrab": 3
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
