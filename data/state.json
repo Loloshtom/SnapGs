@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T18:15:55+03:00",
+  "updatedAt": "2026-12-30T18:21:00+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -48,12 +48,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 99249,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 65,
-      "dailyWins": 30,
-      "weeklyBattles": 75,
-      "weeklyWins": 36,
-      "allTimeBattles": 75,
-      "allTimeWins": 36,
+      "dailyBattles": 67,
+      "dailyWins": 31,
+      "weeklyBattles": 77,
+      "weeklyWins": 37,
+      "allTimeBattles": 77,
+      "allTimeWins": 37,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -68,10 +68,10 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T151431.000Z",
+      "lastBattleTime": "20261230T151743.000Z",
       "modeCounts": {
         "brawlBall": 7,
-        "soloShowdown": 49,
+        "soloShowdown": 51,
         "heist": 5,
         "hotZone": 9,
         "knockout": 8,
@@ -80,7 +80,7 @@
         "gemGrab": 6,
         "bounty": 3
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -272,12 +272,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83171,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 4,
-      "dailyWins": 2,
-      "weeklyBattles": 28,
-      "weeklyWins": 10,
-      "allTimeBattles": 97,
-      "allTimeWins": 47,
+      "dailyBattles": 5,
+      "dailyWins": 3,
+      "weeklyBattles": 29,
+      "weeklyWins": 11,
+      "allTimeBattles": 98,
+      "allTimeWins": 48,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -292,13 +292,13 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261230T151402.000Z",
+      "lastBattleTime": "20261230T151935.000Z",
       "modeCounts": {
-        "gemGrab": 16,
+        "gemGrab": 17,
         "knockout": 3,
         "brawlBall": 9
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9928RV9Q9": {
       "name": "mad000na",
