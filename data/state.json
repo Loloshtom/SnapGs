@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T11:40:52+03:00",
+  "updatedAt": "2026-12-30T11:45:52+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -198,12 +198,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83982,
       "weeklyStartTrophies": 83982,
-      "dailyBattles": 1,
-      "dailyWins": 1,
-      "weeklyBattles": 26,
-      "weeklyWins": 15,
-      "allTimeBattles": 80,
-      "allTimeWins": 42,
+      "dailyBattles": 3,
+      "dailyWins": 3,
+      "weeklyBattles": 28,
+      "weeklyWins": 17,
+      "allTimeBattles": 82,
+      "allTimeWins": 44,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -218,15 +218,15 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T080711.000Z",
+      "lastBattleTime": "20261230T084506.000Z",
       "modeCounts": {
         "gemGrab": 8,
-        "knockout": 1,
+        "knockout": 3,
         "brawlBall": 1,
         "soloShowdown": 15,
         "hotZone": 1
       },
-      "winStreak": 3
+      "winStreak": 5
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -341,12 +341,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72180,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 18,
-      "dailyWins": 6,
-      "weeklyBattles": 101,
-      "weeklyWins": 52,
-      "allTimeBattles": 151,
-      "allTimeWins": 79,
+      "dailyBattles": 20,
+      "dailyWins": 8,
+      "weeklyBattles": 103,
+      "weeklyWins": 54,
+      "allTimeBattles": 153,
+      "allTimeWins": 81,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -361,9 +361,9 @@
       "rankedSeasonWins": 19,
       "rankedAllTimeBattles": 37,
       "rankedAllTimeWins": 19,
-      "lastBattleTime": "20261230T083156.000Z",
+      "lastBattleTime": "20261230T084409.000Z",
       "modeCounts": {
-        "soloShowdown": 64,
+        "soloShowdown": 66,
         "brawlBall": 23,
         "hotZone": 1,
         "knockout": 1,
@@ -372,7 +372,7 @@
         "basketBrawl": 1,
         "gemGrab": 6
       },
-      "winStreak": 1
+      "winStreak": 3
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
