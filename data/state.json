@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T11:05:42+03:00",
+  "updatedAt": "2026-12-30T11:10:53+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -198,12 +198,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83982,
       "weeklyStartTrophies": 83982,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 25,
-      "weeklyWins": 14,
-      "allTimeBattles": 79,
-      "allTimeWins": 41,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "weeklyBattles": 26,
+      "weeklyWins": 15,
+      "allTimeBattles": 80,
+      "allTimeWins": 42,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -218,14 +218,15 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T104908.000Z",
+      "lastBattleTime": "20261230T080711.000Z",
       "modeCounts": {
         "gemGrab": 8,
         "knockout": 1,
         "brawlBall": 1,
-        "soloShowdown": 15
+        "soloShowdown": 15,
+        "hotZone": 1
       },
-      "winStreak": 2
+      "winStreak": 3
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -340,12 +341,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72180,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 6,
-      "dailyWins": 2,
-      "weeklyBattles": 89,
-      "weeklyWins": 48,
-      "allTimeBattles": 139,
-      "allTimeWins": 75,
+      "dailyBattles": 9,
+      "dailyWins": 3,
+      "weeklyBattles": 92,
+      "weeklyWins": 49,
+      "allTimeBattles": 142,
+      "allTimeWins": 76,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -360,9 +361,9 @@
       "rankedSeasonWins": 19,
       "rankedAllTimeBattles": 37,
       "rankedAllTimeWins": 19,
-      "lastBattleTime": "20261230T080518.000Z",
+      "lastBattleTime": "20261230T080927.000Z",
       "modeCounts": {
-        "soloShowdown": 59,
+        "soloShowdown": 62,
         "brawlBall": 22,
         "hotZone": 1,
         "knockout": 1,
@@ -370,7 +371,7 @@
         "ranked": 4,
         "basketBrawl": 1
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -412,12 +413,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44850,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 120,
-      "dailyWins": 85,
-      "weeklyBattles": 195,
-      "weeklyWins": 129,
-      "allTimeBattles": 275,
-      "allTimeWins": 194,
+      "dailyBattles": 124,
+      "dailyWins": 86,
+      "weeklyBattles": 199,
+      "weeklyWins": 130,
+      "allTimeBattles": 279,
+      "allTimeWins": 195,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -432,16 +433,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T080516.000Z",
+      "lastBattleTime": "20261230T081026.000Z",
       "modeCounts": {
-        "soloShowdown": 124,
+        "soloShowdown": 128,
         "siege": 6,
         "knockout": 8,
         "duoShowdown": 1,
         "brawlBall": 37,
         "basketBrawl": 19
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -709,12 +710,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3620,
       "weeklyStartTrophies": 3620,
-      "dailyBattles": 19,
-      "dailyWins": 14,
-      "weeklyBattles": 44,
-      "weeklyWins": 30,
-      "allTimeBattles": 58,
-      "allTimeWins": 39,
+      "dailyBattles": 20,
+      "dailyWins": 15,
+      "weeklyBattles": 45,
+      "weeklyWins": 31,
+      "allTimeBattles": 59,
+      "allTimeWins": 40,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -729,10 +730,10 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 25,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T061304.000Z",
+      "lastBattleTime": "20261230T080722.000Z",
       "modeCounts": {
         "brawlBall": 9,
-        "siege": 2,
+        "siege": 3,
         "ranked": 15,
         "hotZone": 5,
         "knockout": 4,
@@ -740,7 +741,7 @@
         "heist": 2,
         "gemGrab": 5
       },
-      "winStreak": 5
+      "winStreak": 6
     }
   },
   "news": [
