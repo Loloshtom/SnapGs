@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T01:10:56+03:00",
+  "updatedAt": "2026-12-31T01:15:53+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -307,27 +307,27 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 15,
-      "dailyWins": 10,
-      "weeklyBattles": 73,
-      "weeklyWins": 45,
-      "allTimeBattles": 93,
-      "allTimeWins": 57,
+      "dailyBattles": 18,
+      "dailyWins": 11,
+      "weeklyBattles": 76,
+      "weeklyWins": 46,
+      "allTimeBattles": 96,
+      "allTimeWins": 58,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
-      "rankedSeasonElo": 5380,
+      "rankedSeasonElo": 5301,
       "rankedDayStartElo": 5066,
       "rankedPeakTier": 16,
       "rankedPeakElo": 6162,
       "rankedEloExact": true,
-      "rankedDailyBattles": 11,
-      "rankedDailyWins": 8,
-      "rankedSeasonBattles": 19,
-      "rankedSeasonWins": 11,
-      "rankedAllTimeBattles": 19,
-      "rankedAllTimeWins": 11,
-      "lastBattleTime": "20261230T220925.000Z",
+      "rankedDailyBattles": 14,
+      "rankedDailyWins": 9,
+      "rankedSeasonBattles": 22,
+      "rankedSeasonWins": 12,
+      "rankedAllTimeBattles": 22,
+      "rankedAllTimeWins": 12,
+      "lastBattleTime": "20261230T221523.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
@@ -335,9 +335,9 @@
         "bounty": 10,
         "hotZone": 11,
         "knockout": 3,
-        "ranked": 16
+        "ranked": 19
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -824,12 +824,12 @@
       "initialTrophies": 439,
       "dailyStartTrophies": 439,
       "weeklyStartTrophies": 439,
-      "dailyBattles": 26,
-      "dailyWins": 25,
-      "weeklyBattles": 26,
-      "weeklyWins": 25,
-      "allTimeBattles": 26,
-      "allTimeWins": 25,
+      "dailyBattles": 27,
+      "dailyWins": 26,
+      "weeklyBattles": 27,
+      "weeklyWins": 26,
+      "allTimeBattles": 27,
+      "allTimeWins": 26,
       "rankedTier": 1,
       "rankedDayStartTier": 1,
       "rankedSeasonTier": 1,
@@ -844,12 +844,13 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T220720.000Z",
+      "lastBattleTime": "20261230T221623.000Z",
       "modeCounts": {
         "brawlBall": 50,
-        "knockout": 1
+        "knockout": 1,
+        "soloShowdown": 1
       },
-      "winStreak": 2
+      "winStreak": 3
     }
   },
   "news": [
