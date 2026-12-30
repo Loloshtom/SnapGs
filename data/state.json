@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T00:31:09+03:00",
+  "updatedAt": "2026-12-31T00:35:40+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -307,12 +307,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 2,
-      "dailyWins": 1,
-      "weeklyBattles": 60,
-      "weeklyWins": 36,
-      "allTimeBattles": 80,
-      "allTimeWins": 48,
+      "dailyBattles": 4,
+      "dailyWins": 2,
+      "weeklyBattles": 62,
+      "weeklyWins": 37,
+      "allTimeBattles": 82,
+      "allTimeWins": 49,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -327,17 +327,17 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 8,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20261230T212959.000Z",
+      "lastBattleTime": "20261230T213420.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
         "brawlBall": 12,
         "bounty": 10,
         "hotZone": 11,
-        "knockout": 1,
+        "knockout": 3,
         "ranked": 5
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -824,12 +824,12 @@
       "initialTrophies": 439,
       "dailyStartTrophies": 439,
       "weeklyStartTrophies": 439,
-      "dailyBattles": 4,
-      "dailyWins": 4,
-      "weeklyBattles": 4,
-      "weeklyWins": 4,
-      "allTimeBattles": 4,
-      "allTimeWins": 4,
+      "dailyBattles": 8,
+      "dailyWins": 8,
+      "weeklyBattles": 8,
+      "weeklyWins": 8,
+      "allTimeBattles": 8,
+      "allTimeWins": 8,
       "rankedTier": 1,
       "rankedDayStartTier": 1,
       "rankedSeasonTier": 1,
@@ -844,11 +844,11 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T213106.000Z",
+      "lastBattleTime": "20261230T213611.000Z",
       "modeCounts": {
-        "brawlBall": 29
+        "brawlBall": 33
       },
-      "winStreak": 16
+      "winStreak": 20
     }
   },
   "news": [
