@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T01:01:35+03:00",
+  "updatedAt": "2026-12-31T01:05:40+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -307,27 +307,27 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 12,
+      "dailyBattles": 13,
       "dailyWins": 8,
-      "weeklyBattles": 70,
+      "weeklyBattles": 71,
       "weeklyWins": 43,
-      "allTimeBattles": 90,
+      "allTimeBattles": 91,
       "allTimeWins": 55,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
-      "rankedSeasonElo": 5394,
+      "rankedSeasonElo": 5267,
       "rankedDayStartElo": 5066,
       "rankedPeakTier": 16,
       "rankedPeakElo": 6162,
       "rankedEloExact": true,
-      "rankedDailyBattles": 8,
+      "rankedDailyBattles": 9,
       "rankedDailyWins": 6,
-      "rankedSeasonBattles": 16,
+      "rankedSeasonBattles": 17,
       "rankedSeasonWins": 9,
-      "rankedAllTimeBattles": 16,
+      "rankedAllTimeBattles": 17,
       "rankedAllTimeWins": 9,
-      "lastBattleTime": "20261230T220113.000Z",
+      "lastBattleTime": "20261230T220322.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
@@ -335,7 +335,7 @@
         "bounty": 10,
         "hotZone": 11,
         "knockout": 3,
-        "ranked": 13
+        "ranked": 14
       },
       "winStreak": 0
     },
@@ -824,12 +824,12 @@
       "initialTrophies": 439,
       "dailyStartTrophies": 439,
       "weeklyStartTrophies": 439,
-      "dailyBattles": 22,
-      "dailyWins": 22,
-      "weeklyBattles": 22,
-      "weeklyWins": 22,
-      "allTimeBattles": 22,
-      "allTimeWins": 22,
+      "dailyBattles": 24,
+      "dailyWins": 23,
+      "weeklyBattles": 24,
+      "weeklyWins": 23,
+      "allTimeBattles": 24,
+      "allTimeWins": 23,
       "rankedTier": 1,
       "rankedDayStartTier": 1,
       "rankedSeasonTier": 1,
@@ -844,11 +844,12 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T215642.000Z",
+      "lastBattleTime": "20261230T220529.000Z",
       "modeCounts": {
-        "brawlBall": 47
+        "brawlBall": 48,
+        "knockout": 1
       },
-      "winStreak": 25
+      "winStreak": 0
     }
   },
   "news": [
