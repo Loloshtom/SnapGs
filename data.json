@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-31T02:05:42+03:00",
+  "updatedAt": "2026-12-31T02:10:53+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-31",
   "weekKey": "2026-W53",
@@ -12,7 +12,7 @@
     "description": "🏆 Вход: от 2 Леги | 6 дней офлайн - кик | Мега-копилка: от 4 побед | SnapGs",
     "type": "open",
     "badgeId": 8000037,
-    "requiredTrophies": 200,
+    "requiredTrophies": 22000,
     "trophies": 1195477,
     "memberCount": 26
   },
@@ -21,7 +21,7 @@
     "totalDailyGain": 1211,
     "totalWeeklyGain": 4785,
     "totalAllTimeGain": 24632,
-    "totalWeeklyBattles": 1317,
+    "totalWeeklyBattles": 1320,
     "activeToday": 7
   },
   "members": [
@@ -1181,19 +1181,19 @@
       "joinedAt": "2026-12-31T01:25:42+03:00",
       "initialTrophies": 490,
       "allTimeGain": 0,
-      "allTimeBattles": 16,
-      "allTimeWins": 10,
-      "allTimeWinrate": 62,
+      "allTimeBattles": 19,
+      "allTimeWins": 13,
+      "allTimeWinrate": 68,
       "dailyStartTrophies": 490,
       "dailyGain": 0,
-      "dailyBattles": 16,
-      "dailyWins": 10,
-      "dailyWinrate": 62,
+      "dailyBattles": 19,
+      "dailyWins": 13,
+      "dailyWinrate": 68,
       "weeklyStartTrophies": 490,
       "weeklyGain": 0,
-      "weeklyBattles": 16,
-      "weeklyWins": 10,
-      "weeklyWinrate": 62,
+      "weeklyBattles": 19,
+      "weeklyWins": 13,
+      "weeklyWinrate": 68,
       "rankedTier": 1,
       "rankedSeasonTier": 1,
       "rankedSeasonElo": 0,
@@ -1208,13 +1208,13 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T230552.000Z",
+      "lastBattleTime": "20261230T231028.000Z",
       "modeCounts": {
         "soloShowdown": 20,
         "brawlBall": 5,
-        "duoShowdown": 16
+        "duoShowdown": 19
       },
-      "winStreak": 2
+      "winStreak": 5
     },
     {
       "tag": "#89JR9PVC9G",
