@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-30T06:25:43+03:00",
+  "updatedAt": "2026-12-30T06:31:17+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-30",
   "weekKey": "2026-W53",
@@ -21,8 +21,8 @@
     "totalDailyGain": 918,
     "totalWeeklyGain": 1505,
     "totalAllTimeGain": 21352,
-    "totalWeeklyBattles": 678,
-    "activeToday": 3
+    "totalWeeklyBattles": 679,
+    "activeToday": 4
   },
   "members": [
     {
@@ -35,19 +35,19 @@
       "joinedAt": "2026-12-29T16:31:11+03:00",
       "initialTrophies": 99225,
       "allTimeGain": 24,
-      "allTimeBattles": 10,
-      "allTimeWins": 6,
-      "allTimeWinrate": 60,
+      "allTimeBattles": 11,
+      "allTimeWins": 7,
+      "allTimeWinrate": 64,
       "dailyStartTrophies": 99249,
       "dailyGain": 0,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "dailyWinrate": null,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "dailyWinrate": 100,
       "weeklyStartTrophies": 99225,
       "weeklyGain": 24,
-      "weeklyBattles": 10,
-      "weeklyWins": 6,
-      "weeklyWinrate": 60,
+      "weeklyBattles": 11,
+      "weeklyWins": 7,
+      "weeklyWinrate": 64,
       "rankedTier": 8,
       "rankedSeasonTier": 8,
       "rankedSeasonElo": 2151,
@@ -62,9 +62,9 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261229T151225.000Z",
+      "lastBattleTime": "20261230T033029.000Z",
       "modeCounts": {
-        "brawlBall": 3,
+        "brawlBall": 4,
         "soloShowdown": 16,
         "heist": 3,
         "hotZone": 1,
@@ -72,7 +72,7 @@
         "duoShowdown": 4,
         "wipeout": 7
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     {
       "tag": "#9UPRPCYPG",
