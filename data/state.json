@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T21:31:10+03:00",
+  "updatedAt": "2026-12-30T21:35:41+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -237,12 +237,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83171,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 7,
-      "dailyWins": 5,
-      "weeklyBattles": 31,
-      "weeklyWins": 13,
-      "allTimeBattles": 100,
-      "allTimeWins": 50,
+      "dailyBattles": 8,
+      "dailyWins": 6,
+      "weeklyBattles": 32,
+      "weeklyWins": 14,
+      "allTimeBattles": 101,
+      "allTimeWins": 51,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -257,13 +257,13 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261230T182631.000Z",
+      "lastBattleTime": "20261230T183251.000Z",
       "modeCounts": {
-        "gemGrab": 19,
+        "gemGrab": 20,
         "knockout": 3,
         "brawlBall": 9
       },
-      "winStreak": 3
+      "winStreak": 4
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -417,12 +417,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44850,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 203,
-      "dailyWins": 144,
-      "weeklyBattles": 278,
-      "weeklyWins": 188,
-      "allTimeBattles": 358,
-      "allTimeWins": 253,
+      "dailyBattles": 205,
+      "dailyWins": 146,
+      "weeklyBattles": 280,
+      "weeklyWins": 190,
+      "allTimeBattles": 360,
+      "allTimeWins": 255,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -437,16 +437,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T183104.000Z",
+      "lastBattleTime": "20261230T183456.000Z",
       "modeCounts": {
-        "soloShowdown": 178,
+        "soloShowdown": 180,
         "siege": 12,
         "knockout": 17,
         "duoShowdown": 2,
         "brawlBall": 50,
         "basketBrawl": 19
       },
-      "winStreak": 4
+      "winStreak": 6
     },
     "#V0VPYG8U": {
       "name": "кумичка",
