@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T17:45:55+03:00",
+  "updatedAt": "2026-12-30T17:51:06+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -48,12 +48,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 99249,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 56,
-      "dailyWins": 24,
-      "weeklyBattles": 66,
-      "weeklyWins": 30,
-      "allTimeBattles": 66,
-      "allTimeWins": 30,
+      "dailyBattles": 57,
+      "dailyWins": 25,
+      "weeklyBattles": 67,
+      "weeklyWins": 31,
+      "allTimeBattles": 67,
+      "allTimeWins": 31,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -68,19 +68,19 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T144547.000Z",
+      "lastBattleTime": "20261230T144738.000Z",
       "modeCounts": {
         "brawlBall": 7,
         "soloShowdown": 46,
         "heist": 5,
-        "hotZone": 3,
+        "hotZone": 4,
         "knockout": 8,
         "duoShowdown": 6,
         "wipeout": 7,
         "gemGrab": 6,
         "bounty": 3
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -636,12 +636,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18589,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 67,
-      "dailyWins": 42,
-      "weeklyBattles": 123,
-      "weeklyWins": 76,
-      "allTimeBattles": 180,
-      "allTimeWins": 116,
+      "dailyBattles": 68,
+      "dailyWins": 43,
+      "weeklyBattles": 124,
+      "weeklyWins": 77,
+      "allTimeBattles": 181,
+      "allTimeWins": 117,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T144547.000Z",
+      "lastBattleTime": "20261230T144738.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 10,
@@ -664,9 +664,9 @@
         "ranked": 22,
         "heist": 3,
         "knockout": 36,
-        "hotZone": 34
+        "hotZone": 35
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
