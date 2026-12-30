@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T23:15:51+03:00",
+  "updatedAt": "2026-12-30T23:21:13+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -202,12 +202,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83982,
       "weeklyStartTrophies": 83982,
-      "dailyBattles": 30,
-      "dailyWins": 18,
-      "weeklyBattles": 55,
-      "weeklyWins": 32,
-      "allTimeBattles": 109,
-      "allTimeWins": 59,
+      "dailyBattles": 32,
+      "dailyWins": 20,
+      "weeklyBattles": 57,
+      "weeklyWins": 34,
+      "allTimeBattles": 111,
+      "allTimeWins": 61,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -222,15 +222,15 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T181717.000Z",
+      "lastBattleTime": "20261230T201908.000Z",
       "modeCounts": {
         "gemGrab": 8,
         "knockout": 5,
-        "brawlBall": 1,
-        "soloShowdown": 40,
+        "brawlBall": 2,
+        "soloShowdown": 41,
         "hotZone": 1
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
@@ -418,12 +418,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44850,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 221,
-      "dailyWins": 160,
-      "weeklyBattles": 296,
-      "weeklyWins": 204,
-      "allTimeBattles": 376,
-      "allTimeWins": 269,
+      "dailyBattles": 224,
+      "dailyWins": 162,
+      "weeklyBattles": 299,
+      "weeklyWins": 206,
+      "allTimeBattles": 379,
+      "allTimeWins": 271,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -438,16 +438,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T201607.000Z",
+      "lastBattleTime": "20261230T202115.000Z",
       "modeCounts": {
-        "soloShowdown": 196,
+        "soloShowdown": 199,
         "siege": 12,
         "knockout": 17,
         "duoShowdown": 2,
         "brawlBall": 50,
         "basketBrawl": 19
       },
-      "winStreak": 12
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
