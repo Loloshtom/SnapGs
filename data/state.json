@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T17:25:41+03:00",
+  "updatedAt": "2026-12-30T17:31:15+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -341,12 +341,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74713,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 19,
-      "dailyWins": 11,
-      "weeklyBattles": 55,
-      "weeklyWins": 34,
-      "allTimeBattles": 75,
-      "allTimeWins": 46,
+      "dailyBattles": 21,
+      "dailyWins": 12,
+      "weeklyBattles": 57,
+      "weeklyWins": 35,
+      "allTimeBattles": 77,
+      "allTimeWins": 47,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -361,17 +361,17 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 8,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20261230T142052.000Z",
+      "lastBattleTime": "20261230T142907.000Z",
       "modeCounts": {
         "heist": 3,
-        "gemGrab": 13,
+        "gemGrab": 15,
         "brawlBall": 12,
         "bounty": 10,
         "hotZone": 11,
         "knockout": 1,
         "ranked": 5
       },
-      "winStreak": 7
+      "winStreak": 1
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -452,12 +452,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44850,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 188,
-      "dailyWins": 133,
-      "weeklyBattles": 263,
-      "weeklyWins": 177,
-      "allTimeBattles": 343,
-      "allTimeWins": 242,
+      "dailyBattles": 190,
+      "dailyWins": 135,
+      "weeklyBattles": 265,
+      "weeklyWins": 179,
+      "allTimeBattles": 345,
+      "allTimeWins": 244,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -472,16 +472,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T140550.000Z",
+      "lastBattleTime": "20261230T143135.000Z",
       "modeCounts": {
-        "soloShowdown": 163,
+        "soloShowdown": 165,
         "siege": 12,
         "knockout": 17,
         "duoShowdown": 2,
         "brawlBall": 50,
         "basketBrawl": 19
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -636,12 +636,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18589,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 59,
-      "dailyWins": 39,
-      "weeklyBattles": 115,
-      "weeklyWins": 73,
-      "allTimeBattles": 172,
-      "allTimeWins": 113,
+      "dailyBattles": 61,
+      "dailyWins": 40,
+      "weeklyBattles": 117,
+      "weeklyWins": 74,
+      "allTimeBattles": 174,
+      "allTimeWins": 114,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -656,7 +656,7 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T142542.000Z",
+      "lastBattleTime": "20261230T143101.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 10,
@@ -664,9 +664,9 @@
         "ranked": 22,
         "heist": 3,
         "knockout": 36,
-        "hotZone": 26
+        "hotZone": 28
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
