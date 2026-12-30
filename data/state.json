@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T22:11:13+03:00",
+  "updatedAt": "2026-12-30T22:15:52+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -598,6 +598,39 @@
       },
       "winStreak": 0
     },
+    "#P9VR2GJ09": {
+      "name": "Lͣeͫgeͥn̾dᵍᵒᵈ",
+      "joinedAt": "2026-12-30T22:15:52+03:00",
+      "initialTrophies": 19024,
+      "dailyStartTrophies": 19024,
+      "weeklyStartTrophies": 19024,
+      "dailyBattles": 0,
+      "dailyWins": 0,
+      "weeklyBattles": 0,
+      "weeklyWins": 0,
+      "allTimeBattles": 0,
+      "allTimeWins": 0,
+      "rankedTier": 14,
+      "rankedDayStartTier": 14,
+      "rankedSeasonTier": 14,
+      "rankedSeasonElo": 5317,
+      "rankedDayStartElo": 5317,
+      "rankedPeakTier": 15,
+      "rankedPeakElo": 5951,
+      "rankedEloExact": true,
+      "rankedDailyBattles": 0,
+      "rankedDailyWins": 0,
+      "rankedSeasonBattles": 0,
+      "rankedSeasonWins": 0,
+      "rankedAllTimeBattles": 0,
+      "rankedAllTimeWins": 0,
+      "lastBattleTime": "20261230T185013.000Z",
+      "modeCounts": {
+        "brawlBall": 2,
+        "ranked": 23
+      },
+      "winStreak": 1
+    },
     "#80J9RJVPQG": {
       "name": "chopiz",
       "joinedAt": "2026-12-22T00:26:54+03:00",
@@ -713,6 +746,39 @@
       },
       "winStreak": 3
     },
+    "#8080GG0RV8": {
+      "name": "trust my lkヤ",
+      "joinedAt": "2026-12-30T22:15:52+03:00",
+      "initialTrophies": 5218,
+      "dailyStartTrophies": 5218,
+      "weeklyStartTrophies": 5218,
+      "dailyBattles": 0,
+      "dailyWins": 0,
+      "weeklyBattles": 0,
+      "weeklyWins": 0,
+      "allTimeBattles": 0,
+      "allTimeWins": 0,
+      "rankedTier": 16,
+      "rankedDayStartTier": 16,
+      "rankedSeasonTier": 16,
+      "rankedSeasonElo": 6208,
+      "rankedDayStartElo": 6208,
+      "rankedPeakTier": 16,
+      "rankedPeakElo": 6649,
+      "rankedEloExact": true,
+      "rankedDailyBattles": 0,
+      "rankedDailyWins": 0,
+      "rankedSeasonBattles": 0,
+      "rankedSeasonWins": 0,
+      "rankedAllTimeBattles": 0,
+      "rankedAllTimeWins": 0,
+      "lastBattleTime": "20261230T190827.000Z",
+      "modeCounts": {
+        "brawlBall": 2,
+        "ranked": 22
+      },
+      "winStreak": 1
+    },
     "#RV8QLVG0U": {
       "name": "Tpycики ДжyДжy",
       "joinedAt": "2026-12-22T00:26:54+03:00",
@@ -754,6 +820,30 @@
     }
   },
   "news": [
+    {
+      "id": "joined:30.12.2026:#8080GG0RV8,#P9VR2GJ09",
+      "type": "member",
+      "date": "30.12.2026",
+      "title": "🔥 Новое пополнение в SnapGs!",
+      "text": "Добро пожаловать! К нам присоединились: Lͣeͫgeͥn̾dᵍᵒᵈ, trust my lkヤ. Желаем ярких боёв и больших достижений!",
+      "author": "SnapGs AI"
+    },
+    {
+      "id": "ranked-peak:2026-W53:#P9VR2GJ09:15",
+      "type": "ranked",
+      "date": "30.12.2026",
+      "title": "⚔️ Новый ранговый рекорд!",
+      "text": "Lͣeͫgeͥn̾dᵍᵒᵈ поднял личный рекорд до уровня Мифик III! Поздравляем с мощным апом! 💪",
+      "author": "SnapGs AI"
+    },
+    {
+      "id": "ranked-peak:2026-W53:#8080GG0RV8:16",
+      "type": "ranked",
+      "date": "30.12.2026",
+      "title": "⚔️ Новый ранговый рекорд!",
+      "text": "trust my lkヤ поднял личный рекорд до уровня Легенду I! Поздравляем с мощным апом! 💪",
+      "author": "SnapGs AI"
+    },
     {
       "id": "joined:30.12.2026:#9YPVV9YLC",
       "type": "member",
@@ -836,6 +926,9 @@
     "club-battles:2026-W53:500",
     "club-battles:2026-W53:1000",
     "joined:30.12.2026:#9YPVV9YLC",
-    "ranked-peak:2026-W53:#9YPVV9YLC:14"
+    "ranked-peak:2026-W53:#9YPVV9YLC:14",
+    "joined:30.12.2026:#8080GG0RV8,#P9VR2GJ09",
+    "ranked-peak:2026-W53:#P9VR2GJ09:15",
+    "ranked-peak:2026-W53:#8080GG0RV8:16"
   ]
 }
