@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T16:10:54+03:00",
+  "updatedAt": "2026-12-30T16:15:51+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 99249,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 48,
-      "dailyWins": 21,
-      "weeklyBattles": 58,
-      "weeklyWins": 27,
-      "allTimeBattles": 58,
-      "allTimeWins": 27,
+      "dailyBattles": 50,
+      "dailyWins": 22,
+      "weeklyBattles": 60,
+      "weeklyWins": 28,
+      "allTimeBattles": 60,
+      "allTimeWins": 28,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T131007.000Z",
+      "lastBattleTime": "20261230T131429.000Z",
       "modeCounts": {
         "brawlBall": 7,
-        "soloShowdown": 39,
+        "soloShowdown": 41,
         "heist": 5,
         "hotZone": 2,
         "knockout": 8,
@@ -343,12 +343,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72180,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 61,
-      "dailyWins": 25,
-      "weeklyBattles": 144,
-      "weeklyWins": 71,
-      "allTimeBattles": 194,
-      "allTimeWins": 98,
+      "dailyBattles": 63,
+      "dailyWins": 26,
+      "weeklyBattles": 146,
+      "weeklyWins": 72,
+      "allTimeBattles": 196,
+      "allTimeWins": 99,
       "rankedTier": 15,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 15,
@@ -363,10 +363,10 @@
       "rankedSeasonWins": 19,
       "rankedAllTimeBattles": 41,
       "rankedAllTimeWins": 19,
-      "lastBattleTime": "20261230T130938.000Z",
+      "lastBattleTime": "20261230T131401.000Z",
       "modeCounts": {
-        "soloShowdown": 72,
-        "brawlBall": 35,
+        "soloShowdown": 73,
+        "brawlBall": 36,
         "hotZone": 2,
         "knockout": 1,
         "duoShowdown": 16,
@@ -374,7 +374,7 @@
         "basketBrawl": 1,
         "gemGrab": 9
       },
-      "winStreak": 5
+      "winStreak": 1
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -600,12 +600,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18589,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 53,
-      "dailyWins": 34,
-      "weeklyBattles": 109,
-      "weeklyWins": 68,
-      "allTimeBattles": 166,
-      "allTimeWins": 108,
+      "dailyBattles": 56,
+      "dailyWins": 37,
+      "weeklyBattles": 112,
+      "weeklyWins": 71,
+      "allTimeBattles": 169,
+      "allTimeWins": 111,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -620,7 +620,7 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T131108.000Z",
+      "lastBattleTime": "20261230T131616.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 10,
@@ -628,9 +628,9 @@
         "ranked": 22,
         "heist": 3,
         "knockout": 36,
-        "hotZone": 20
+        "hotZone": 23
       },
-      "winStreak": 1
+      "winStreak": 4
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
@@ -751,6 +751,14 @@
   },
   "news": [
     {
+      "id": "club-battles:2026-W53:1000",
+      "type": "club",
+      "date": "30.12.2026",
+      "title": "🔥 Клуб на полной скорости!",
+      "text": "Участники SnapGs вместе провели уже 1 001 боёв на этой неделе! Продолжаем в том же духе!",
+      "author": "SnapGs AI"
+    },
+    {
       "id": "club-battles:2026-W53:500",
       "type": "club",
       "date": "29.12.2026",
@@ -805,6 +813,7 @@
     "ranked-peak:2026-W53:#9UPRPCYPG:16",
     "ranked-peak:2026-W53:#QPUPCLQ99:17",
     "ranked-peak:2026-W53:#22LCLRJJCL:16",
-    "club-battles:2026-W53:500"
+    "club-battles:2026-W53:500",
+    "club-battles:2026-W53:1000"
   ]
 }
