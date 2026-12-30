@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T20:05:43+03:00",
+  "updatedAt": "2026-12-30T20:10:53+03:00",
   "members": {
     "#9YPVV9YLC": {
       "name": "фрося квадробер",
@@ -236,12 +236,12 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 83982,
       "weeklyStartTrophies": 83982,
-      "dailyBattles": 22,
-      "dailyWins": 13,
-      "weeklyBattles": 47,
-      "weeklyWins": 27,
-      "allTimeBattles": 101,
-      "allTimeWins": 54,
+      "dailyBattles": 24,
+      "dailyWins": 14,
+      "weeklyBattles": 49,
+      "weeklyWins": 28,
+      "allTimeBattles": 103,
+      "allTimeWins": 55,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -256,15 +256,15 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T095921.000Z",
+      "lastBattleTime": "20261230T171017.000Z",
       "modeCounts": {
         "gemGrab": 8,
         "knockout": 4,
         "brawlBall": 1,
-        "soloShowdown": 33,
+        "soloShowdown": 35,
         "hotZone": 1
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
