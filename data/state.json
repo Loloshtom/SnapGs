@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T02:15:52+03:00",
+  "updatedAt": "2026-12-31T02:20:57+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -384,12 +384,12 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68489,
       "weeklyStartTrophies": 68464,
-      "dailyBattles": 2,
-      "dailyWins": 2,
-      "weeklyBattles": 35,
-      "weeklyWins": 22,
-      "allTimeBattles": 62,
-      "allTimeWins": 35,
+      "dailyBattles": 3,
+      "dailyWins": 3,
+      "weeklyBattles": 36,
+      "weeklyWins": 23,
+      "allTimeBattles": 63,
+      "allTimeWins": 36,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -404,13 +404,13 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 12,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261230T210245.000Z",
+      "lastBattleTime": "20261230T231813.000Z",
       "modeCounts": {
         "duoShowdown": 12,
-        "brawlBall": 21,
+        "brawlBall": 22,
         "basketBrawl": 2
       },
-      "winStreak": 4
+      "winStreak": 5
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
@@ -895,12 +895,12 @@
       "initialTrophies": 490,
       "dailyStartTrophies": 490,
       "weeklyStartTrophies": 490,
-      "dailyBattles": 22,
-      "dailyWins": 15,
-      "weeklyBattles": 22,
-      "weeklyWins": 15,
-      "allTimeBattles": 22,
-      "allTimeWins": 15,
+      "dailyBattles": 23,
+      "dailyWins": 16,
+      "weeklyBattles": 23,
+      "weeklyWins": 16,
+      "allTimeBattles": 23,
+      "allTimeWins": 16,
       "rankedTier": 1,
       "rankedDayStartTier": 1,
       "rankedSeasonTier": 1,
@@ -915,13 +915,13 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T231556.000Z",
+      "lastBattleTime": "20261230T231724.000Z",
       "modeCounts": {
         "soloShowdown": 20,
         "brawlBall": 5,
-        "duoShowdown": 22
+        "duoShowdown": 23
       },
-      "winStreak": 2
+      "winStreak": 3
     },
     "#89JR9PVC9G": {
       "name": "cheating",
