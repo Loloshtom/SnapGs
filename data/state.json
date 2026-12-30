@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T02:01:47+03:00",
+  "updatedAt": "2026-12-31T02:05:42+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -895,12 +895,12 @@
       "initialTrophies": 490,
       "dailyStartTrophies": 490,
       "weeklyStartTrophies": 490,
-      "dailyBattles": 13,
-      "dailyWins": 8,
-      "weeklyBattles": 13,
-      "weeklyWins": 8,
-      "allTimeBattles": 13,
-      "allTimeWins": 8,
+      "dailyBattles": 16,
+      "dailyWins": 10,
+      "weeklyBattles": 16,
+      "weeklyWins": 10,
+      "allTimeBattles": 16,
+      "allTimeWins": 10,
       "rankedTier": 1,
       "rankedDayStartTier": 1,
       "rankedSeasonTier": 1,
@@ -915,13 +915,13 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T230131.000Z",
+      "lastBattleTime": "20261230T230552.000Z",
       "modeCounts": {
         "soloShowdown": 20,
         "brawlBall": 5,
-        "duoShowdown": 13
+        "duoShowdown": 16
       },
-      "winStreak": 3
+      "winStreak": 2
     },
     "#89JR9PVC9G": {
       "name": "cheating",
