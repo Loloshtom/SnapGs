@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T08:31:12+03:00",
+  "updatedAt": "2026-12-30T08:36:01+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -302,12 +302,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74713,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 36,
-      "weeklyWins": 23,
-      "allTimeBattles": 56,
-      "allTimeWins": 35,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "weeklyBattles": 37,
+      "weeklyWins": 24,
+      "allTimeBattles": 57,
+      "allTimeWins": 36,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -322,15 +322,15 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261229T185725.000Z",
+      "lastBattleTime": "20261230T053504.000Z",
       "modeCounts": {
         "heist": 3,
-        "gemGrab": 3,
+        "gemGrab": 4,
         "brawlBall": 9,
         "bounty": 10,
         "hotZone": 11
       },
-      "winStreak": 1
+      "winStreak": 2
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -706,12 +706,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3620,
       "weeklyStartTrophies": 3620,
-      "dailyBattles": 1,
-      "dailyWins": 0,
-      "weeklyBattles": 26,
-      "weeklyWins": 16,
-      "allTimeBattles": 40,
-      "allTimeWins": 25,
+      "dailyBattles": 3,
+      "dailyWins": 1,
+      "weeklyBattles": 28,
+      "weeklyWins": 17,
+      "allTimeBattles": 42,
+      "allTimeWins": 26,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -726,17 +726,18 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 25,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T053037.000Z",
+      "lastBattleTime": "20261230T053534.000Z",
       "modeCounts": {
         "brawlBall": 2,
         "siege": 2,
         "ranked": 15,
-        "hotZone": 3,
+        "hotZone": 4,
         "knockout": 2,
         "bounty": 1,
-        "heist": 1
+        "heist": 1,
+        "gemGrab": 1
       },
-      "winStreak": 0
+      "winStreak": 1
     }
   },
   "news": [
