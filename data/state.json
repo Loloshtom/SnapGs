@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T01:20:55+03:00",
+  "updatedAt": "2026-12-31T01:25:42+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -490,6 +490,43 @@
       },
       "winStreak": 0
     },
+    "#2LYUGJCV2Y": {
+      "name": "fabs2803",
+      "joinedAt": "2026-12-31T01:25:42+03:00",
+      "initialTrophies": 38959,
+      "dailyStartTrophies": 38959,
+      "weeklyStartTrophies": 38959,
+      "dailyBattles": 0,
+      "dailyWins": 0,
+      "weeklyBattles": 0,
+      "weeklyWins": 0,
+      "allTimeBattles": 0,
+      "allTimeWins": 0,
+      "rankedTier": 7,
+      "rankedDayStartTier": 7,
+      "rankedSeasonTier": 7,
+      "rankedSeasonElo": 1708,
+      "rankedDayStartElo": 1708,
+      "rankedPeakTier": 10,
+      "rankedPeakElo": 3291,
+      "rankedEloExact": true,
+      "rankedDailyBattles": 0,
+      "rankedDailyWins": 0,
+      "rankedSeasonBattles": 0,
+      "rankedSeasonWins": 0,
+      "rankedAllTimeBattles": 0,
+      "rankedAllTimeWins": 0,
+      "lastBattleTime": "20261230T222005.000Z",
+      "modeCounts": {
+        "duels": 5,
+        "siege": 1,
+        "soloShowdown": 9,
+        "brawlBall": 4,
+        "knockout": 4,
+        "bounty": 2
+      },
+      "winStreak": 1
+    },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
       "joinedAt": "2026-12-22T00:26:54+03:00",
@@ -851,9 +888,91 @@
         "soloShowdown": 5
       },
       "winStreak": 3
+    },
+    "#888V80LCY0": {
+      "name": "Ali",
+      "joinedAt": "2026-12-31T01:25:42+03:00",
+      "initialTrophies": 490,
+      "dailyStartTrophies": 490,
+      "weeklyStartTrophies": 490,
+      "dailyBattles": 0,
+      "dailyWins": 0,
+      "weeklyBattles": 0,
+      "weeklyWins": 0,
+      "allTimeBattles": 0,
+      "allTimeWins": 0,
+      "rankedTier": 1,
+      "rankedDayStartTier": 1,
+      "rankedSeasonTier": 1,
+      "rankedSeasonElo": 0,
+      "rankedDayStartElo": 0,
+      "rankedPeakTier": null,
+      "rankedPeakElo": 0,
+      "rankedEloExact": true,
+      "rankedDailyBattles": 0,
+      "rankedDailyWins": 0,
+      "rankedSeasonBattles": 0,
+      "rankedSeasonWins": 0,
+      "rankedAllTimeBattles": 0,
+      "rankedAllTimeWins": 0,
+      "lastBattleTime": "20261230T222129.000Z",
+      "modeCounts": {
+        "soloShowdown": 20,
+        "brawlBall": 5
+      },
+      "winStreak": 8
+    },
+    "#89JR9PVC9G": {
+      "name": "cheating",
+      "joinedAt": "2026-12-31T01:25:42+03:00",
+      "initialTrophies": 450,
+      "dailyStartTrophies": 450,
+      "weeklyStartTrophies": 450,
+      "dailyBattles": 0,
+      "dailyWins": 0,
+      "weeklyBattles": 0,
+      "weeklyWins": 0,
+      "allTimeBattles": 0,
+      "allTimeWins": 0,
+      "rankedTier": 1,
+      "rankedDayStartTier": 1,
+      "rankedSeasonTier": 1,
+      "rankedSeasonElo": 0,
+      "rankedDayStartElo": 0,
+      "rankedPeakTier": null,
+      "rankedPeakElo": 0,
+      "rankedEloExact": true,
+      "rankedDailyBattles": 0,
+      "rankedDailyWins": 0,
+      "rankedSeasonBattles": 0,
+      "rankedSeasonWins": 0,
+      "rankedAllTimeBattles": 0,
+      "rankedAllTimeWins": 0,
+      "lastBattleTime": "20261230T212807.000Z",
+      "modeCounts": {
+        "brawlBall": 9,
+        "soloShowdown": 16
+      },
+      "winStreak": 1
     }
   },
   "news": [
+    {
+      "id": "joined:31.12.2026:#2LYUGJCV2Y,#888V80LCY0,#89JR9PVC9G",
+      "type": "member",
+      "date": "31.12.2026",
+      "title": "🔥 Новое пополнение в SnapGs!",
+      "text": "Добро пожаловать! К нам присоединились: fabs2803, Ali, cheating. Желаем ярких боёв и больших достижений!",
+      "author": "SnapGs AI"
+    },
+    {
+      "id": "ranked-peak:2026-W53:#2LYUGJCV2Y:10",
+      "type": "ranked",
+      "date": "31.12.2026",
+      "title": "⚔️ Новый ранговый рекорд!",
+      "text": "fabs2803 поднял личный рекорд до уровня Алмаз I! Поздравляем с мощным апом! 💪",
+      "author": "SnapGs AI"
+    },
     {
       "id": "joined:31.12.2026:#899QC00P8Q",
       "type": "member",
@@ -972,6 +1091,8 @@
     "joined:30.12.2026:#8080GG0RV8,#P9VR2GJ09",
     "ranked-peak:2026-W53:#P9VR2GJ09:15",
     "ranked-peak:2026-W53:#8080GG0RV8:16",
-    "joined:31.12.2026:#899QC00P8Q"
+    "joined:31.12.2026:#899QC00P8Q",
+    "joined:31.12.2026:#2LYUGJCV2Y,#888V80LCY0,#89JR9PVC9G",
+    "ranked-peak:2026-W53:#2LYUGJCV2Y:10"
   ]
 }
