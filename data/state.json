@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-30T15:10:50+03:00",
+  "updatedAt": "2026-12-30T15:15:54+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -416,12 +416,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 44850,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 150,
-      "dailyWins": 108,
-      "weeklyBattles": 225,
-      "weeklyWins": 152,
-      "allTimeBattles": 305,
-      "allTimeWins": 217,
+      "dailyBattles": 153,
+      "dailyWins": 110,
+      "weeklyBattles": 228,
+      "weeklyWins": 154,
+      "allTimeBattles": 308,
+      "allTimeWins": 219,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -436,16 +436,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T120906.000Z",
+      "lastBattleTime": "20261230T121543.000Z",
       "modeCounts": {
         "soloShowdown": 133,
         "siege": 12,
-        "knockout": 10,
+        "knockout": 13,
         "duoShowdown": 1,
         "brawlBall": 50,
         "basketBrawl": 19
       },
-      "winStreak": 2
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -600,12 +600,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18589,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 26,
-      "dailyWins": 15,
-      "weeklyBattles": 82,
-      "weeklyWins": 49,
-      "allTimeBattles": 139,
-      "allTimeWins": 89,
+      "dailyBattles": 29,
+      "dailyWins": 17,
+      "weeklyBattles": 85,
+      "weeklyWins": 51,
+      "allTimeBattles": 142,
+      "allTimeWins": 91,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -620,17 +620,17 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261230T120906.000Z",
+      "lastBattleTime": "20261230T121543.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 10,
         "soloShowdown": 17,
         "ranked": 22,
         "heist": 3,
-        "knockout": 28,
+        "knockout": 31,
         "hotZone": 1
       },
-      "winStreak": 5
+      "winStreak": 1
     },
     "#80JL2JU98R": {
       "name": "67 |firuta GgWp",
@@ -675,12 +675,12 @@
       "initialTrophies": 6660,
       "dailyStartTrophies": 6695,
       "weeklyStartTrophies": 6695,
-      "dailyBattles": 2,
-      "dailyWins": 1,
-      "weeklyBattles": 22,
-      "weeklyWins": 17,
-      "allTimeBattles": 31,
-      "allTimeWins": 25,
+      "dailyBattles": 4,
+      "dailyWins": 2,
+      "weeklyBattles": 24,
+      "weeklyWins": 18,
+      "allTimeBattles": 33,
+      "allTimeWins": 26,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -695,7 +695,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T120559.000Z",
+      "lastBattleTime": "20261230T121446.000Z",
       "modeCounts": {
         "gemGrab": 2,
         "brawlBall": 10,
@@ -704,10 +704,10 @@
         "soloShowdown": 1,
         "bounty": 2,
         "hotZone": 5,
-        "knockout": 1,
+        "knockout": 3,
         "duels": 1
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#RV8QLVG0U": {
       "name": "Tpycики ДжyДжy",
