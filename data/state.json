@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T02:45:50+03:00",
+  "updatedAt": "2026-12-31T02:50:49+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -124,27 +124,27 @@
       "initialTrophies": 84845,
       "dailyStartTrophies": 85329,
       "weeklyStartTrophies": 85329,
-      "dailyBattles": 1,
+      "dailyBattles": 3,
       "dailyWins": 1,
-      "weeklyBattles": 40,
+      "weeklyBattles": 42,
       "weeklyWins": 28,
-      "allTimeBattles": 59,
+      "allTimeBattles": 61,
       "allTimeWins": 36,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
-      "rankedSeasonElo": 6709,
+      "rankedSeasonElo": 6621,
       "rankedDayStartElo": 6709,
       "rankedPeakTier": 19,
       "rankedPeakElo": 8670,
       "rankedEloExact": true,
-      "rankedDailyBattles": 1,
+      "rankedDailyBattles": 3,
       "rankedDailyWins": 1,
-      "rankedSeasonBattles": 16,
+      "rankedSeasonBattles": 18,
       "rankedSeasonWins": 10,
-      "rankedAllTimeBattles": 16,
+      "rankedAllTimeBattles": 18,
       "rankedAllTimeWins": 10,
-      "lastBattleTime": "20261230T234528.000Z",
+      "lastBattleTime": "20261230T235005.000Z",
       "modeCounts": {
         "knockout": 9,
         "duoShowdown": 8,
@@ -152,9 +152,9 @@
         "bounty": 1,
         "brawlBall": 4,
         "hotZone": 1,
-        "ranked": 16
+        "ranked": 18
       },
-      "winStreak": 3
+      "winStreak": 0
     },
     "#QPUPCLQ99": {
       "name": "ТТМ | ΞRMX",
