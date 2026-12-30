@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-31T02:40:52+03:00",
+  "updatedAt": "2026-12-31T02:45:50+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-31",
   "weekKey": "2026-W53",
@@ -21,8 +21,8 @@
     "totalDailyGain": 782,
     "totalWeeklyGain": 4356,
     "totalAllTimeGain": 24203,
-    "totalWeeklyBattles": 1271,
-    "activeToday": 5
+    "totalWeeklyBattles": 1272,
+    "activeToday": 6
   },
   "members": [
     {
@@ -179,19 +179,19 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 84845,
       "allTimeGain": 484,
-      "allTimeBattles": 58,
-      "allTimeWins": 35,
-      "allTimeWinrate": 60,
+      "allTimeBattles": 59,
+      "allTimeWins": 36,
+      "allTimeWinrate": 61,
       "dailyStartTrophies": 85329,
       "dailyGain": 0,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "dailyWinrate": null,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "dailyWinrate": 100,
       "weeklyStartTrophies": 85329,
       "weeklyGain": 0,
-      "weeklyBattles": 39,
-      "weeklyWins": 27,
-      "weeklyWinrate": 69,
+      "weeklyBattles": 40,
+      "weeklyWins": 28,
+      "weeklyWinrate": 70,
       "rankedTier": 16,
       "rankedSeasonTier": 16,
       "rankedSeasonElo": 6709,
@@ -200,13 +200,13 @@
       "rankedEloExact": true,
       "rankedDailyDelta": 0,
       "rankedDailyEloDelta": 0,
-      "rankedDailyBattles": 0,
-      "rankedDailyWins": 0,
-      "rankedSeasonBattles": 15,
-      "rankedSeasonWins": 9,
-      "rankedAllTimeBattles": 15,
-      "rankedAllTimeWins": 9,
-      "lastBattleTime": "20261230T141434.000Z",
+      "rankedDailyBattles": 1,
+      "rankedDailyWins": 1,
+      "rankedSeasonBattles": 16,
+      "rankedSeasonWins": 10,
+      "rankedAllTimeBattles": 16,
+      "rankedAllTimeWins": 10,
+      "lastBattleTime": "20261230T234528.000Z",
       "modeCounts": {
         "knockout": 9,
         "duoShowdown": 8,
@@ -214,9 +214,9 @@
         "bounty": 1,
         "brawlBall": 4,
         "hotZone": 1,
-        "ranked": 15
+        "ranked": 16
       },
-      "winStreak": 2
+      "winStreak": 3
     },
     {
       "tag": "#QPUPCLQ99",
