@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T18:45:54+03:00",
+  "updatedAt": "2026-12-31T18:50:52+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -347,11 +347,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72344,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 57,
+      "dailyBattles": 58,
       "dailyWins": 31,
-      "weeklyBattles": 218,
+      "weeklyBattles": 219,
       "weeklyWins": 114,
-      "allTimeBattles": 268,
+      "allTimeBattles": 269,
       "allTimeWins": 141,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -367,10 +367,10 @@
       "rankedSeasonWins": 21,
       "rankedAllTimeBattles": 46,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20261231T154523.000Z",
+      "lastBattleTime": "20261231T154828.000Z",
       "modeCounts": {
         "soloShowdown": 91,
-        "brawlBall": 55,
+        "brawlBall": 56,
         "hotZone": 10,
         "knockout": 1,
         "duoShowdown": 36,
@@ -379,7 +379,7 @@
         "gemGrab": 9,
         "duels": 2
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -799,11 +799,11 @@
       "initialTrophies": 5218,
       "dailyStartTrophies": 5218,
       "weeklyStartTrophies": 5218,
-      "dailyBattles": 8,
+      "dailyBattles": 9,
       "dailyWins": 4,
-      "weeklyBattles": 11,
+      "weeklyBattles": 12,
       "weeklyWins": 6,
-      "allTimeBattles": 11,
+      "allTimeBattles": 12,
       "allTimeWins": 6,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -819,10 +819,11 @@
       "rankedSeasonWins": 6,
       "rankedAllTimeBattles": 11,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261230T211749.000Z",
+      "lastBattleTime": "20261231T154930.000Z",
       "modeCounts": {
         "brawlBall": 2,
-        "ranked": 33
+        "ranked": 33,
+        "soloShowdown": 1
       },
       "winStreak": 0
     },
