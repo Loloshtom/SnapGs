@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T01:27:33+03:00",
+  "updatedAt": "2027-01-01T01:31:08+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -496,45 +496,6 @@
         "ranked": 1
       },
       "winStreak": 0
-    },
-    "#2LYUGJCV2Y": {
-      "name": "fabs2803",
-      "joinedAt": "2026-12-31T01:25:42+03:00",
-      "initialTrophies": 38959,
-      "dailyStartTrophies": 39035,
-      "weeklyStartTrophies": 38959,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 16,
-      "weeklyWins": 6,
-      "allTimeBattles": 16,
-      "allTimeWins": 6,
-      "rankedTier": 7,
-      "rankedDayStartTier": 7,
-      "rankedSeasonTier": 7,
-      "rankedSeasonElo": 1708,
-      "rankedDayStartElo": 1708,
-      "rankedPeakTier": 10,
-      "rankedPeakElo": 3291,
-      "rankedEloExact": true,
-      "rankedDailyBattles": 0,
-      "rankedDailyWins": 0,
-      "rankedSeasonBattles": 0,
-      "rankedSeasonWins": 0,
-      "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T163144.000Z",
-      "modeCounts": {
-        "duels": 5,
-        "siege": 1,
-        "soloShowdown": 18,
-        "brawlBall": 4,
-        "knockout": 4,
-        "bounty": 2,
-        "heist": 3,
-        "hotZone": 4
-      },
-      "winStreak": 3
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
