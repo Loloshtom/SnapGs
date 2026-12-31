@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-31T03:35:40+03:00",
+  "updatedAt": "2026-12-31T03:40:52+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2026-12-31",
   "weekKey": "2026-W53",
@@ -10,7 +10,7 @@
     "tag": "#RUGLU82Q",
     "name": "SnapG's",
     "description": "🏆 Вход: от 2 Леги | 6 дней офлайн - кик | Мега-копилка: от 4 побед | SnapGs",
-    "type": "open",
+    "type": "inviteOnly",
     "badgeId": 8000037,
     "requiredTrophies": 22000,
     "trophies": 1193669,
@@ -21,8 +21,8 @@
     "totalDailyGain": 782,
     "totalWeeklyGain": 4356,
     "totalAllTimeGain": 24203,
-    "totalWeeklyBattles": 1279,
-    "activeToday": 6
+    "totalWeeklyBattles": 1281,
+    "activeToday": 7
   },
   "members": [
     {
@@ -850,19 +850,19 @@
       "joinedAt": "2026-12-30T22:15:52+03:00",
       "initialTrophies": 19024,
       "allTimeGain": 0,
-      "allTimeBattles": 0,
-      "allTimeWins": 0,
-      "allTimeWinrate": null,
+      "allTimeBattles": 2,
+      "allTimeWins": 2,
+      "allTimeWinrate": 100,
       "dailyStartTrophies": 19024,
       "dailyGain": 0,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "dailyWinrate": null,
+      "dailyBattles": 2,
+      "dailyWins": 2,
+      "dailyWinrate": 100,
       "weeklyStartTrophies": 19024,
       "weeklyGain": 0,
-      "weeklyBattles": 0,
-      "weeklyWins": 0,
-      "weeklyWinrate": null,
+      "weeklyBattles": 2,
+      "weeklyWins": 2,
+      "weeklyWinrate": 100,
       "rankedTier": 14,
       "rankedSeasonTier": 14,
       "rankedSeasonElo": 5317,
@@ -877,12 +877,13 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261230T185013.000Z",
+      "lastBattleTime": "20261231T004025.000Z",
       "modeCounts": {
         "brawlBall": 2,
-        "ranked": 23
+        "ranked": 23,
+        "duoShowdown": 2
       },
-      "winStreak": 1
+      "winStreak": 3
     },
     {
       "tag": "#80J9RJVPQG",
