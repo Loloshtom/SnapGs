@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T16:05:41+03:00",
+  "updatedAt": "2026-12-31T16:11:10+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,11 +13,11 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 99451,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 99,
+      "dailyBattles": 101,
       "dailyWins": 49,
-      "weeklyBattles": 179,
+      "weeklyBattles": 181,
       "weeklyWins": 86,
-      "allTimeBattles": 179,
+      "allTimeBattles": 181,
       "allTimeWins": 86,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T130357.000Z",
+      "lastBattleTime": "20261231T130749.000Z",
       "modeCounts": {
         "brawlBall": 13,
-        "soloShowdown": 134,
+        "soloShowdown": 136,
         "heist": 6,
         "hotZone": 9,
         "knockout": 12,
@@ -46,7 +46,7 @@
         "bounty": 3,
         "duels": 4
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
