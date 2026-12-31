@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T23:31:07+03:00",
+  "updatedAt": "2026-12-31T23:35:45+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -239,12 +239,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83259,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 35,
-      "dailyWins": 23,
-      "weeklyBattles": 73,
-      "weeklyWins": 40,
-      "allTimeBattles": 142,
-      "allTimeWins": 77,
+      "dailyBattles": 37,
+      "dailyWins": 25,
+      "weeklyBattles": 75,
+      "weeklyWins": 42,
+      "allTimeBattles": 144,
+      "allTimeWins": 79,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -259,13 +259,13 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261231T203053.000Z",
+      "lastBattleTime": "20261231T203506.000Z",
       "modeCounts": {
-        "gemGrab": 61,
+        "gemGrab": 63,
         "knockout": 3,
         "brawlBall": 9
       },
-      "winStreak": 4
+      "winStreak": 6
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -422,12 +422,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 46660,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 86,
-      "dailyWins": 53,
-      "weeklyBattles": 404,
-      "weeklyWins": 275,
-      "allTimeBattles": 484,
-      "allTimeWins": 340,
+      "dailyBattles": 88,
+      "dailyWins": 55,
+      "weeklyBattles": 406,
+      "weeklyWins": 277,
+      "allTimeBattles": 486,
+      "allTimeWins": 342,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -442,7 +442,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T203053.000Z",
+      "lastBattleTime": "20261231T203506.000Z",
       "modeCounts": {
         "soloShowdown": 280,
         "siege": 14,
@@ -450,9 +450,9 @@
         "duoShowdown": 2,
         "brawlBall": 57,
         "basketBrawl": 19,
-        "gemGrab": 14
+        "gemGrab": 16
       },
-      "winStreak": 4
+      "winStreak": 6
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -650,12 +650,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18909,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 178,
-      "dailyWins": 125,
-      "weeklyBattles": 307,
-      "weeklyWins": 205,
-      "allTimeBattles": 364,
-      "allTimeWins": 245,
+      "dailyBattles": 179,
+      "dailyWins": 126,
+      "weeklyBattles": 308,
+      "weeklyWins": 206,
+      "allTimeBattles": 365,
+      "allTimeWins": 246,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -670,9 +670,9 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261231T202714.000Z",
+      "lastBattleTime": "20261231T203536.000Z",
       "modeCounts": {
-        "bounty": 63,
+        "bounty": 64,
         "brawlBall": 21,
         "soloShowdown": 25,
         "ranked": 22,
@@ -681,7 +681,7 @@
         "hotZone": 40,
         "duels": 10
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#P9VR2GJ09": {
       "name": "Lͣeͫgeͥn̾dᵍᵒᵈ",
