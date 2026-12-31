@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T23:01:37+03:00",
+  "updatedAt": "2026-12-31T23:05:41+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -239,12 +239,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83259,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 26,
-      "dailyWins": 16,
-      "weeklyBattles": 64,
-      "weeklyWins": 33,
-      "allTimeBattles": 133,
-      "allTimeWins": 70,
+      "dailyBattles": 27,
+      "dailyWins": 17,
+      "weeklyBattles": 65,
+      "weeklyWins": 34,
+      "allTimeBattles": 134,
+      "allTimeWins": 71,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -259,13 +259,13 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261231T200123.000Z",
+      "lastBattleTime": "20261231T200432.000Z",
       "modeCounts": {
-        "gemGrab": 52,
+        "gemGrab": 53,
         "knockout": 3,
         "brawlBall": 9
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -308,11 +308,11 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 41,
+      "dailyBattles": 42,
       "dailyWins": 29,
-      "weeklyBattles": 99,
+      "weeklyBattles": 100,
       "weeklyWins": 64,
-      "allTimeBattles": 119,
+      "allTimeBattles": 120,
       "allTimeWins": 76,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -328,18 +328,18 @@
       "rankedSeasonWins": 12,
       "rankedAllTimeBattles": 22,
       "rankedAllTimeWins": 12,
-      "lastBattleTime": "20261231T200130.000Z",
+      "lastBattleTime": "20261231T200449.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
         "brawlBall": 21,
         "bounty": 11,
-        "hotZone": 17,
+        "hotZone": 18,
         "knockout": 3,
         "ranked": 19,
         "duels": 7
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -422,12 +422,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 46660,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 77,
-      "dailyWins": 46,
-      "weeklyBattles": 395,
-      "weeklyWins": 268,
-      "allTimeBattles": 475,
-      "allTimeWins": 333,
+      "dailyBattles": 78,
+      "dailyWins": 47,
+      "weeklyBattles": 396,
+      "weeklyWins": 269,
+      "allTimeBattles": 476,
+      "allTimeWins": 334,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -442,7 +442,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T200123.000Z",
+      "lastBattleTime": "20261231T200432.000Z",
       "modeCounts": {
         "soloShowdown": 280,
         "siege": 14,
@@ -450,9 +450,9 @@
         "duoShowdown": 2,
         "brawlBall": 57,
         "basketBrawl": 19,
-        "gemGrab": 5
+        "gemGrab": 6
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
