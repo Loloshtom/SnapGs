@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T13:45:55+03:00",
+  "updatedAt": "2026-12-31T13:50:53+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -308,12 +308,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 24,
-      "dailyWins": 17,
-      "weeklyBattles": 82,
-      "weeklyWins": 52,
-      "allTimeBattles": 102,
-      "allTimeWins": 64,
+      "dailyBattles": 25,
+      "dailyWins": 18,
+      "weeklyBattles": 83,
+      "weeklyWins": 53,
+      "allTimeBattles": 103,
+      "allTimeWins": 65,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -328,7 +328,7 @@
       "rankedSeasonWins": 12,
       "rankedAllTimeBattles": 22,
       "rankedAllTimeWins": 12,
-      "lastBattleTime": "20261231T104554.000Z",
+      "lastBattleTime": "20261231T104951.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
@@ -337,9 +337,9 @@
         "hotZone": 11,
         "knockout": 3,
         "ranked": 19,
-        "duels": 5
+        "duels": 6
       },
-      "winStreak": 6
+      "winStreak": 7
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -347,12 +347,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72344,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 17,
-      "dailyWins": 7,
-      "weeklyBattles": 178,
-      "weeklyWins": 90,
-      "allTimeBattles": 228,
-      "allTimeWins": 117,
+      "dailyBattles": 20,
+      "dailyWins": 10,
+      "weeklyBattles": 181,
+      "weeklyWins": 93,
+      "allTimeBattles": 231,
+      "allTimeWins": 120,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -367,18 +367,18 @@
       "rankedSeasonWins": 19,
       "rankedAllTimeBattles": 41,
       "rankedAllTimeWins": 19,
-      "lastBattleTime": "20261231T104457.000Z",
+      "lastBattleTime": "20261231T104837.000Z",
       "modeCounts": {
         "soloShowdown": 74,
         "brawlBall": 50,
         "hotZone": 9,
         "knockout": 1,
-        "duoShowdown": 26,
+        "duoShowdown": 29,
         "ranked": 8,
         "basketBrawl": 1,
         "gemGrab": 9
       },
-      "winStreak": 3
+      "winStreak": 6
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
