@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T20:40:53+03:00",
+  "updatedAt": "2026-12-31T20:45:53+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -649,12 +649,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18909,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 126,
-      "dailyWins": 89,
-      "weeklyBattles": 255,
-      "weeklyWins": 169,
-      "allTimeBattles": 312,
-      "allTimeWins": 209,
+      "dailyBattles": 128,
+      "dailyWins": 90,
+      "weeklyBattles": 257,
+      "weeklyWins": 170,
+      "allTimeBattles": 314,
+      "allTimeWins": 210,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -669,9 +669,9 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261231T174056.000Z",
+      "lastBattleTime": "20261231T174527.000Z",
       "modeCounts": {
-        "bounty": 11,
+        "bounty": 13,
         "brawlBall": 21,
         "soloShowdown": 25,
         "ranked": 22,
@@ -680,7 +680,7 @@
         "hotZone": 40,
         "duels": 10
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     "#P9VR2GJ09": {
       "name": "Lͣeͫgeͥn̾dᵍᵒᵈ",
