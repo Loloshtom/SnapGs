@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T14:40:53+03:00",
+  "updatedAt": "2026-12-31T14:46:01+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -422,12 +422,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 46660,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 43,
-      "dailyWins": 27,
-      "weeklyBattles": 361,
-      "weeklyWins": 249,
-      "allTimeBattles": 441,
-      "allTimeWins": 314,
+      "dailyBattles": 47,
+      "dailyWins": 29,
+      "weeklyBattles": 365,
+      "weeklyWins": 251,
+      "allTimeBattles": 445,
+      "allTimeWins": 316,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -442,16 +442,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T113955.000Z",
+      "lastBattleTime": "20261231T114520.000Z",
       "modeCounts": {
-        "soloShowdown": 256,
+        "soloShowdown": 260,
         "siege": 14,
         "knockout": 18,
         "duoShowdown": 2,
         "brawlBall": 52,
         "basketBrawl": 19
       },
-      "winStreak": 9
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -649,12 +649,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 18909,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 71,
-      "dailyWins": 46,
-      "weeklyBattles": 200,
-      "weeklyWins": 126,
-      "allTimeBattles": 257,
-      "allTimeWins": 166,
+      "dailyBattles": 74,
+      "dailyWins": 48,
+      "weeklyBattles": 203,
+      "weeklyWins": 128,
+      "allTimeBattles": 260,
+      "allTimeWins": 168,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -669,18 +669,18 @@
       "rankedSeasonWins": 13,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20261231T113958.000Z",
+      "lastBattleTime": "20261231T114535.000Z",
       "modeCounts": {
         "bounty": 1,
         "brawlBall": 21,
         "soloShowdown": 25,
         "ranked": 22,
         "heist": 4,
-        "knockout": 77,
+        "knockout": 80,
         "hotZone": 40,
         "duels": 10
       },
-      "winStreak": 4
+      "winStreak": 2
     },
     "#P9VR2GJ09": {
       "name": "Lͣeͫgeͥn̾dᵍᵒᵈ",
