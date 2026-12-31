@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T22:45:51+03:00",
+  "updatedAt": "2026-12-31T22:50:52+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -239,12 +239,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83259,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 21,
-      "dailyWins": 13,
-      "weeklyBattles": 59,
-      "weeklyWins": 30,
-      "allTimeBattles": 128,
-      "allTimeWins": 67,
+      "dailyBattles": 22,
+      "dailyWins": 14,
+      "weeklyBattles": 60,
+      "weeklyWins": 31,
+      "allTimeBattles": 129,
+      "allTimeWins": 68,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -259,13 +259,13 @@
       "rankedSeasonWins": 1,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20261231T194357.000Z",
+      "lastBattleTime": "20261231T194832.000Z",
       "modeCounts": {
-        "gemGrab": 47,
+        "gemGrab": 48,
         "knockout": 3,
         "brawlBall": 9
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -308,11 +308,11 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 35,
+      "dailyBattles": 36,
       "dailyWins": 25,
-      "weeklyBattles": 93,
+      "weeklyBattles": 94,
       "weeklyWins": 60,
-      "allTimeBattles": 113,
+      "allTimeBattles": 114,
       "allTimeWins": 72,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
@@ -328,13 +328,13 @@
       "rankedSeasonWins": 12,
       "rankedAllTimeBattles": 22,
       "rankedAllTimeWins": 12,
-      "lastBattleTime": "20261231T140825.000Z",
+      "lastBattleTime": "20261231T194812.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
         "brawlBall": 21,
         "bounty": 11,
-        "hotZone": 11,
+        "hotZone": 12,
         "knockout": 3,
         "ranked": 19,
         "duels": 7
@@ -422,12 +422,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 46660,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 72,
-      "dailyWins": 43,
-      "weeklyBattles": 390,
-      "weeklyWins": 265,
-      "allTimeBattles": 470,
-      "allTimeWins": 330,
+      "dailyBattles": 74,
+      "dailyWins": 45,
+      "weeklyBattles": 392,
+      "weeklyWins": 267,
+      "allTimeBattles": 472,
+      "allTimeWins": 332,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -442,16 +442,17 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T193426.000Z",
+      "lastBattleTime": "20261231T195102.000Z",
       "modeCounts": {
         "soloShowdown": 280,
         "siege": 14,
         "knockout": 18,
         "duoShowdown": 2,
         "brawlBall": 57,
-        "basketBrawl": 19
+        "basketBrawl": 19,
+        "gemGrab": 2
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -870,6 +871,14 @@
   },
   "news": [
     {
+      "id": "weekly-cups:2026-W53:#LYYQPJCLQ:3000",
+      "type": "achievement",
+      "date": "31.12.2026",
+      "title": "🏆 Серьёзный кубковый рывок!",
+      "text": "ph4nT0m набрал 3 015 кубков за неделю и преодолел отметку 3 000! Так держать, SnapGs! 🔥",
+      "author": "SnapGs AI"
+    },
+    {
       "id": "joined:31.12.2026:#2LYUGJCV2Y,#888V80LCY0,#89JR9PVC9G",
       "type": "member",
       "date": "31.12.2026",
@@ -1005,6 +1014,7 @@
     "ranked-peak:2026-W53:#8080GG0RV8:16",
     "joined:31.12.2026:#899QC00P8Q",
     "joined:31.12.2026:#2LYUGJCV2Y,#888V80LCY0,#89JR9PVC9G",
-    "ranked-peak:2026-W53:#2LYUGJCV2Y:10"
+    "ranked-peak:2026-W53:#2LYUGJCV2Y:10",
+    "weekly-cups:2026-W53:#LYYQPJCLQ:3000"
   ]
 }
