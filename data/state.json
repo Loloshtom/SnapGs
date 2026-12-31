@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T16:50:53+03:00",
+  "updatedAt": "2026-12-31T16:55:38+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 99451,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 116,
-      "dailyWins": 60,
-      "weeklyBattles": 196,
-      "weeklyWins": 97,
-      "allTimeBattles": 196,
-      "allTimeWins": 97,
+      "dailyBattles": 117,
+      "dailyWins": 61,
+      "weeklyBattles": 197,
+      "weeklyWins": 98,
+      "allTimeBattles": 197,
+      "allTimeWins": 98,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,9 +33,9 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20261231T134856.000Z",
+      "lastBattleTime": "20261231T135155.000Z",
       "modeCounts": {
-        "brawlBall": 13,
+        "brawlBall": 14,
         "soloShowdown": 140,
         "heist": 6,
         "hotZone": 9,
@@ -46,7 +46,7 @@
         "bounty": 3,
         "duels": 4
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -308,12 +308,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74811,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 29,
-      "dailyWins": 21,
-      "weeklyBattles": 87,
-      "weeklyWins": 56,
-      "allTimeBattles": 107,
-      "allTimeWins": 68,
+      "dailyBattles": 30,
+      "dailyWins": 22,
+      "weeklyBattles": 88,
+      "weeklyWins": 57,
+      "allTimeBattles": 108,
+      "allTimeWins": 69,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -328,18 +328,18 @@
       "rankedSeasonWins": 12,
       "rankedAllTimeBattles": 22,
       "rankedAllTimeWins": 12,
-      "lastBattleTime": "20261231T134920.000Z",
+      "lastBattleTime": "20261231T135119.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
-        "brawlBall": 15,
+        "brawlBall": 16,
         "bounty": 11,
         "hotZone": 11,
         "knockout": 3,
         "ranked": 19,
         "duels": 7
       },
-      "winStreak": 3
+      "winStreak": 4
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
