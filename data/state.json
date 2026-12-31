@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2026-12",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2026-12-31T13:15:52+03:00",
+  "updatedAt": "2026-12-31T13:20:55+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -346,12 +346,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72344,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 5,
-      "dailyWins": 0,
-      "weeklyBattles": 166,
-      "weeklyWins": 83,
-      "allTimeBattles": 216,
-      "allTimeWins": 110,
+      "dailyBattles": 7,
+      "dailyWins": 1,
+      "weeklyBattles": 168,
+      "weeklyWins": 84,
+      "allTimeBattles": 218,
+      "allTimeWins": 111,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -366,10 +366,10 @@
       "rankedSeasonWins": 19,
       "rankedAllTimeBattles": 41,
       "rankedAllTimeWins": 19,
-      "lastBattleTime": "20261231T101522.000Z",
+      "lastBattleTime": "20261231T101822.000Z",
       "modeCounts": {
         "soloShowdown": 74,
-        "brawlBall": 43,
+        "brawlBall": 45,
         "hotZone": 9,
         "knockout": 1,
         "duoShowdown": 21,
@@ -377,7 +377,7 @@
         "basketBrawl": 1,
         "gemGrab": 9
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -568,12 +568,12 @@
       "initialTrophies": 24559,
       "dailyStartTrophies": 27721,
       "weeklyStartTrophies": 27670,
-      "dailyBattles": 14,
-      "dailyWins": 8,
-      "weeklyBattles": 62,
-      "weeklyWins": 39,
-      "allTimeBattles": 166,
-      "allTimeWins": 103,
+      "dailyBattles": 18,
+      "dailyWins": 9,
+      "weeklyBattles": 66,
+      "weeklyWins": 40,
+      "allTimeBattles": 170,
+      "allTimeWins": 104,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -588,18 +588,18 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 4,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20261231T101249.000Z",
+      "lastBattleTime": "20261231T102049.000Z",
       "modeCounts": {
         "bounty": 5,
         "knockout": 18,
-        "soloShowdown": 9,
+        "soloShowdown": 13,
         "brawlBall": 18,
         "duoShowdown": 3,
         "ranked": 4,
         "hotZone": 2,
         "gemGrab": 3
       },
-      "winStreak": 3
+      "winStreak": 0
     },
     "#800RPGC9CG": {
       "name": "TT|PAKETIK$",
