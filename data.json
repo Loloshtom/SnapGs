@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2027-01-01T20:51:08+03:00",
+  "updatedAt": "2027-01-01T20:55:34+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2027-01-01",
   "weekKey": "2026-W53",
@@ -21,7 +21,7 @@
     "totalDailyGain": 1981,
     "totalWeeklyGain": 9654,
     "totalAllTimeGain": 29501,
-    "totalWeeklyBattles": 2429,
+    "totalWeeklyBattles": 2431,
     "activeToday": 15
   },
   "members": [
@@ -474,18 +474,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 68570,
       "allTimeGain": 4290,
-      "allTimeBattles": 339,
-      "allTimeWins": 186,
+      "allTimeBattles": 341,
+      "allTimeWins": 188,
       "allTimeWinrate": 55,
       "dailyStartTrophies": 72543,
       "dailyGain": 317,
-      "dailyBattles": 68,
-      "dailyWins": 45,
-      "dailyWinrate": 66,
+      "dailyBattles": 70,
+      "dailyWins": 47,
+      "dailyWinrate": 67,
       "weeklyStartTrophies": 72226,
       "weeklyGain": 634,
-      "weeklyBattles": 289,
-      "weeklyWins": 159,
+      "weeklyBattles": 291,
+      "weeklyWins": 161,
       "weeklyWinrate": 55,
       "rankedTier": 15,
       "rankedSeasonTier": 15,
@@ -501,7 +501,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 46,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270101T174937.000Z",
+      "lastBattleTime": "20270101T175442.000Z",
       "modeCounts": {
         "soloShowdown": 97,
         "brawlBall": 96,
@@ -510,12 +510,12 @@
         "duoShowdown": 36,
         "ranked": 13,
         "basketBrawl": 1,
-        "gemGrab": 12,
+        "gemGrab": 14,
         "duels": 2,
         "lastStand": 1,
         "bounty": 6
       },
-      "winStreak": 3
+      "winStreak": 5
     },
     {
       "tag": "#UPV0Y2L9",
