@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T18:05:36+03:00",
+  "updatedAt": "2027-01-01T18:10:47+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 117,
-      "dailyWins": 63,
-      "weeklyBattles": 365,
-      "weeklyWins": 189,
-      "allTimeBattles": 365,
-      "allTimeWins": 189,
+      "dailyBattles": 119,
+      "dailyWins": 65,
+      "weeklyBattles": 367,
+      "weeklyWins": 191,
+      "allTimeBattles": 367,
+      "allTimeWins": 191,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270101T143111.000Z",
+      "lastBattleTime": "20270101T151046.000Z",
       "modeCounts": {
         "brawlBall": 19,
-        "soloShowdown": 253,
+        "soloShowdown": 255,
         "heist": 6,
         "hotZone": 10,
         "knockout": 50,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -808,12 +808,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3916,
       "weeklyStartTrophies": 3620,
-      "dailyBattles": 24,
-      "dailyWins": 20,
-      "weeklyBattles": 91,
-      "weeklyWins": 70,
-      "allTimeBattles": 105,
-      "allTimeWins": 79,
+      "dailyBattles": 25,
+      "dailyWins": 21,
+      "weeklyBattles": 92,
+      "weeklyWins": 71,
+      "allTimeBattles": 106,
+      "allTimeWins": 80,
       "rankedTier": 15,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 15,
@@ -822,17 +822,17 @@
       "rankedPeakTier": 16,
       "rankedPeakElo": 6719,
       "rankedEloExact": true,
-      "rankedDailyBattles": 12,
-      "rankedDailyWins": 9,
-      "rankedSeasonBattles": 12,
-      "rankedSeasonWins": 9,
-      "rankedAllTimeBattles": 45,
-      "rankedAllTimeWins": 27,
-      "lastBattleTime": "20270101T150513.000Z",
+      "rankedDailyBattles": 13,
+      "rankedDailyWins": 10,
+      "rankedSeasonBattles": 13,
+      "rankedSeasonWins": 10,
+      "rankedAllTimeBattles": 46,
+      "rankedAllTimeWins": 28,
+      "lastBattleTime": "20270101T151108.000Z",
       "modeCounts": {
         "brawlBall": 15,
         "siege": 6,
-        "ranked": 35,
+        "ranked": 36,
         "hotZone": 5,
         "knockout": 4,
         "bounty": 2,
@@ -841,7 +841,7 @@
         "soloShowdown": 12,
         "lastStand": 5
       },
-      "winStreak": 3
+      "winStreak": 4
     }
   },
   "news": [
