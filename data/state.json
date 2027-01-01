@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T12:35:34+03:00",
+  "updatedAt": "2027-01-01T12:41:05+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -204,11 +204,11 @@
       "initialTrophies": 81861,
       "dailyStartTrophies": 84165,
       "weeklyStartTrophies": 83982,
-      "dailyBattles": 11,
+      "dailyBattles": 13,
       "dailyWins": 5,
-      "weeklyBattles": 71,
+      "weeklyBattles": 73,
       "weeklyWins": 41,
-      "allTimeBattles": 125,
+      "allTimeBattles": 127,
       "allTimeWins": 68,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
@@ -224,15 +224,15 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T093541.000Z",
+      "lastBattleTime": "20270101T094107.000Z",
       "modeCounts": {
         "gemGrab": 8,
         "knockout": 5,
         "brawlBall": 2,
-        "soloShowdown": 55,
+        "soloShowdown": 57,
         "hotZone": 1
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#9PJPQLJUL": {
       "name": "×Кошмарик×",
