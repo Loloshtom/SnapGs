@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T13:35:35+03:00",
+  "updatedAt": "2027-01-01T13:40:46+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 67,
-      "dailyWins": 39,
-      "weeklyBattles": 315,
-      "weeklyWins": 165,
-      "allTimeBattles": 315,
-      "allTimeWins": 165,
+      "dailyBattles": 70,
+      "dailyWins": 41,
+      "weeklyBattles": 318,
+      "weeklyWins": 167,
+      "allTimeBattles": 318,
+      "allTimeWins": 167,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,13 +33,13 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270101T103403.000Z",
+      "lastBattleTime": "20270101T104040.000Z",
       "modeCounts": {
         "brawlBall": 16,
-        "soloShowdown": 228,
+        "soloShowdown": 230,
         "heist": 6,
         "hotZone": 9,
-        "knockout": 44,
+        "knockout": 45,
         "duoShowdown": 9,
         "wipeout": 7,
         "gemGrab": 8,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
