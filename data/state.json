@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T23:15:49+03:00",
+  "updatedAt": "2027-01-01T23:20:54+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -314,12 +314,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74945,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 69,
-      "dailyWins": 45,
-      "weeklyBattles": 170,
-      "weeklyWins": 110,
-      "allTimeBattles": 190,
-      "allTimeWins": 122,
+      "dailyBattles": 73,
+      "dailyWins": 49,
+      "weeklyBattles": 174,
+      "weeklyWins": 114,
+      "allTimeBattles": 194,
+      "allTimeWins": 126,
       "rankedTier": 13,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 13,
@@ -334,18 +334,18 @@
       "rankedSeasonWins": 5,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20270101T201505.000Z",
+      "lastBattleTime": "20270101T202039.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
-        "brawlBall": 42,
+        "brawlBall": 46,
         "bounty": 12,
         "hotZone": 36,
         "knockout": 4,
         "ranked": 36,
         "duels": 19
       },
-      "winStreak": 2
+      "winStreak": 6
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
