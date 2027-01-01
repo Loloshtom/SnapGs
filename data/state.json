@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T21:20:48+03:00",
+  "updatedAt": "2027-01-01T21:25:35+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -430,12 +430,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 47834,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 58,
-      "dailyWins": 31,
-      "weeklyBattles": 472,
-      "weeklyWins": 314,
-      "allTimeBattles": 552,
-      "allTimeWins": 379,
+      "dailyBattles": 59,
+      "dailyWins": 32,
+      "weeklyBattles": 473,
+      "weeklyWins": 315,
+      "allTimeBattles": 553,
+      "allTimeWins": 380,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -450,9 +450,9 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T182019.000Z",
+      "lastBattleTime": "20270101T182544.000Z",
       "modeCounts": {
-        "soloShowdown": 327,
+        "soloShowdown": 328,
         "siege": 17,
         "knockout": 18,
         "duoShowdown": 2,
@@ -461,7 +461,7 @@
         "gemGrab": 24,
         "lastStand": 6
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
