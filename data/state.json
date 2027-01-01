@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T15:21:04+03:00",
+  "updatedAt": "2027-01-01T15:25:35+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -240,12 +240,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83611,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 41,
-      "dailyWins": 28,
-      "weeklyBattles": 124,
-      "weeklyWins": 76,
-      "allTimeBattles": 193,
-      "allTimeWins": 113,
+      "dailyBattles": 43,
+      "dailyWins": 29,
+      "weeklyBattles": 126,
+      "weeklyWins": 77,
+      "allTimeBattles": 195,
+      "allTimeWins": 114,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -260,9 +260,9 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 8,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20270101T121539.000Z",
+      "lastBattleTime": "20270101T122508.000Z",
       "modeCounts": {
-        "gemGrab": 87,
+        "gemGrab": 89,
         "knockout": 7,
         "brawlBall": 9,
         "ranked": 4,
@@ -270,7 +270,7 @@
         "duoShowdown": 8,
         "lastStand": 6
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -313,12 +313,12 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74945,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 45,
-      "dailyWins": 25,
-      "weeklyBattles": 146,
-      "weeklyWins": 90,
-      "allTimeBattles": 166,
-      "allTimeWins": 102,
+      "dailyBattles": 47,
+      "dailyWins": 27,
+      "weeklyBattles": 148,
+      "weeklyWins": 92,
+      "allTimeBattles": 168,
+      "allTimeWins": 104,
       "rankedTier": 13,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 13,
@@ -333,7 +333,7 @@
       "rankedSeasonWins": 5,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20270101T121840.000Z",
+      "lastBattleTime": "20270101T122433.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
@@ -342,9 +342,9 @@
         "hotZone": 36,
         "knockout": 4,
         "ranked": 36,
-        "duels": 16
+        "duels": 18
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
