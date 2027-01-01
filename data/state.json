@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T05:55:34+03:00",
+  "updatedAt": "2027-01-01T06:01:29+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 7,
-      "dailyWins": 4,
-      "weeklyBattles": 255,
-      "weeklyWins": 130,
-      "allTimeBattles": 255,
-      "allTimeWins": 130,
+      "dailyBattles": 8,
+      "dailyWins": 5,
+      "weeklyBattles": 256,
+      "weeklyWins": 131,
+      "allTimeBattles": 256,
+      "allTimeWins": 131,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T025404.000Z",
+      "lastBattleTime": "20270101T025629.000Z",
       "modeCounts": {
         "brawlBall": 16,
-        "soloShowdown": 183,
+        "soloShowdown": 184,
         "heist": 6,
         "hotZone": 9,
         "knockout": 35,
@@ -46,7 +46,7 @@
         "bounty": 3,
         "duels": 5
       },
-      "winStreak": 3
+      "winStreak": 4
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -54,12 +54,12 @@
       "initialTrophies": 95549,
       "dailyStartTrophies": 95551,
       "weeklyStartTrophies": 95549,
-      "dailyBattles": 24,
-      "dailyWins": 12,
-      "weeklyBattles": 49,
-      "weeklyWins": 17,
-      "allTimeBattles": 49,
-      "allTimeWins": 17,
+      "dailyBattles": 26,
+      "dailyWins": 14,
+      "weeklyBattles": 51,
+      "weeklyWins": 19,
+      "allTimeBattles": 51,
+      "allTimeWins": 19,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -74,16 +74,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T025529.000Z",
+      "lastBattleTime": "20270101T025954.000Z",
       "modeCounts": {
         "brawlBall": 21,
         "duels": 3,
         "heist": 9,
-        "knockout": 14,
+        "knockout": 16,
         "soloShowdown": 19,
         "bounty": 8
       },
-      "winStreak": 1
+      "winStreak": 3
     },
     "#8C29RJLYV": {
       "name": "consecrated",
