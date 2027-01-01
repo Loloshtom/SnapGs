@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T15:15:46+03:00",
+  "updatedAt": "2027-01-01T15:21:04+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -313,11 +313,11 @@
       "initialTrophies": 74192,
       "dailyStartTrophies": 74945,
       "weeklyStartTrophies": 74636,
-      "dailyBattles": 43,
+      "dailyBattles": 45,
       "dailyWins": 25,
-      "weeklyBattles": 144,
+      "weeklyBattles": 146,
       "weeklyWins": 90,
-      "allTimeBattles": 164,
+      "allTimeBattles": 166,
       "allTimeWins": 102,
       "rankedTier": 13,
       "rankedDayStartTier": 14,
@@ -333,7 +333,7 @@
       "rankedSeasonWins": 5,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20270101T121402.000Z",
+      "lastBattleTime": "20270101T121840.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
@@ -342,9 +342,9 @@
         "hotZone": 36,
         "knockout": 4,
         "ranked": 36,
-        "duels": 14
+        "duels": 16
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#22LCLRJJCL": {
       "name": "Zeta |Ramiks🥀",
@@ -428,12 +428,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 47834,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 4,
-      "dailyWins": 4,
-      "weeklyBattles": 418,
-      "weeklyWins": 287,
-      "allTimeBattles": 498,
-      "allTimeWins": 352,
+      "dailyBattles": 6,
+      "dailyWins": 6,
+      "weeklyBattles": 420,
+      "weeklyWins": 289,
+      "allTimeBattles": 500,
+      "allTimeWins": 354,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -448,7 +448,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T110448.000Z",
+      "lastBattleTime": "20270101T122102.000Z",
       "modeCounts": {
         "soloShowdown": 280,
         "siege": 14,
@@ -457,9 +457,9 @@
         "brawlBall": 57,
         "basketBrawl": 19,
         "gemGrab": 24,
-        "lastStand": 4
+        "lastStand": 6
       },
-      "winStreak": 4
+      "winStreak": 6
     },
     "#V0VPYG8U": {
       "name": "кумичка",
