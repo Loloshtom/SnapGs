@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T11:05:35+03:00",
+  "updatedAt": "2027-01-01T11:10:49+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 33,
-      "dailyWins": 20,
-      "weeklyBattles": 281,
-      "weeklyWins": 146,
-      "allTimeBattles": 281,
-      "allTimeWins": 146,
+      "dailyBattles": 37,
+      "dailyWins": 22,
+      "weeklyBattles": 285,
+      "weeklyWins": 148,
+      "allTimeBattles": 285,
+      "allTimeWins": 148,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270101T080128.000Z",
+      "lastBattleTime": "20270101T080934.000Z",
       "modeCounts": {
         "brawlBall": 16,
-        "soloShowdown": 205,
+        "soloShowdown": 209,
         "heist": 6,
         "hotZone": 9,
         "knockout": 35,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -614,12 +614,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 20116,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 7,
-      "dailyWins": 4,
-      "weeklyBattles": 317,
-      "weeklyWins": 212,
-      "allTimeBattles": 374,
-      "allTimeWins": 252,
+      "dailyBattles": 8,
+      "dailyWins": 5,
+      "weeklyBattles": 318,
+      "weeklyWins": 213,
+      "allTimeBattles": 375,
+      "allTimeWins": 253,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -634,18 +634,18 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20270101T074119.000Z",
+      "lastBattleTime": "20270101T081046.000Z",
       "modeCounts": {
         "bounty": 73,
         "brawlBall": 21,
-        "soloShowdown": 25,
+        "soloShowdown": 26,
         "ranked": 22,
         "heist": 4,
         "knockout": 122,
         "hotZone": 40,
         "duels": 10
       },
-      "winStreak": 3
+      "winStreak": 4
     },
     "#P9VR2GJ09": {
       "name": "Lͣeͫgeͥn̾dᵍᵒᵈ",
@@ -798,12 +798,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3916,
       "weeklyStartTrophies": 3620,
-      "dailyBattles": 5,
-      "dailyWins": 3,
-      "weeklyBattles": 72,
-      "weeklyWins": 53,
-      "allTimeBattles": 86,
-      "allTimeWins": 62,
+      "dailyBattles": 7,
+      "dailyWins": 5,
+      "weeklyBattles": 74,
+      "weeklyWins": 55,
+      "allTimeBattles": 88,
+      "allTimeWins": 64,
       "rankedTier": 15,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 15,
@@ -818,7 +818,7 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 38,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270101T080339.000Z",
+      "lastBattleTime": "20270101T081121.000Z",
       "modeCounts": {
         "brawlBall": 15,
         "siege": 6,
@@ -828,9 +828,10 @@
         "bounty": 2,
         "heist": 2,
         "gemGrab": 5,
-        "soloShowdown": 5
+        "soloShowdown": 5,
+        "lastStand": 2
       },
-      "winStreak": 0
+      "winStreak": 2
     }
   },
   "news": [
