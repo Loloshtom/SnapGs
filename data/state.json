@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T11:25:34+03:00",
+  "updatedAt": "2027-01-01T11:31:20+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -614,12 +614,12 @@
       "initialTrophies": 15618,
       "dailyStartTrophies": 20116,
       "weeklyStartTrophies": 18296,
-      "dailyBattles": 17,
-      "dailyWins": 12,
-      "weeklyBattles": 327,
-      "weeklyWins": 220,
-      "allTimeBattles": 384,
-      "allTimeWins": 260,
+      "dailyBattles": 19,
+      "dailyWins": 13,
+      "weeklyBattles": 329,
+      "weeklyWins": 221,
+      "allTimeBattles": 386,
+      "allTimeWins": 261,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -634,7 +634,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20270101T082449.000Z",
+      "lastBattleTime": "20270101T083136.000Z",
       "modeCounts": {
         "bounty": 73,
         "brawlBall": 21,
@@ -644,9 +644,9 @@
         "knockout": 122,
         "hotZone": 40,
         "duels": 10,
-        "lastStand": 4
+        "lastStand": 6
       },
-      "winStreak": 5
+      "winStreak": 0
     },
     "#P9VR2GJ09": {
       "name": "Lͣeͫgeͥn̾dᵍᵒᵈ",
@@ -799,12 +799,12 @@
       "initialTrophies": 3252,
       "dailyStartTrophies": 3916,
       "weeklyStartTrophies": 3620,
-      "dailyBattles": 9,
-      "dailyWins": 7,
-      "weeklyBattles": 76,
-      "weeklyWins": 57,
-      "allTimeBattles": 90,
-      "allTimeWins": 66,
+      "dailyBattles": 10,
+      "dailyWins": 8,
+      "weeklyBattles": 77,
+      "weeklyWins": 58,
+      "allTimeBattles": 91,
+      "allTimeWins": 67,
       "rankedTier": 15,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 15,
@@ -819,7 +819,7 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 38,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270101T082153.000Z",
+      "lastBattleTime": "20270101T082922.000Z",
       "modeCounts": {
         "brawlBall": 15,
         "siege": 6,
@@ -830,9 +830,9 @@
         "heist": 2,
         "gemGrab": 5,
         "soloShowdown": 5,
-        "lastStand": 4
+        "lastStand": 5
       },
-      "winStreak": 4
+      "winStreak": 5
     }
   },
   "news": [
