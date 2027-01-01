@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T15:35:55+03:00",
+  "updatedAt": "2027-01-01T15:40:45+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -240,12 +240,12 @@
       "initialTrophies": 81880,
       "dailyStartTrophies": 83611,
       "weeklyStartTrophies": 83171,
-      "dailyBattles": 47,
-      "dailyWins": 33,
-      "weeklyBattles": 130,
-      "weeklyWins": 81,
-      "allTimeBattles": 199,
-      "allTimeWins": 118,
+      "dailyBattles": 49,
+      "dailyWins": 34,
+      "weeklyBattles": 132,
+      "weeklyWins": 82,
+      "allTimeBattles": 201,
+      "allTimeWins": 119,
       "rankedTier": 13,
       "rankedDayStartTier": 13,
       "rankedSeasonTier": 13,
@@ -260,9 +260,9 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 8,
       "rankedAllTimeWins": 3,
-      "lastBattleTime": "20270101T123423.000Z",
+      "lastBattleTime": "20270101T123956.000Z",
       "modeCounts": {
-        "gemGrab": 93,
+        "gemGrab": 95,
         "knockout": 7,
         "brawlBall": 9,
         "ranked": 4,
@@ -270,7 +270,7 @@
         "duoShowdown": 8,
         "lastStand": 6
       },
-      "winStreak": 5
+      "winStreak": 1
     },
     "#9928RV9Q9": {
       "name": "mad000na",
@@ -428,12 +428,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 47834,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 8,
-      "dailyWins": 7,
-      "weeklyBattles": 422,
-      "weeklyWins": 290,
-      "allTimeBattles": 502,
-      "allTimeWins": 355,
+      "dailyBattles": 13,
+      "dailyWins": 9,
+      "weeklyBattles": 427,
+      "weeklyWins": 292,
+      "allTimeBattles": 507,
+      "allTimeWins": 357,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -448,9 +448,9 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T122916.000Z",
+      "lastBattleTime": "20270101T124057.000Z",
       "modeCounts": {
-        "soloShowdown": 281,
+        "soloShowdown": 286,
         "siege": 15,
         "knockout": 18,
         "duoShowdown": 2,
@@ -459,7 +459,7 @@
         "gemGrab": 24,
         "lastStand": 6
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
