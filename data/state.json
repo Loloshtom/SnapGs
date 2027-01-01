@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T12:50:50+03:00",
+  "updatedAt": "2027-01-01T12:55:34+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 49,
-      "dailyWins": 26,
-      "weeklyBattles": 297,
-      "weeklyWins": 152,
-      "allTimeBattles": 297,
-      "allTimeWins": 152,
+      "dailyBattles": 50,
+      "dailyWins": 27,
+      "weeklyBattles": 298,
+      "weeklyWins": 153,
+      "allTimeBattles": 298,
+      "allTimeWins": 153,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270101T094836.000Z",
+      "lastBattleTime": "20270101T095459.000Z",
       "modeCounts": {
         "brawlBall": 16,
-        "soloShowdown": 221,
+        "soloShowdown": 222,
         "heist": 6,
         "hotZone": 9,
         "knockout": 35,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 1
+      "winStreak": 2
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -350,11 +350,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72543,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 33,
+      "dailyBattles": 35,
       "dailyWins": 23,
-      "weeklyBattles": 254,
+      "weeklyBattles": 256,
       "weeklyWins": 137,
-      "allTimeBattles": 304,
+      "allTimeBattles": 306,
       "allTimeWins": 164,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -370,19 +370,19 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 46,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270101T094902.000Z",
+      "lastBattleTime": "20270101T095405.000Z",
       "modeCounts": {
         "soloShowdown": 94,
         "brawlBall": 77,
         "hotZone": 10,
-        "knockout": 10,
+        "knockout": 12,
         "duoShowdown": 36,
         "ranked": 13,
         "basketBrawl": 1,
         "gemGrab": 11,
         "duels": 2
       },
-      "winStreak": 5
+      "winStreak": 0
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -463,12 +463,12 @@
       "initialTrophies": 45035,
       "dailyStartTrophies": 45163,
       "weeklyStartTrophies": 45137,
-      "dailyBattles": 3,
-      "dailyWins": 3,
-      "weeklyBattles": 38,
-      "weeklyWins": 15,
-      "allTimeBattles": 40,
-      "allTimeWins": 16,
+      "dailyBattles": 5,
+      "dailyWins": 4,
+      "weeklyBattles": 40,
+      "weeklyWins": 16,
+      "allTimeBattles": 42,
+      "allTimeWins": 17,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -483,10 +483,10 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 1,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T095044.000Z",
+      "lastBattleTime": "20270101T095311.000Z",
       "modeCounts": {
         "siege": 5,
-        "duoShowdown": 7,
+        "duoShowdown": 9,
         "soloShowdown": 10,
         "brawlBall": 1,
         "hotZone": 5,
@@ -497,7 +497,7 @@
         "ranked": 1,
         "lastStand": 1
       },
-      "winStreak": 3
+      "winStreak": 1
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
