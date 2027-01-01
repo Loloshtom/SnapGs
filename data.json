@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2027-01-02T00:10:46+03:00",
+  "updatedAt": "2027-01-02T00:16:02+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2027-01-02",
   "weekKey": "2026-W53",
@@ -13,16 +13,16 @@
     "type": "inviteOnly",
     "badgeId": 8000037,
     "requiredTrophies": 22000,
-    "trophies": 1160748,
-    "memberCount": 22
+    "trophies": 1112757,
+    "memberCount": 21
   },
   "summary": {
-    "totalTrophies": 1160748,
+    "totalTrophies": 1112757,
     "totalDailyGain": 187,
-    "totalWeeklyGain": 10394,
-    "totalAllTimeGain": 30241,
-    "totalWeeklyBattles": 2520,
-    "activeToday": 4
+    "totalWeeklyGain": 7071,
+    "totalAllTimeGain": 22848,
+    "totalWeeklyBattles": 2044,
+    "activeToday": 3
   },
   "members": [
     {
@@ -562,56 +562,6 @@
         "gemGrab": 2
       },
       "winStreak": 7
-    },
-    {
-      "tag": "#LYYQPJCLQ",
-      "name": "ph4nT0m",
-      "role": "member",
-      "iconId": 28000263,
-      "nameColor": "0xfff05637",
-      "trophies": 47991,
-      "joinedAt": "2026-12-22T00:26:54+03:00",
-      "initialTrophies": 40598,
-      "allTimeGain": 7393,
-      "allTimeBattles": 556,
-      "allTimeWins": 382,
-      "allTimeWinrate": 69,
-      "dailyStartTrophies": 47991,
-      "dailyGain": 0,
-      "dailyBattles": 2,
-      "dailyWins": 1,
-      "dailyWinrate": 50,
-      "weeklyStartTrophies": 44668,
-      "weeklyGain": 3323,
-      "weeklyBattles": 476,
-      "weeklyWins": 317,
-      "weeklyWinrate": 67,
-      "rankedTier": 15,
-      "rankedSeasonTier": 15,
-      "rankedSeasonElo": 5548,
-      "rankedPeakTier": 17,
-      "rankedPeakElo": 6903,
-      "rankedEloExact": true,
-      "rankedDailyDelta": 0,
-      "rankedDailyEloDelta": 0,
-      "rankedDailyBattles": 0,
-      "rankedDailyWins": 0,
-      "rankedSeasonBattles": 0,
-      "rankedSeasonWins": 0,
-      "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T211030.000Z",
-      "modeCounts": {
-        "soloShowdown": 331,
-        "siege": 17,
-        "knockout": 18,
-        "duoShowdown": 2,
-        "brawlBall": 59,
-        "basketBrawl": 19,
-        "gemGrab": 24,
-        "lastStand": 6
-      },
-      "winStreak": 1
     },
     {
       "tag": "#V0VPYG8U",

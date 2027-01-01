@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-02T00:10:46+03:00",
+  "updatedAt": "2027-01-02T00:16:02+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -423,45 +423,6 @@
         "gemGrab": 2
       },
       "winStreak": 7
-    },
-    "#LYYQPJCLQ": {
-      "name": "ph4nT0m",
-      "joinedAt": "2026-12-22T00:26:54+03:00",
-      "initialTrophies": 40598,
-      "dailyStartTrophies": 47991,
-      "weeklyStartTrophies": 44668,
-      "dailyBattles": 2,
-      "dailyWins": 1,
-      "weeklyBattles": 476,
-      "weeklyWins": 317,
-      "allTimeBattles": 556,
-      "allTimeWins": 382,
-      "rankedTier": 15,
-      "rankedDayStartTier": 15,
-      "rankedSeasonTier": 15,
-      "rankedSeasonElo": 5548,
-      "rankedDayStartElo": 5548,
-      "rankedPeakTier": 17,
-      "rankedPeakElo": 6903,
-      "rankedEloExact": true,
-      "rankedDailyBattles": 0,
-      "rankedDailyWins": 0,
-      "rankedSeasonBattles": 0,
-      "rankedSeasonWins": 0,
-      "rankedAllTimeBattles": 0,
-      "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T211030.000Z",
-      "modeCounts": {
-        "soloShowdown": 331,
-        "siege": 17,
-        "knockout": 18,
-        "duoShowdown": 2,
-        "brawlBall": 59,
-        "basketBrawl": 19,
-        "gemGrab": 24,
-        "lastStand": 6
-      },
-      "winStreak": 1
     },
     "#V0VPYG8U": {
       "name": "кумичка",
