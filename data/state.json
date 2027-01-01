@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T09:25:39+03:00",
+  "updatedAt": "2027-01-01T09:31:07+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,27 +13,27 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 25,
+      "dailyBattles": 26,
       "dailyWins": 15,
-      "weeklyBattles": 273,
+      "weeklyBattles": 274,
       "weeklyWins": 141,
-      "allTimeBattles": 273,
+      "allTimeBattles": 274,
       "allTimeWins": 141,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
-      "rankedSeasonElo": 2245,
+      "rankedSeasonElo": 2171,
       "rankedDayStartElo": 2151,
       "rankedPeakTier": 18,
       "rankedPeakElo": 8964,
       "rankedEloExact": true,
-      "rankedDailyBattles": 1,
+      "rankedDailyBattles": 2,
       "rankedDailyWins": 1,
-      "rankedSeasonBattles": 1,
+      "rankedSeasonBattles": 2,
       "rankedSeasonWins": 1,
-      "rankedAllTimeBattles": 1,
+      "rankedAllTimeBattles": 2,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20270101T062314.000Z",
+      "lastBattleTime": "20270101T062555.000Z",
       "modeCounts": {
         "brawlBall": 16,
         "soloShowdown": 200,
@@ -45,9 +45,9 @@
         "gemGrab": 7,
         "bounty": 3,
         "duels": 5,
-        "ranked": 1
+        "ranked": 2
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -835,6 +835,14 @@
   },
   "news": [
     {
+      "id": "club-battles:2026-W53:2000",
+      "type": "club",
+      "date": "01.01.2027",
+      "title": "🔥 Клуб на полной скорости!",
+      "text": "Участники SnapGs вместе провели уже 2 000 боёв на этой неделе! Продолжаем в том же духе!",
+      "author": "SnapGs AI"
+    },
+    {
       "id": "weekly-cups:2026-W53:#LYYQPJCLQ:3000",
       "type": "achievement",
       "date": "31.12.2026",
@@ -979,6 +987,7 @@
     "joined:31.12.2026:#899QC00P8Q",
     "joined:31.12.2026:#2LYUGJCV2Y,#888V80LCY0,#89JR9PVC9G",
     "ranked-peak:2026-W53:#2LYUGJCV2Y:10",
-    "weekly-cups:2026-W53:#LYYQPJCLQ:3000"
+    "weekly-cups:2026-W53:#LYYQPJCLQ:3000",
+    "club-battles:2026-W53:2000"
   ]
 }

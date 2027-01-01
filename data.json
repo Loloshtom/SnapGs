@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2027-01-01T09:25:39+03:00",
+  "updatedAt": "2027-01-01T09:31:07+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2027-01-01",
   "weekKey": "2026-W53",
@@ -21,7 +21,7 @@
     "totalDailyGain": 230,
     "totalWeeklyGain": 7903,
     "totalAllTimeGain": 27750,
-    "totalWeeklyBattles": 1999,
+    "totalWeeklyBattles": 2000,
     "activeToday": 7
   },
   "members": [
@@ -35,34 +35,34 @@
       "joinedAt": "2026-12-29T16:31:11+03:00",
       "initialTrophies": 99225,
       "allTimeGain": 813,
-      "allTimeBattles": 273,
+      "allTimeBattles": 274,
       "allTimeWins": 141,
-      "allTimeWinrate": 52,
+      "allTimeWinrate": 51,
       "dailyStartTrophies": 100002,
       "dailyGain": 36,
-      "dailyBattles": 25,
+      "dailyBattles": 26,
       "dailyWins": 15,
-      "dailyWinrate": 60,
+      "dailyWinrate": 58,
       "weeklyStartTrophies": 99225,
       "weeklyGain": 813,
-      "weeklyBattles": 273,
+      "weeklyBattles": 274,
       "weeklyWins": 141,
-      "weeklyWinrate": 52,
+      "weeklyWinrate": 51,
       "rankedTier": 8,
       "rankedSeasonTier": 8,
-      "rankedSeasonElo": 2245,
+      "rankedSeasonElo": 2171,
       "rankedPeakTier": 18,
       "rankedPeakElo": 8964,
       "rankedEloExact": true,
       "rankedDailyDelta": 0,
-      "rankedDailyEloDelta": 94,
-      "rankedDailyBattles": 1,
+      "rankedDailyEloDelta": 20,
+      "rankedDailyBattles": 2,
       "rankedDailyWins": 1,
-      "rankedSeasonBattles": 1,
+      "rankedSeasonBattles": 2,
       "rankedSeasonWins": 1,
-      "rankedAllTimeBattles": 1,
+      "rankedAllTimeBattles": 2,
       "rankedAllTimeWins": 1,
-      "lastBattleTime": "20270101T062314.000Z",
+      "lastBattleTime": "20270101T062555.000Z",
       "modeCounts": {
         "brawlBall": 16,
         "soloShowdown": 200,
@@ -74,9 +74,9 @@
         "gemGrab": 7,
         "bounty": 3,
         "duels": 5,
-        "ranked": 1
+        "ranked": 2
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     {
       "tag": "#9UPRPCYPG",
@@ -1094,6 +1094,14 @@
     }
   ],
   "news": [
+    {
+      "id": "club-battles:2026-W53:2000",
+      "type": "club",
+      "date": "01.01.2027",
+      "title": "🔥 Клуб на полной скорости!",
+      "text": "Участники SnapGs вместе провели уже 2 000 боёв на этой неделе! Продолжаем в том же духе!",
+      "author": "SnapGs AI"
+    },
     {
       "id": "weekly-cups:2026-W53:#LYYQPJCLQ:3000",
       "type": "achievement",
