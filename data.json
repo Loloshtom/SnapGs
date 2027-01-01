@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2027-01-01T02:55:36+03:00",
+  "updatedAt": "2027-01-01T03:01:19+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2027-01-01",
   "weekKey": "2026-W53",
@@ -21,8 +21,8 @@
     "totalDailyGain": 54,
     "totalWeeklyGain": 7727,
     "totalAllTimeGain": 27574,
-    "totalWeeklyBattles": 1922,
-    "activeToday": 4
+    "totalWeeklyBattles": 1923,
+    "activeToday": 5
   },
   "members": [
     {
@@ -1005,19 +1005,19 @@
       "joinedAt": "2026-12-30T22:15:52+03:00",
       "initialTrophies": 5218,
       "allTimeGain": -5,
-      "allTimeBattles": 14,
+      "allTimeBattles": 15,
       "allTimeWins": 6,
-      "allTimeWinrate": 43,
+      "allTimeWinrate": 40,
       "dailyStartTrophies": 5213,
       "dailyGain": 0,
-      "dailyBattles": 0,
+      "dailyBattles": 1,
       "dailyWins": 0,
-      "dailyWinrate": null,
+      "dailyWinrate": 0,
       "weeklyStartTrophies": 5218,
       "weeklyGain": -5,
-      "weeklyBattles": 14,
+      "weeklyBattles": 15,
       "weeklyWins": 6,
-      "weeklyWinrate": 43,
+      "weeklyWinrate": 40,
       "rankedTier": 16,
       "rankedSeasonTier": 16,
       "rankedSeasonElo": 6143,
@@ -1032,9 +1032,9 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 13,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20261231T163229.000Z",
+      "lastBattleTime": "20261231T235940.000Z",
       "modeCounts": {
-        "brawlBall": 2,
+        "brawlBall": 3,
         "ranked": 35,
         "soloShowdown": 1
       },
