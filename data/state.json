@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T10:10:46+03:00",
+  "updatedAt": "2027-01-01T10:15:48+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -350,12 +350,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 72543,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 13,
-      "dailyWins": 9,
-      "weeklyBattles": 234,
-      "weeklyWins": 123,
-      "allTimeBattles": 284,
-      "allTimeWins": 150,
+      "dailyBattles": 14,
+      "dailyWins": 10,
+      "weeklyBattles": 235,
+      "weeklyWins": 124,
+      "allTimeBattles": 285,
+      "allTimeWins": 151,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -370,10 +370,10 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 46,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270101T070844.000Z",
+      "lastBattleTime": "20270101T071121.000Z",
       "modeCounts": {
         "soloShowdown": 92,
-        "brawlBall": 68,
+        "brawlBall": 69,
         "hotZone": 10,
         "knockout": 1,
         "duoShowdown": 36,
@@ -382,7 +382,7 @@
         "gemGrab": 11,
         "duels": 2
       },
-      "winStreak": 3
+      "winStreak": 4
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
@@ -390,12 +390,12 @@
       "initialTrophies": 67910,
       "dailyStartTrophies": 68643,
       "weeklyStartTrophies": 68464,
-      "dailyBattles": 13,
-      "dailyWins": 10,
-      "weeklyBattles": 56,
-      "weeklyWins": 39,
-      "allTimeBattles": 83,
-      "allTimeWins": 52,
+      "dailyBattles": 16,
+      "dailyWins": 13,
+      "weeklyBattles": 59,
+      "weeklyWins": 42,
+      "allTimeBattles": 86,
+      "allTimeWins": 55,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -410,14 +410,14 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 12,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20270101T070844.000Z",
+      "lastBattleTime": "20270101T071540.000Z",
       "modeCounts": {
         "duoShowdown": 12,
-        "brawlBall": 40,
+        "brawlBall": 43,
         "basketBrawl": 2,
         "gemGrab": 2
       },
-      "winStreak": 3
+      "winStreak": 6
     },
     "#LYYQPJCLQ": {
       "name": "ph4nT0m",
