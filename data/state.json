@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T16:25:37+03:00",
+  "updatedAt": "2027-01-01T16:31:04+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100002,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 93,
-      "dailyWins": 53,
-      "weeklyBattles": 341,
-      "weeklyWins": 179,
-      "allTimeBattles": 341,
-      "allTimeWins": 179,
+      "dailyBattles": 96,
+      "dailyWins": 55,
+      "weeklyBattles": 344,
+      "weeklyWins": 181,
+      "allTimeBattles": 344,
+      "allTimeWins": 181,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270101T132411.000Z",
+      "lastBattleTime": "20270101T132927.000Z",
       "modeCounts": {
         "brawlBall": 19,
-        "soloShowdown": 233,
+        "soloShowdown": 236,
         "heist": 6,
         "hotZone": 10,
         "knockout": 50,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 0
+      "winStreak": 2
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -429,12 +429,12 @@
       "initialTrophies": 40598,
       "dailyStartTrophies": 47834,
       "weeklyStartTrophies": 44668,
-      "dailyBattles": 45,
-      "dailyWins": 22,
-      "weeklyBattles": 459,
-      "weeklyWins": 305,
-      "allTimeBattles": 539,
-      "allTimeWins": 370,
+      "dailyBattles": 47,
+      "dailyWins": 23,
+      "weeklyBattles": 461,
+      "weeklyWins": 306,
+      "allTimeBattles": 541,
+      "allTimeWins": 371,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -449,18 +449,18 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T132415.000Z",
+      "lastBattleTime": "20270101T132713.000Z",
       "modeCounts": {
         "soloShowdown": 318,
         "siege": 15,
         "knockout": 18,
         "duoShowdown": 2,
-        "brawlBall": 57,
+        "brawlBall": 59,
         "basketBrawl": 19,
         "gemGrab": 24,
         "lastStand": 6
       },
-      "winStreak": 2
+      "winStreak": 0
     },
     "#V0VPYG8U": {
       "name": "кумичка",
@@ -772,12 +772,12 @@
       "initialTrophies": 5218,
       "dailyStartTrophies": 5213,
       "weeklyStartTrophies": 5218,
-      "dailyBattles": 11,
-      "dailyWins": 4,
-      "weeklyBattles": 25,
-      "weeklyWins": 10,
-      "allTimeBattles": 25,
-      "allTimeWins": 10,
+      "dailyBattles": 13,
+      "dailyWins": 5,
+      "weeklyBattles": 27,
+      "weeklyWins": 11,
+      "allTimeBattles": 27,
+      "allTimeWins": 11,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -792,14 +792,14 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 13,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20270101T132455.000Z",
+      "lastBattleTime": "20270101T133133.000Z",
       "modeCounts": {
         "brawlBall": 3,
         "ranked": 35,
         "soloShowdown": 1,
-        "bounty": 10
+        "bounty": 12
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#RV8QLVG0U": {
       "name": "Tpycики ДжyДжy",
