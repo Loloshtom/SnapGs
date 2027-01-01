@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2027-01-01T23:10:44+03:00",
+  "updatedAt": "2027-01-01T23:15:49+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2027-01-01",
   "weekKey": "2026-W53",
@@ -21,7 +21,7 @@
     "totalDailyGain": 2212,
     "totalWeeklyGain": 9885,
     "totalAllTimeGain": 29732,
-    "totalWeeklyBattles": 2474,
+    "totalWeeklyBattles": 2477,
     "activeToday": 16
   },
   "members": [
@@ -424,18 +424,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 74192,
       "allTimeGain": 928,
-      "allTimeBattles": 187,
-      "allTimeWins": 120,
+      "allTimeBattles": 190,
+      "allTimeWins": 122,
       "allTimeWinrate": 64,
       "dailyStartTrophies": 74945,
       "dailyGain": 175,
-      "dailyBattles": 66,
-      "dailyWins": 43,
+      "dailyBattles": 69,
+      "dailyWins": 45,
       "dailyWinrate": 65,
       "weeklyStartTrophies": 74636,
       "weeklyGain": 484,
-      "weeklyBattles": 167,
-      "weeklyWins": 108,
+      "weeklyBattles": 170,
+      "weeklyWins": 110,
       "weeklyWinrate": 65,
       "rankedTier": 13,
       "rankedSeasonTier": 13,
@@ -451,18 +451,18 @@
       "rankedSeasonWins": 5,
       "rankedAllTimeBattles": 39,
       "rankedAllTimeWins": 17,
-      "lastBattleTime": "20270101T200944.000Z",
+      "lastBattleTime": "20270101T201505.000Z",
       "modeCounts": {
         "heist": 3,
         "gemGrab": 18,
-        "brawlBall": 39,
+        "brawlBall": 42,
         "bounty": 12,
         "hotZone": 36,
         "knockout": 4,
         "ranked": 36,
         "duels": 19
       },
-      "winStreak": 7
+      "winStreak": 2
     },
     {
       "tag": "#22LCLRJJCL",
