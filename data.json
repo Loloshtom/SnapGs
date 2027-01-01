@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2027-01-01T11:20:46+03:00",
+  "updatedAt": "2027-01-01T11:25:34+03:00",
   "timezone": "Europe/Moscow",
   "dayKey": "2027-01-01",
   "weekKey": "2026-W53",
@@ -21,7 +21,7 @@
     "totalDailyGain": 539,
     "totalWeeklyGain": 8212,
     "totalAllTimeGain": 28059,
-    "totalWeeklyBattles": 2080,
+    "totalWeeklyBattles": 2085,
     "activeToday": 10
   },
   "members": [
@@ -35,18 +35,18 @@
       "joinedAt": "2026-12-29T16:31:11+03:00",
       "initialTrophies": 99225,
       "allTimeGain": 878,
-      "allTimeBattles": 293,
-      "allTimeWins": 150,
+      "allTimeBattles": 295,
+      "allTimeWins": 151,
       "allTimeWinrate": 51,
       "dailyStartTrophies": 100002,
       "dailyGain": 101,
-      "dailyBattles": 45,
-      "dailyWins": 24,
+      "dailyBattles": 47,
+      "dailyWins": 25,
       "dailyWinrate": 53,
       "weeklyStartTrophies": 99225,
       "weeklyGain": 878,
-      "weeklyBattles": 293,
-      "weeklyWins": 150,
+      "weeklyBattles": 295,
+      "weeklyWins": 151,
       "weeklyWinrate": 51,
       "rankedTier": 8,
       "rankedSeasonTier": 8,
@@ -62,10 +62,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270101T082023.000Z",
+      "lastBattleTime": "20270101T082436.000Z",
       "modeCounts": {
         "brawlBall": 16,
-        "soloShowdown": 217,
+        "soloShowdown": 219,
         "heist": 6,
         "hotZone": 9,
         "knockout": 35,
@@ -76,7 +76,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     {
       "tag": "#9UPRPCYPG",
@@ -812,18 +812,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 15618,
       "allTimeGain": 4517,
-      "allTimeBattles": 382,
-      "allTimeWins": 258,
+      "allTimeBattles": 384,
+      "allTimeWins": 260,
       "allTimeWinrate": 68,
       "dailyStartTrophies": 20116,
       "dailyGain": 19,
-      "dailyBattles": 15,
-      "dailyWins": 10,
-      "dailyWinrate": 67,
+      "dailyBattles": 17,
+      "dailyWins": 12,
+      "dailyWinrate": 71,
       "weeklyStartTrophies": 18296,
       "weeklyGain": 1839,
-      "weeklyBattles": 325,
-      "weeklyWins": 218,
+      "weeklyBattles": 327,
+      "weeklyWins": 220,
       "weeklyWinrate": 67,
       "rankedTier": 14,
       "rankedSeasonTier": 14,
@@ -839,7 +839,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 28,
       "rankedAllTimeWins": 13,
-      "lastBattleTime": "20270101T082101.000Z",
+      "lastBattleTime": "20270101T082449.000Z",
       "modeCounts": {
         "bounty": 73,
         "brawlBall": 21,
@@ -849,9 +849,9 @@
         "knockout": 122,
         "hotZone": 40,
         "duels": 10,
-        "lastStand": 2
+        "lastStand": 4
       },
-      "winStreak": 3
+      "winStreak": 5
     },
     {
       "tag": "#P9VR2GJ09",
@@ -1052,18 +1052,18 @@
       "joinedAt": "2026-12-22T00:26:54+03:00",
       "initialTrophies": 3252,
       "allTimeGain": 664,
-      "allTimeBattles": 89,
-      "allTimeWins": 65,
+      "allTimeBattles": 90,
+      "allTimeWins": 66,
       "allTimeWinrate": 73,
       "dailyStartTrophies": 3916,
       "dailyGain": 0,
-      "dailyBattles": 8,
-      "dailyWins": 6,
-      "dailyWinrate": 75,
+      "dailyBattles": 9,
+      "dailyWins": 7,
+      "dailyWinrate": 78,
       "weeklyStartTrophies": 3620,
       "weeklyGain": 296,
-      "weeklyBattles": 75,
-      "weeklyWins": 56,
+      "weeklyBattles": 76,
+      "weeklyWins": 57,
       "weeklyWinrate": 75,
       "rankedTier": 15,
       "rankedSeasonTier": 15,
@@ -1079,7 +1079,7 @@
       "rankedSeasonWins": 3,
       "rankedAllTimeBattles": 38,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270101T082019.000Z",
+      "lastBattleTime": "20270101T082153.000Z",
       "modeCounts": {
         "brawlBall": 15,
         "siege": 6,
@@ -1090,9 +1090,9 @@
         "heist": 2,
         "gemGrab": 5,
         "soloShowdown": 5,
-        "lastStand": 3
+        "lastStand": 4
       },
-      "winStreak": 3
+      "winStreak": 4
     }
   ],
   "news": [
