@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-01T16:35:33+03:00",
+  "updatedAt": "2027-01-01T16:40:48+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -164,12 +164,12 @@
       "initialTrophies": 84819,
       "dailyStartTrophies": 84829,
       "weeklyStartTrophies": 84819,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 42,
-      "weeklyWins": 20,
-      "allTimeBattles": 42,
-      "allTimeWins": 20,
+      "dailyBattles": 2,
+      "dailyWins": 2,
+      "weeklyBattles": 44,
+      "weeklyWins": 22,
+      "allTimeBattles": 44,
+      "allTimeWins": 22,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -184,7 +184,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 40,
       "rankedAllTimeWins": 18,
-      "lastBattleTime": "20261230T145205.000Z",
+      "lastBattleTime": "20270101T134002.000Z",
       "modeCounts": {
         "ranked": 52,
         "soloShowdown": 4,
@@ -194,9 +194,10 @@
         "brawlBall": 4,
         "hotZone": 1,
         "basketBrawl": 1,
-        "knockout": 1
+        "knockout": 1,
+        "lastStand": 2
       },
-      "winStreak": 1
+      "winStreak": 3
     },
     "#20QLVQRYG": {
       "name": "иван кабан",
