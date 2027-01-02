@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-02T04:10:54+03:00",
+  "updatedAt": "2027-01-02T04:15:48+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -725,41 +725,6 @@
         "hotZone": 5,
         "knockout": 4,
         "duels": 1
-      },
-      "winStreak": 3
-    },
-    "#8080GG0RV8": {
-      "name": "trust my lkヤ",
-      "joinedAt": "2026-12-30T22:15:52+03:00",
-      "initialTrophies": 5218,
-      "dailyStartTrophies": 5213,
-      "weeklyStartTrophies": 5218,
-      "dailyBattles": 6,
-      "dailyWins": 5,
-      "weeklyBattles": 33,
-      "weeklyWins": 16,
-      "allTimeBattles": 33,
-      "allTimeWins": 16,
-      "rankedTier": 16,
-      "rankedDayStartTier": 16,
-      "rankedSeasonTier": 16,
-      "rankedSeasonElo": 6143,
-      "rankedDayStartElo": 6143,
-      "rankedPeakTier": 16,
-      "rankedPeakElo": 6649,
-      "rankedEloExact": true,
-      "rankedDailyBattles": 0,
-      "rankedDailyWins": 0,
-      "rankedSeasonBattles": 0,
-      "rankedSeasonWins": 0,
-      "rankedAllTimeBattles": 13,
-      "rankedAllTimeWins": 6,
-      "lastBattleTime": "20270102T005320.000Z",
-      "modeCounts": {
-        "brawlBall": 3,
-        "ranked": 35,
-        "soloShowdown": 7,
-        "bounty": 12
       },
       "winStreak": 3
     },
