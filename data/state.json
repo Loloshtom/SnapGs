@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-02T15:35:35+03:00",
+  "updatedAt": "2027-01-02T15:40:44+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100498,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 53,
-      "dailyWins": 31,
-      "weeklyBattles": 420,
-      "weeklyWins": 222,
-      "allTimeBattles": 420,
-      "allTimeWins": 222,
+      "dailyBattles": 56,
+      "dailyWins": 32,
+      "weeklyBattles": 423,
+      "weeklyWins": 223,
+      "allTimeBattles": 423,
+      "allTimeWins": 223,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270102T123521.000Z",
+      "lastBattleTime": "20270102T123913.000Z",
       "modeCounts": {
         "brawlBall": 25,
-        "soloShowdown": 301,
+        "soloShowdown": 302,
         "heist": 6,
         "hotZone": 10,
         "knockout": 51,
@@ -44,10 +44,10 @@
         "wipeout": 7,
         "gemGrab": 12,
         "bounty": 5,
-        "duels": 5,
+        "duels": 7,
         "ranked": 3
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -354,11 +354,11 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 73004,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 11,
+      "dailyBattles": 12,
       "dailyWins": 7,
-      "weeklyBattles": 310,
+      "weeklyBattles": 311,
       "weeklyWins": 174,
-      "allTimeBattles": 360,
+      "allTimeBattles": 361,
       "allTimeWins": 201,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
@@ -374,7 +374,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 46,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270102T123436.000Z",
+      "lastBattleTime": "20270102T123723.000Z",
       "modeCounts": {
         "soloShowdown": 103,
         "brawlBall": 100,
@@ -386,9 +386,9 @@
         "gemGrab": 22,
         "duels": 2,
         "lastStand": 1,
-        "bounty": 7
+        "bounty": 8
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
