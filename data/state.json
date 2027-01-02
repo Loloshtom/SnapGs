@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-02T03:50:46+03:00",
+  "updatedAt": "2027-01-02T03:52:10+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -55,12 +55,12 @@
       "initialTrophies": 95549,
       "dailyStartTrophies": 95659,
       "weeklyStartTrophies": 95549,
-      "dailyBattles": 8,
-      "dailyWins": 6,
-      "weeklyBattles": 88,
-      "weeklyWins": 41,
-      "allTimeBattles": 88,
-      "allTimeWins": 41,
+      "dailyBattles": 9,
+      "dailyWins": 7,
+      "weeklyBattles": 89,
+      "weeklyWins": 42,
+      "allTimeBattles": 89,
+      "allTimeWins": 42,
       "rankedTier": 14,
       "rankedDayStartTier": 14,
       "rankedSeasonTier": 14,
@@ -75,16 +75,16 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 0,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T215258.000Z",
+      "lastBattleTime": "20270102T005125.000Z",
       "modeCounts": {
-        "brawlBall": 21,
+        "brawlBall": 22,
         "duels": 3,
         "heist": 9,
         "knockout": 50,
         "soloShowdown": 19,
         "bounty": 11
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#8C29RJLYV": {
       "name": "consecrated",
@@ -734,12 +734,12 @@
       "initialTrophies": 5218,
       "dailyStartTrophies": 5213,
       "weeklyStartTrophies": 5218,
-      "dailyBattles": 4,
-      "dailyWins": 3,
-      "weeklyBattles": 31,
-      "weeklyWins": 14,
-      "allTimeBattles": 31,
-      "allTimeWins": 14,
+      "dailyBattles": 5,
+      "dailyWins": 4,
+      "weeklyBattles": 32,
+      "weeklyWins": 15,
+      "allTimeBattles": 32,
+      "allTimeWins": 15,
       "rankedTier": 16,
       "rankedDayStartTier": 16,
       "rankedSeasonTier": 16,
@@ -754,14 +754,14 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 13,
       "rankedAllTimeWins": 6,
-      "lastBattleTime": "20270101T225207.000Z",
+      "lastBattleTime": "20270102T005156.000Z",
       "modeCounts": {
         "brawlBall": 3,
         "ranked": 35,
-        "soloShowdown": 5,
+        "soloShowdown": 6,
         "bounty": 12
       },
-      "winStreak": 1
+      "winStreak": 2
     },
     "#RV8QLVG0U": {
       "name": "Tpycики ДжyДжy",
