@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-02T14:40:56+03:00",
+  "updatedAt": "2027-01-02T14:45:44+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,12 +13,12 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100498,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 22,
-      "dailyWins": 13,
-      "weeklyBattles": 389,
-      "weeklyWins": 204,
-      "allTimeBattles": 389,
-      "allTimeWins": 204,
+      "dailyBattles": 25,
+      "dailyWins": 16,
+      "weeklyBattles": 392,
+      "weeklyWins": 207,
+      "allTimeBattles": 392,
+      "allTimeWins": 207,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270102T114012.000Z",
+      "lastBattleTime": "20270102T114507.000Z",
       "modeCounts": {
         "brawlBall": 21,
-        "soloShowdown": 274,
+        "soloShowdown": 277,
         "heist": 6,
         "hotZone": 10,
         "knockout": 51,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 1
+      "winStreak": 4
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -431,12 +431,12 @@
       "initialTrophies": 45035,
       "dailyStartTrophies": 45197,
       "weeklyStartTrophies": 45137,
-      "dailyBattles": 0,
-      "dailyWins": 0,
-      "weeklyBattles": 45,
-      "weeklyWins": 18,
-      "allTimeBattles": 47,
-      "allTimeWins": 19,
+      "dailyBattles": 1,
+      "dailyWins": 1,
+      "weeklyBattles": 46,
+      "weeklyWins": 19,
+      "allTimeBattles": 48,
+      "allTimeWins": 20,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
       "rankedSeasonTier": 8,
@@ -451,7 +451,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 1,
       "rankedAllTimeWins": 0,
-      "lastBattleTime": "20270101T203148.000Z",
+      "lastBattleTime": "20270102T114320.000Z",
       "modeCounts": {
         "siege": 5,
         "duoShowdown": 12,
@@ -463,9 +463,9 @@
         "bounty": 1,
         "knockout": 1,
         "ranked": 1,
-        "lastStand": 3
+        "lastStand": 4
       },
-      "winStreak": 1
+      "winStreak": 2
     },
     "#Q09GYLGJP": {
       "name": "YokigoPrime",
