@@ -5,7 +5,7 @@
   "weekKey": "2026-W53",
   "seasonKey": "2027-01",
   "rankedSchemaVersion": 3,
-  "updatedAt": "2027-01-02T15:31:04+03:00",
+  "updatedAt": "2027-01-02T15:35:35+03:00",
   "members": {
     "#80JR9CPGC": {
       "name": "FUT|МУРЛЫКА",
@@ -13,11 +13,11 @@
       "initialTrophies": 99225,
       "dailyStartTrophies": 100498,
       "weeklyStartTrophies": 99225,
-      "dailyBattles": 52,
+      "dailyBattles": 53,
       "dailyWins": 31,
-      "weeklyBattles": 419,
+      "weeklyBattles": 420,
       "weeklyWins": 222,
-      "allTimeBattles": 419,
+      "allTimeBattles": 420,
       "allTimeWins": 222,
       "rankedTier": 8,
       "rankedDayStartTier": 8,
@@ -33,10 +33,10 @@
       "rankedSeasonWins": 2,
       "rankedAllTimeBattles": 3,
       "rankedAllTimeWins": 2,
-      "lastBattleTime": "20270102T122957.000Z",
+      "lastBattleTime": "20270102T123521.000Z",
       "modeCounts": {
         "brawlBall": 25,
-        "soloShowdown": 300,
+        "soloShowdown": 301,
         "heist": 6,
         "hotZone": 10,
         "knockout": 51,
@@ -47,7 +47,7 @@
         "duels": 5,
         "ranked": 3
       },
-      "winStreak": 1
+      "winStreak": 0
     },
     "#9UPRPCYPG": {
       "name": "LA|MORTIS🖤♥️",
@@ -354,12 +354,12 @@
       "initialTrophies": 68570,
       "dailyStartTrophies": 73004,
       "weeklyStartTrophies": 72226,
-      "dailyBattles": 10,
-      "dailyWins": 6,
-      "weeklyBattles": 309,
-      "weeklyWins": 173,
-      "allTimeBattles": 359,
-      "allTimeWins": 200,
+      "dailyBattles": 11,
+      "dailyWins": 7,
+      "weeklyBattles": 310,
+      "weeklyWins": 174,
+      "allTimeBattles": 360,
+      "allTimeWins": 201,
       "rankedTier": 15,
       "rankedDayStartTier": 15,
       "rankedSeasonTier": 15,
@@ -374,7 +374,7 @@
       "rankedSeasonWins": 0,
       "rankedAllTimeBattles": 46,
       "rankedAllTimeWins": 21,
-      "lastBattleTime": "20270102T104156.000Z",
+      "lastBattleTime": "20270102T123436.000Z",
       "modeCounts": {
         "soloShowdown": 103,
         "brawlBall": 100,
@@ -386,9 +386,9 @@
         "gemGrab": 22,
         "duels": 2,
         "lastStand": 1,
-        "bounty": 6
+        "bounty": 7
       },
-      "winStreak": 0
+      "winStreak": 1
     },
     "#UPV0Y2L9": {
       "name": "xanza.broYT",
